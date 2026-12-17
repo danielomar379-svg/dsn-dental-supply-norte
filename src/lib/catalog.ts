@@ -25,7 +25,7 @@ export type Product = {
   hotspots?: string[][]; variants: Variant[]; variantsLabel?: string; presentations?: Presentation[];
   options?: Option[]; groups?: TipGroup[]; included: string[]; optional: string[]; shown: string[];
   notes: string[]; pending: string[]; related: string[]; aliases: string[];
-  images: Img[]; gallery: FabImg[]; doc?: Doc; flow?: Flow; pps?: Pps; modes?: { t: string; d: string; img: string }[]; coneDoc?: { title: string; href: string }; limas?: Limas; alt: string; seoTitle: string; seoDescription: string;
+  images: Img[]; gallery: FabImg[]; doc?: Doc; flow?: Flow; cycles?: { rows: string[][]; programs: string[]; tests: string[]; note: string; drain: string }; pps?: Pps; modes?: { t: string; d: string; img: string }[]; coneDoc?: { title: string; href: string }; limas?: Limas; alt: string; seoTitle: string; seoDescription: string;
 };
 export type Category = {
   slug: string; n: string; name: string; short: string; cover: string; accent: string; blurb: string;

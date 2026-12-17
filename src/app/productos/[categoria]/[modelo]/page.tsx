@@ -53,6 +53,7 @@ export default async function Ficha({ params }: Params) {
     ...(p.limas ? [{ id: 'limas', label: 'Limas y medidas' }] : []),
     ...(p.id === 'conos-gutapercha' ? [{ id: 'medidas', label: 'Medidas y colores' }] : []),
     ...(p.flow ? [{ id: 'flujo', label: 'Una sola visita' }] : []),
+    ...(p.cycles ? [{ id: 'ciclos', label: 'Ciclos y pruebas' }] : []),
     ...(p.modes ? [{ id: 'modos', label: 'Modos de impresión' }] : []),
     ...(p.pps ? [{ id: 'pps', label: 'Cápsulas PPS' }] : []),
     ...(p.features.length ? [{ id: 'caracteristicas', label: 'Características' }] : []),
@@ -103,6 +104,31 @@ export default async function Ficha({ params }: Params) {
               <p>Del escaneo a la restauración fotocurada en el consultorio, en cuatro pasos.</p>
             </div>
             <FlowTimeline flow={p.flow} />
+          </div>
+        </section>
+      )}
+
+      {p.cycles && (
+        <section className="pd-sec" id="ciclos" aria-labelledby="cic">
+          <div className="wrap">
+            <div className="sec-head">
+              <div><span className="eyebrow">Esterilización</span><h2 id="cic">{p.cycles.rows.length} ciclos de esterilización y {p.cycles.tests.length} pruebas</h2></div>
+              <p>El vacío mecánico extrae el aire frío de la cámara y el vapor saturado esteriliza la carga combinando temperatura, presión y tiempo.</p>
+            </div>
+            <div className="cyc">
+              <div className="table-scroll"><table className="cyc-table">
+                <thead><tr><th scope="col">Ciclo</th><th scope="col">Tipo</th><th scope="col">Duración total aprox.</th><th scope="col">Carga indicada</th></tr></thead>
+                <tbody>{p.cycles.rows.map(([c, t, d, l]) => <tr key={c}><th scope="row" className="num">{c}</th><td><span className={`cyc-type t-${t.toLowerCase()}`}>Tipo {t}</span></td><td className="num cyc-d">{d}</td><td>{l}</td></tr>)}</tbody>
+              </table></div>
+              <div className="cyc-band">
+                <div><b>Programas</b><ul>{p.cycles.programs.map((x) => <li key={x}>{x}</li>)}</ul></div>
+                <div><b>Pruebas</b><ul>{p.cycles.tests.map((x) => <li key={x}>{x}</li>)}</ul></div>
+              </div>
+              <div className="cyc-foot">
+                <p className="note">{p.cycles.note}</p>
+                <div className="box cyc-drain"><h3>Drenaje</h3><p>{p.cycles.drain}</p></div>
+              </div>
+            </div>
           </div>
         </section>
       )}

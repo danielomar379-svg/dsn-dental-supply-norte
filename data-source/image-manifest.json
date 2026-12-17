@@ -865,5 +865,33 @@
   "w": 450,
   "h": 660,
   "doc": "sidelab-p1"
+ },
+ "e-sanit/front": {
+  "pdfPage": 1,
+  "box": null,
+  "w": 775,
+  "h": 705,
+  "doc": "e-sanit"
+ },
+ "e-sanit/set": {
+  "pdfPage": 2,
+  "box": null,
+  "w": 890,
+  "h": 410,
+  "doc": "e-sanit"
+ },
+ "e-sanit/side": {
+  "pdfPage": 3,
+  "box": null,
+  "w": 600,
+  "h": 540,
+  "doc": "e-sanit"
+ },
+ "e-sanit/detail": {
+  "pdfPage": 4,
+  "box": null,
+  "w": 1134,
+  "h": 325,
+  "doc": "e-sanit"
  }
 }
