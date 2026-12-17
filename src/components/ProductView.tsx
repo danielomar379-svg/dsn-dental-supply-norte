@@ -14,9 +14,11 @@ type GImg = { src: string; thumb: string; w: number; h: number; label: string; s
 
 function Gallery({ p, tone }: { p: Product; tone: string }) {
   const imgs: GImg[] = useMemo(() => {
-    const cat: GImg[] = p.images.map((im) => ({ src: im.src, thumb: im.src, w: im.w, h: im.h, label: roleName(im.role), source: im.doc ? `${(p.doc && p.doc.id === im.doc ? p.doc.title : p.coneDoc?.title) || 'Información del fabricante'}, página ${im.pdfPage}` : `Catálogo EIGHTEETH 2026, página ${im.pdfPage}`, fit: (im.h > im.w * 1.15 || im.role !== 'main' ? 'contain' : 'cover') as GImg['fit'] }));
+    const cat: GImg[] = p.images.map((im) => ({ src: im.src, thumb: im.src, w: im.w, h: im.h, label: roleName(im.role), source: im.doc === 'propia' ? 'Imagen de producto DSN' : im.doc ? `${(p.doc && p.doc.id === im.doc ? p.doc.title : p.coneDoc?.title) || 'Información del fabricante'}, página ${im.pdfPage}` : `Catálogo EIGHTEETH 2026, página ${im.pdfPage}`, fit: (im.h > im.w * 1.15 || im.role !== 'main' ? 'contain' : 'cover') as GImg['fit'] }));
     const fab: GImg[] = p.gallery.map((im, k) => ({ src: im.src, thumb: im.thumb, w: im.w, h: im.h, label: `imagen ${k + 1} del fabricante`, source: 'Imagen del fabricante EIGHTEETH', fit: 'cover' as const }));
     // Sharpest first: the manufacturer's photography leads when it exists, then the catalog photos.
+    // A DSN product photo chosen as main always leads; otherwise the sharpest manufacturer photo does.
+    if (p.images[0]?.doc === 'propia') return [...cat, ...fab];
     return [...fab.slice(0, 1), ...cat, ...fab.slice(1)];
   }, [p]);
   const [i, setI] = useState(0);
@@ -75,7 +77,7 @@ function Gallery({ p, tone }: { p: Product; tone: string }) {
     </div>
   );
 }
-const roleName = (r: string) => ({ main: 'vista principal', detail: 'detalle', accessories: 'accesorios', side: 'vista lateral', family: 'familia', scene: 'escena', front: 'vista frontal', head: 'cabezal', optics: 'óptica', overview: 'descripción de controles', mounting: 'planos de montaje', handpieces: 'piezas de mano', views: 'vistas', top: 'vista superior', sizes: 'tamaños', ip68: 'protección IP68', set: 'conjunto', 'e-asp1': 'pieza de mano E-ASP1' } as Record<string, string>)[r] || r;
+const roleName = (r: string) => ({ main: 'vista principal', catalogo: 'foto del catálogo', detail: 'detalle', accessories: 'accesorios', side: 'vista lateral', family: 'familia', scene: 'escena', front: 'vista frontal', head: 'cabezal', optics: 'óptica', overview: 'descripción de controles', mounting: 'planos de montaje', handpieces: 'piezas de mano', views: 'vistas', top: 'vista superior', sizes: 'tamaños', ip68: 'protección IP68', set: 'conjunto', 'e-asp1': 'pieza de mano E-ASP1' } as Record<string, string>)[r] || r;
 
 export function ProductView({ p, tone, categoryName, middle }: { p: Product; tone: string; categoryName: string; middle?: React.ReactNode }) {
   const router = useRouter();

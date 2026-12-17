@@ -1,15 +1,4 @@
 {
- "findpex/main": {
-  "pdfPage": 4,
-  "box": [
-   0.0713,
-   0.2533,
-   0.4416,
-   0.6364
-  ],
-  "w": 1600,
-  "h": 1131
- },
  "findpex/detail": {
   "pdfPage": 4,
   "box": [
@@ -21,17 +10,6 @@
   "w": 736,
   "h": 892
  },
- "e-pex/main": {
-  "pdfPage": 5,
-  "box": [
-   0.0895,
-   0.3842,
-   0.4532,
-   0.6982
-  ],
-  "w": 1600,
-  "h": 944
- },
  "e-pex/detail": {
   "pdfPage": 5,
   "box": [
@@ -42,17 +20,6 @@
   ],
   "w": 736,
   "h": 560
- },
- "airpex/main": {
-  "pdfPage": 6,
-  "box": [
-   0.1309,
-   0.3139,
-   0.3695,
-   0.8291
-  ],
-  "w": 1084,
-  "h": 1600
  },
  "airpex/accessories": {
   "pdfPage": 6,
@@ -893,5 +860,59 @@
   "w": 1600,
   "h": 459,
   "doc": "e-sanit"
+ },
+ "findpex/catalogo": {
+  "pdfPage": 4,
+  "box": [
+   0.0713,
+   0.2533,
+   0.4416,
+   0.6364
+  ],
+  "w": 1600,
+  "h": 1131
+ },
+ "findpex/main": {
+  "pdfPage": null,
+  "box": null,
+  "w": 1374,
+  "h": 1145,
+  "doc": "propia"
+ },
+ "e-pex/catalogo": {
+  "pdfPage": 5,
+  "box": [
+   0.0895,
+   0.3842,
+   0.4532,
+   0.6982
+  ],
+  "w": 1600,
+  "h": 944
+ },
+ "e-pex/main": {
+  "pdfPage": null,
+  "box": null,
+  "w": 1374,
+  "h": 1145,
+  "doc": "propia"
+ },
+ "airpex/catalogo": {
+  "pdfPage": 6,
+  "box": [
+   0.1309,
+   0.3139,
+   0.3695,
+   0.8291
+  ],
+  "w": 1084,
+  "h": 1600
+ },
+ "airpex/main": {
+  "pdfPage": null,
+  "box": null,
+  "w": 1374,
+  "h": 1145,
+  "doc": "propia"
  }
 }
