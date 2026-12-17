@@ -13,10 +13,12 @@ import { waLink } from './Footer';
 type GImg = { src: string; thumb: string; w: number; h: number; label: string; source: string; fit: 'cover' | 'contain' };
 
 function Gallery({ p, tone }: { p: Product; tone: string }) {
-  const imgs: GImg[] = useMemo(() => [
-    ...p.images.map((im) => ({ src: im.src, thumb: im.src, w: im.w, h: im.h, label: roleName(im.role), source: im.doc ? `${(p.doc && p.doc.id === im.doc ? p.doc.title : p.coneDoc?.title) || 'Información del fabricante'}, página ${im.pdfPage}` : `Catálogo EIGHTEETH 2026, página ${im.pdfPage}`, fit: (im.h > im.w * 1.15 || im.role !== 'main' ? 'contain' : 'cover') as GImg['fit'] })),
-    ...p.gallery.map((im, k) => ({ src: im.src, thumb: im.thumb, w: im.w, h: im.h, label: `imagen ${k + 1} del fabricante`, source: 'Imagen del fabricante EIGHTEETH', fit: 'cover' as const })),
-  ], [p]);
+  const imgs: GImg[] = useMemo(() => {
+    const cat: GImg[] = p.images.map((im) => ({ src: im.src, thumb: im.src, w: im.w, h: im.h, label: roleName(im.role), source: im.doc ? `${(p.doc && p.doc.id === im.doc ? p.doc.title : p.coneDoc?.title) || 'Información del fabricante'}, página ${im.pdfPage}` : `Catálogo EIGHTEETH 2026, página ${im.pdfPage}`, fit: (im.h > im.w * 1.15 || im.role !== 'main' ? 'contain' : 'cover') as GImg['fit'] }));
+    const fab: GImg[] = p.gallery.map((im, k) => ({ src: im.src, thumb: im.thumb, w: im.w, h: im.h, label: `imagen ${k + 1} del fabricante`, source: 'Imagen del fabricante EIGHTEETH', fit: 'cover' as const }));
+    // Sharpest first: the manufacturer's photography leads when it exists, then the catalog photos.
+    return [...fab.slice(0, 1), ...cat, ...fab.slice(1)];
+  }, [p]);
   const [i, setI] = useState(0);
   const [open, setOpen] = useState(false);
   const [zoom, setZoom] = useState(false);
@@ -50,7 +52,7 @@ function Gallery({ p, tone }: { p: Product; tone: string }) {
           {imgs.map((im, k) => <button key={im.src} aria-current={k === i} onClick={() => go(k)} aria-label={`Ver ${im.label}`}><img src={im.thumb} alt="" width={76} height={76} loading="lazy" /></button>)}
         </div>
       )}
-      <p className="source">{cur.source}.{p.gallery.length ? ` ${p.images.length} fotos de producto y ${p.gallery.length} del sitio del fabricante.` : ''}</p>
+      <p className="source">{cur.source}.{p.gallery.length ? ` ${p.images.length} ${p.images.length === 1 ? 'foto' : 'fotos'} de producto y ${p.gallery.length} del sitio del fabricante.` : ''}</p>
       {open && (
         <div className="lb" role="dialog" aria-modal="true" aria-label={`Galería de ${p.name}`}>
           <div className="lb-top">
