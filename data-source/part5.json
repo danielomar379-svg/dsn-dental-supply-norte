@@ -1,0 +1,547 @@
+[
+ {
+  "id": "finscan-f350",
+  "name": "FinScan F350",
+  "aliases": [
+   "FinScan",
+   "Finscan F350",
+   "F350",
+   "tomógrafo",
+   "tomografía",
+   "CBCT",
+   "tomógrafo dental",
+   "panorámico",
+   "cefalométrico"
+  ],
+  "category": "tomografia",
+  "subcategory": "Tomografía CBCT",
+  "kind": "equipo",
+  "tagline": "Tomografía computarizada dental de haz cónico · 3 en 1",
+  "pdf": [],
+  "folios": "",
+  "doc": {
+   "id": "finscan-f350",
+   "title": "Información FinScan F350",
+   "href": "/documentos/finscan-f350.pdf",
+   "pages": 8
+  },
+  "featured": true,
+  "summary": "Tomógrafo dental de haz cónico 3 en 1: CBCT en 3D, panorámica y cefalometría en un solo equipo. Captura CBCT desde 9 segundos, tres campos de visión (16 × 10, 8 × 8 y 4 × 4 cm) y software integrado para analizar, planificar implantes y compartir estudios.",
+  "highlights": [
+   "3 en 1: CBCT, panorámica y cefalometría",
+   "CBCT en 9 o 18 s",
+   "FOV de 16 × 10, 8 × 8 y 4 × 4 cm"
+  ],
+  "technologies": [
+   "CBCT",
+   "Inteligencia artificial"
+  ],
+  "features": [
+   {
+    "t": "CBCT en 3D",
+    "d": "Imágenes de alta resolución para el diagnóstico y la planificación del tratamiento."
+   },
+   {
+    "t": "Panorámica",
+    "d": "Una vista amplia de ambas arcadas para evaluar la salud bucal."
+   },
+   {
+    "t": "Cefalometría",
+    "d": "Proyecciones laterales y anteroposteriores (AP) para el análisis ortodóntico."
+   },
+   {
+    "t": "Software integrado",
+    "d": "Herramientas para analizar los estudios, planificar y comunicar los resultados."
+   }
+  ],
+  "specGroups": [
+   {
+    "title": "Rayos X y captura",
+    "rows": [
+     [
+      "Tipo de haz",
+      "Cónico"
+     ],
+     [
+      "Campo de visión CBCT",
+      "16 × 10, 8 × 8 y 4 × 4 cm"
+     ],
+     [
+      "Tensión del tubo",
+      "60–100 kV"
+     ],
+     [
+      "Corriente del tubo",
+      "6–10 mA"
+     ],
+     [
+      "Punto focal",
+      "0,5"
+     ],
+     [
+      "Tamaño de vóxel",
+      "0,10 / 0,15 / 0,20 / 0,25 / 0,30 mm"
+     ],
+     [
+      "Escala de grises",
+      "18 bits en las tres modalidades"
+     ]
+    ]
+   },
+   {
+    "title": "Tiempos",
+    "rows": [
+     [
+      "CBCT",
+      "9 o 18 s"
+     ],
+     [
+      "Panorámica",
+      "14 s"
+     ],
+     [
+      "Cefalometría",
+      "6 u 8 s"
+     ],
+     [
+      "Reconstrucción",
+      "≤ 60 s"
+     ]
+    ]
+   },
+   {
+    "title": "Resolución espacial",
+    "rows": [
+     [
+      "CBCT",
+      "2,0 lp/mm"
+     ],
+     [
+      "Panorámica",
+      "3,0 lp/mm"
+     ],
+     [
+      "Cefalometría",
+      "2,5 lp/mm"
+     ]
+    ]
+   },
+   {
+    "title": "Detectores",
+    "rows": [
+     [
+      "CBCT y panorámica",
+      "CsI con matriz TFT"
+     ],
+     [
+      "Cefalometría",
+      "CsI"
+     ]
+    ]
+   },
+   {
+    "title": "Control y adquisición",
+    "rows": [
+     [
+      "Luz láser",
+      "Panel táctil"
+     ],
+     [
+      "Exposición y captura",
+      "Estación de trabajo"
+     ],
+     [
+      "Sistema operativo",
+      "Windows 11 de 64 bits"
+     ],
+     [
+      "Memoria RAM",
+      "16 GB o más"
+     ]
+    ]
+   },
+   {
+    "title": "Instalación vertical",
+    "rows": [
+     [
+      "Dimensiones",
+      "1893 × 1242 × 2281 mm"
+     ],
+     [
+      "Altura del equipo",
+      "1581–2281 mm"
+     ],
+     [
+      "Ajuste total",
+      "700 mm"
+     ],
+     [
+      "Recorrido de columna",
+      "≥ 600 mm"
+     ],
+     [
+      "Peso sin embalaje",
+      "220 kg / 485 lb (±10 %)"
+     ],
+     [
+      "Posicionamiento",
+      "De pie, sentado o en silla de ruedas"
+     ]
+    ]
+   }
+  ],
+  "cbct": {
+   "times": [
+    [
+     "9 o 18 s",
+     "CBCT"
+    ],
+    [
+     "14 s",
+     "Panorámica"
+    ],
+    [
+     "6 u 8 s",
+     "Cefalometría"
+    ]
+   ],
+   "fovNote": "El campo se ajusta a la zona de interés para limitar la exposición a la radiación.",
+   "fov": [
+    {
+     "size": "16 × 10 cm",
+     "t": "Arcada completa",
+     "d": "Senos maxilares, vía aérea y articulación temporomandibular (ATM).",
+     "img": {
+      "src": "/images/products/finscan-f350/fov-16x10.webp",
+      "w": 220,
+      "h": 280
+     }
+    },
+    {
+     "size": "8 × 8 cm",
+     "t": "Implantología",
+     "d": "Planificación de implantes y cirugía guiada.",
+     "img": {
+      "src": "/images/products/finscan-f350/fov-8x8.webp",
+      "w": 210,
+      "h": 280
+     }
+    },
+    {
+     "size": "4 × 4 cm",
+     "t": "Endodoncia",
+     "d": "Análisis de una pieza dental o de dientes impactados.",
+     "img": {
+      "src": "/images/products/finscan-f350/fov-4x4.webp",
+      "w": 212,
+      "h": 270
+     }
+    }
+   ],
+   "capture": [
+    {
+     "t": "Tubo de rayos X",
+     "d": "El sistema incorpora un tubo de rayos X de Canon, Japón."
+    },
+    {
+     "t": "Detector de panel plano HD",
+     "d": "El panel de 16 × 16 cm capta la imagen completa sin unir varias tomas."
+    },
+    {
+     "t": "Refrigeración inteligente",
+     "d": "Ayuda a mantener estable la imagen durante la captura."
+    },
+    {
+     "t": "Campos opcionales",
+     "d": "Los campos de 4 × 4 y 8 × 8 cm permiten enfocar el estudio en una zona específica.",
+     "img": {
+      "src": "/images/products/finscan-f350/campos.webp",
+      "w": 742,
+      "h": 290
+     }
+    }
+   ],
+   "positioning": {
+    "lead": "El equipo admite exploraciones de pie, en posición sentada y en silla de ruedas.",
+    "d": "La columna se ajusta de forma suave y silenciosa a distintas estaturas. Las empuñaduras de goma y la bandeja integrada facilitan el uso.",
+    "img": {
+     "src": "/images/products/finscan-f350/posiciones.webp",
+     "w": 1356,
+     "h": 1010
+    }
+   },
+   "quality": [
+    {
+     "t": "Reconstrucción HD",
+     "d": "Los algoritmos de reconstrucción conservan el detalle anatómico con una dosis de escaneo menor.",
+     "img": {
+      "src": "/images/products/finscan-f350/hd.webp",
+      "w": 826,
+      "h": 350
+     }
+    },
+    {
+     "t": "Corrección de artefactos metálicos",
+     "d": "El software corrige interferencias causadas por materiales de alta densidad.",
+     "img": {
+      "src": "/images/products/finscan-f350/metal.webp",
+      "w": 826,
+      "h": 354
+     }
+    },
+    {
+     "t": "Reducción inteligente de ruido",
+     "d": "Distingue las estructuras anatómicas del ruido para mejorar la claridad de la imagen.",
+     "img": {
+      "src": "/images/products/finscan-f350/ruido.webp",
+      "w": 826,
+      "h": 356
+     }
+    }
+   ],
+   "pano": {
+    "t": "Panorámica de alta resolución",
+    "d": "Permite una evaluación inicial en odontología general, implantología y cirugía oral. El paciente puede consultar y descargar las imágenes con un código QR.",
+    "img": {
+     "src": "/images/products/finscan-f350/panoramica.webp",
+     "w": 1800,
+     "h": 869
+    }
+   },
+   "ceph": {
+    "t": "Cefalometría y carpo",
+    "d": "Las vistas AP y lateral permiten evaluar las relaciones craneofaciales. El estudio del carpo complementa el diagnóstico y la planificación de ortodoncia.",
+    "imgs": [
+     {
+      "src": "/images/products/finscan-f350/ceph-ap.webp",
+      "w": 640,
+      "h": 634,
+      "alt": "Cefalometría AP"
+     },
+     {
+      "src": "/images/products/finscan-f350/ceph-lat.webp",
+      "w": 762,
+      "h": 634,
+      "alt": "Cefalometría lateral"
+     },
+     {
+      "src": "/images/products/finscan-f350/carpo.webp",
+      "w": 592,
+      "h": 634,
+      "alt": "Imagen del carpo"
+     }
+    ]
+   },
+   "viz": [
+    {
+     "t": "Reconstrucción multiplanar",
+     "d": "La vista MPR reúne cortes coronales, sagitales y axiales junto a la reconstrucción 3D.",
+     "img": {
+      "src": "/images/products/finscan-f350/mpr.webp",
+      "w": 924,
+      "h": 490
+     }
+    },
+    {
+     "t": "Modo ATM",
+     "d": "La vista bilateral en 2D permite comparar la forma de ambas articulaciones temporomandibulares.",
+     "img": {
+      "src": "/images/products/finscan-f350/atm.webp",
+      "w": 928,
+      "h": 490
+     }
+    },
+    {
+     "t": "Modo panorámico",
+     "d": "Trazado automático de la arcada en HD con un grosor de capa ajustable de 0,2 a 30 mm.",
+     "img": {
+      "src": "/images/products/finscan-f350/pano.webp",
+      "w": 928,
+      "h": 490
+     }
+    },
+    {
+     "t": "Vía aérea en 3D",
+     "d": "La IA reconstruye la vía aérea para evaluar su volumen y localizar estrechamientos.",
+     "img": {
+      "src": "/images/products/finscan-f350/via.webp",
+      "w": 922,
+      "h": 490
+     }
+    },
+    {
+     "t": "Importación y exportación STL",
+     "d": "Combina escaneos intraorales y datos CBCT para planificar implantes y trabajar con impresión 3D.",
+     "img": {
+      "src": "/images/products/finscan-f350/stl.webp",
+      "w": 924,
+      "h": 492
+     }
+    },
+    {
+     "t": "Segmentación con IA",
+     "d": "Identifica dientes, conductos radiculares, maxilar, mandíbula, conducto mandibular y vía aérea.",
+     "img": {
+      "src": "/images/products/finscan-f350/seg.webp",
+      "w": 928,
+      "h": 492
+     }
+    },
+    {
+     "t": "Inversión de grises",
+     "d": "Invierte la escala de grises para resaltar el contraste y examinar estructuras anatómicas y detalles patológicos.",
+     "img": {
+      "src": "/images/products/finscan-f350/inv.webp",
+      "w": 928,
+      "h": 492
+     }
+    },
+    {
+     "t": "Trazado de arcada y CPR",
+     "d": "Traza la arcada automáticamente y genera varias reconstrucciones panorámicas curvas (CPR).",
+     "img": {
+      "src": "/images/products/finscan-f350/cpr.webp",
+      "w": 922,
+      "h": 492
+     }
+    }
+   ],
+   "implant": {
+    "tools": [
+     {
+      "t": "Escala de grises",
+      "d": "El análisis de la escala de grises ayuda a visualizar la densidad ósea.",
+      "img": {
+       "src": "/images/products/finscan-f350/grises.webp",
+       "w": 804,
+       "h": 664
+      }
+     },
+     {
+      "t": "Biblioteca de implantes",
+      "d": "El implante se coloca de forma manual y sus parámetros se ajustan al arrastrar y soltar.",
+      "img": {
+       "src": "/images/products/finscan-f350/biblio.webp",
+       "w": 934,
+       "h": 662
+      }
+     },
+     {
+      "t": "Distancia al conducto mandibular",
+      "d": "El software muestra en tiempo real la distancia entre el ápice del implante y el conducto mandibular para ayudar a reducir el riesgo de lesión nerviosa.",
+      "img": {
+       "src": "/images/products/finscan-f350/distancia.webp",
+       "w": 1800,
+       "h": 676
+      }
+     }
+    ],
+    "steps": [
+     {
+      "t": "Localización",
+      "d": "El cursor señala la zona prevista para el implante.",
+      "img": {
+       "src": "/images/products/finscan-f350/p1.webp",
+       "w": 550,
+       "h": 290
+      }
+     },
+     {
+      "t": "Identificación",
+      "d": "Se marcan estructuras clave como el conducto mandibular y el seno maxilar.",
+      "img": {
+       "src": "/images/products/finscan-f350/p2.webp",
+       "w": 550,
+       "h": 288
+      }
+     },
+     {
+      "t": "Medición",
+      "d": "Se evalúan la densidad, el ancho y la altura del hueso alveolar.",
+      "img": {
+       "src": "/images/products/finscan-f350/p3.webp",
+       "w": 550,
+       "h": 290
+      }
+     },
+     {
+      "t": "Selección",
+      "d": "Las mediciones orientan la elección del implante en una biblioteca de más de 100 marcas.",
+      "img": {
+       "src": "/images/products/finscan-f350/p4.webp",
+       "w": 550,
+       "h": 340
+      }
+     },
+     {
+      "t": "Posicionamiento",
+      "d": "Se ajusta el implante para mantener una distancia segura del conducto mandibular, el seno maxilar y los dientes adyacentes.",
+      "img": {
+       "src": "/images/products/finscan-f350/p5.webp",
+       "w": 550,
+       "h": 288
+      }
+     }
+    ]
+   },
+   "cloud": {
+    "items": [
+     {
+      "t": "Almacenamiento",
+      "d": "Sube los estudios desde el software para respaldarlos y acceder a ellos en la nube."
+     },
+     {
+      "t": "Visualización",
+      "d": "Consulta imágenes panorámicas, cefalométricas y CBCT sin instalar software adicional."
+     },
+     {
+      "t": "Colaboración",
+      "d": "Comparte estudios de tomografía por enlace para revisarlos a distancia desde el navegador."
+     }
+    ],
+    "ai": [
+     {
+      "t": "Análisis panorámico",
+      "d": "La IA detecta condiciones dentales y calcula una puntuación de salud oral. Los informes incluyen explicaciones para que el paciente comprenda los resultados.",
+      "img": {
+       "src": "/images/products/finscan-f350/ia-pano.webp",
+       "w": 1212,
+       "h": 626
+      }
+     },
+     {
+      "t": "Análisis cefalométrico",
+      "d": "Más de 10 métodos, entre ellos Steiner, Tweed, McNamara, Ricketts, Downs y Jarabak. Incluye informes descargables, edad ósea, análisis de la vía aérea y simulación del objetivo visual de tratamiento (VTO).",
+      "img": {
+       "src": "/images/products/finscan-f350/ia-ceph.webp",
+       "w": 1212,
+       "h": 626
+      }
+     }
+    ],
+    "support": [
+     "Asesoría para planificar el espacio de instalación.",
+     "Capacitación personalizada con especialistas.",
+     "Instalación en sitio con cita previa.",
+     "Soporte remoto de software sin costo.",
+     "Atención rápida en línea y presencial."
+    ]
+   },
+   "plans": {
+    "src": "/images/products/finscan-f350/planos.webp",
+    "w": 1276,
+    "h": 490
+   }
+  },
+  "included": [],
+  "notes": [
+   "La información de esta ficha proviene de la presentación del FinScan F350 de 8 láminas (Información FinScan F350).",
+   "El soporte posventa descrito (24/7, instalación, capacitación) corresponde a la información del fabricante; confirma con DSN las condiciones para tu zona al cotizar."
+  ],
+  "related": [
+   "hyperlight-g",
+   "nanopix",
+   "helios-700"
+  ]
+ }
+]

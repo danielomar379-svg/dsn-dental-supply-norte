@@ -22,12 +22,14 @@ const categories = [
     blurb: 'Motor de implantes, anestesia computarizada y micromotor eléctrico.' },
   { slug: 'equipos-grandes', n: '06', name: 'Equipos Grandes', short: 'Esterilización', cover: 'e-sanit', accent: '#8FA595',
     blurb: 'Esterilizador de vapor E-Sanit en 18 L y 23 L.' },
+  { slug: 'tomografia', n: '07', name: 'Tomógrafos', short: 'Tomógrafos', cover: 'finscan-f350', accent: '#2E6F7A',
+    blurb: 'Tomógrafo dental FinScan F350: CBCT en 3D, panorámica y cefalometría en un solo equipo.' },
 ];
 
 const indexEntries = { 'endodoncia-restauracion': 20, 'rayos-x': 6, 'impresiones-digitales': 2, 'optica': 6, 'implantes-cirugia': 3, 'equipos-grandes': 1 };
 
 const products = [
-  ...src('part1.json'), src('tips.json'), ...src('part2.json'), ...src('part3.json'), ...src('part4.json'),
+  ...src('part1.json'), src('tips.json'), ...src('part2.json'), ...src('part3.json'), ...src('part4.json'), ...src('part5.json'),
 ];
 const manifest = src('image-manifest.json');
 const fab = src('fabricante.json');

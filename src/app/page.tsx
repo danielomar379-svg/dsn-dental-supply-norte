@@ -3,6 +3,7 @@ import { Icon } from '@/components/Icon';
 import { HeroStage, HeliosDuo, AcuvisionTour, RefFinder, Reveal, Rail, Marquee, LimasTeaser, type Scene, type DuoSide, type TourStep, type LineTeaser } from '@/components/home';
 import { Stagger, CountUp } from '@/components/motion';
 import { FlowTimeline } from '@/components/SideLab';
+import { CbctTimes } from '@/components/Cbct';
 import { ProductCard } from '@/components/ProductCard';
 import { categories, products, getProduct, mainImage, heroImage, accentOf, productHref, refs, type Product } from '@/lib/catalog';
 import { toCard } from '@/lib/cards';
@@ -34,7 +35,9 @@ function duo(p: Product): DuoSide {
 
 export default async function Home() {
   const flags = await getPublicData().then((d) => d.flags).catch(() => ({} as Record<string, { featured: boolean | null; archived: boolean }>));
+  const f350 = getProduct('finscan-f350')!; const f350m = mainImage(f350);
   const scenes = [
+    { id: f350.id, name: f350.name, specialty: 'Tomógrafos · CBCT 3 en 1', href: productHref(f350), img: f350m.src, w: f350m.w, h: f350m.h, tone: accentOf(f350), fit: 'cover' as const, note: '' },
     scene('acuvision-x', 1, 'Óptica · Microscopio dental'),
     scene('helios-680', 0, 'Impresiones digitales · Escáner intraoral'),
     scene('e-connect-s', 0, 'Endodoncia · Endomotor'),
@@ -59,9 +62,9 @@ export default async function Home() {
   ];
   const featured = products.filter((p) => !flags[p.id]?.archived && (flags[p.id]?.featured ?? p.featured));
   const totalRefs = refs.filter((r) => r.type !== 'producto').length;
-  const bentoOrder = ['endodoncia-restauracion', 'impresiones-digitales', 'rayos-x', 'optica', 'implantes-cirugia', 'equipos-grandes'];
+  const bentoOrder = ['endodoncia-restauracion', 'impresiones-digitales', 'rayos-x', 'optica', 'implantes-cirugia', 'equipos-grandes', 'tomografia'];
   // Covers named in the brief; portrait shots are shown whole (contain) on their own matte tone.
-  const tileCover: Record<string, [string, number]> = { 'endodoncia-restauracion': ['e-connect', 0], 'impresiones-digitales': ['helios-500', 0], 'rayos-x': ['hyperlight', 1], optica: ['brilliance', 0], 'implantes-cirugia': ['motorsurg', 0], 'equipos-grandes': ['e-sanit', 0] };
+  const tileCover: Record<string, [string, number]> = { 'endodoncia-restauracion': ['e-connect', 0], 'impresiones-digitales': ['helios-500', 0], 'rayos-x': ['hyperlight', 1], optica: ['brilliance', 0], 'implantes-cirugia': ['motorsurg', 0], 'equipos-grandes': ['e-sanit', 0], tomografia: ['finscan-f350', -1] };
 
   return (
     <>
@@ -91,15 +94,15 @@ export default async function Home() {
       <section className="sec" aria-labelledby="esp">
         <div className="wrap">
           <div className="sec-head">
-            <div><span className="eyebrow">01 · Especialidades</span><h2 id="esp">Todo el catálogo, en seis áreas</h2></div>
+            <div><span className="eyebrow">01 · Especialidades</span><h2 id="esp">Todo el catálogo, en siete áreas</h2></div>
             <p>Cada equipo tiene su propia ficha con fotografías, especificaciones técnicas y la página original del catálogo.</p>
           </div>
           <Stagger className="bento">
             {bentoOrder.map((slug) => {
               const c = categories.find((x) => x.slug === slug)!;
-              const [cid, n] = tileCover[slug]; const cover = getProduct(cid)!; const m = cover.gallery[n] || mainImage(cover);
+              const [cid, n] = tileCover[slug]; const cover = getProduct(cid)!; const m = (n >= 0 && cover.gallery[n]) || mainImage(cover);
               return (
-                <Link key={c.slug} href={`/productos/${c.slug}`} className="tile" style={{ ['--tone' as any]: accentOf(cover) }}>
+                <Link key={c.slug} href={`/productos/${c.slug}`} className={`tile${slug === 'tomografia' ? ' wide' : ''}`} style={{ ['--tone' as any]: accentOf(cover) }}>
                   <span className="pic"><img src={m.src} alt="" width={m.w} height={m.h} loading="lazy" /></span>
                   <span className="spot" />
                   <span className="cap">
@@ -115,10 +118,32 @@ export default async function Home() {
         </div>
       </section>
 
+      <section className="sec cbh" aria-labelledby="tomo">
+        <div className="wrap cbh-in">
+          <div className="cbh-copy">
+            <span className="eyebrow">02 · Tomógrafos · Nuevo</span>
+            <h2 id="tomo">FinScan F350<span>3 en 1</span></h2>
+            <p>{f350.summary}</p>
+            <ul className="cbh-modes"><li>CBCT en 3D</li><li>Panorámica</li><li>Cefalometría</li></ul>
+            <CbctTimes times={f350.cbct!.times} />
+            <div className="cbh-cta">
+              <Link href={productHref(f350)} className="btn btn-cyan">Conocer el FinScan F350 <Icon name="arrow" /></Link>
+              <a href={f350.doc!.href} className="btn btn-ghost-dark" target="_blank" rel="noopener"><Icon name="download" />Información en PDF</a>
+            </div>
+          </div>
+          <figure className="cbh-pic">
+            <img src={f350m.src} alt="Tomógrafo dental FinScan F350" width={f350m.w} height={f350m.h} loading="lazy" />
+            <div className="cbh-fov" aria-label="Campos de visión">
+              {f350.cbct!.fov.map((f) => <span key={f.size}><b className="num">{f.size}</b>{f.t}</span>)}
+            </div>
+          </figure>
+        </div>
+      </section>
+
       <section className="sec lt-sec" aria-labelledby="lim">
         <div className="wrap">
           <div className="sec-head">
-            <div><span className="eyebrow">02 · Limas NiTi</span><h2 id="lim">{limaCount} limas E-FLEX, cada una con su medida</h2></div>
+            <div><span className="eyebrow">03 · Limas NiTi</span><h2 id="lim">{limaCount} limas E-FLEX, cada una con su medida</h2></div>
             <p>Elige la línea y consulta código, calibre, conicidad y longitud. Agrega a tu cotización exactamente la referencia que usas.</p>
           </div>
           <LimasTeaser lines={lines} href={productHref(ef)} />
@@ -128,7 +153,7 @@ export default async function Home() {
       <section className="sec" style={{ background: 'var(--paper)' }} aria-labelledby="scan">
         <div className="wrap">
           <div className="sec-head">
-            <div><span className="eyebrow">03 · Impresiones digitales</span><h2 id="scan">Tres formas de escanear</h2></div>
+            <div><span className="eyebrow">04 · Impresiones digitales</span><h2 id="scan">Tres formas de escanear</h2></div>
             <p>Helios 500, Helios 680 y el nuevo Helios 700 inalámbrico, lado a lado: captura, conectividad y lo que pide tu computadora.</p>
           </div>
           <HeliosDuo sides={['helios-500', 'helios-680', 'helios-700'].map((id) => duo(getProduct(id)!))} />
@@ -139,7 +164,7 @@ export default async function Home() {
       <section className="sec flow-sec" aria-labelledby="sl">
         <div className="wrap">
           <div className="sec-head">
-            <div><span className="eyebrow">04 · Impresión 3D</span><h2 id="sl">Restauración en una sola visita</h2></div>
+            <div><span className="eyebrow">05 · Impresión 3D</span><h2 id="sl">Restauración en una sola visita</h2></div>
             <p>Escanea con Helios, diseña con IA e imprime y fotocura en SideLab P1, la impresora con cámara de curado integrada.</p>
           </div>
           <FlowTimeline flow={getProduct('sidelab-p1')!.flow!} compact />
@@ -153,7 +178,7 @@ export default async function Home() {
       <section className="sec dark" aria-labelledby="acu">
         <div className="wrap">
           <div className="sec-head">
-            <div><span className="eyebrow">05 · Óptica</span><h2 id="acu">Acuvision X, de cerca</h2></div>
+            <div><span className="eyebrow">06 · Óptica</span><h2 id="acu">Acuvision X, de cerca</h2></div>
             <p>Desplázate para recorrer el microscopio: óptica, iluminación, controles y opciones de montaje, con las fotos y planos del catálogo.</p>
           </div>
           <AcuvisionTour steps={steps} />
@@ -167,7 +192,7 @@ export default async function Home() {
       <section className="sec" aria-labelledby="ref">
         <div className="wrap finder">
           <div style={{ display: 'grid', gap: 16 }}>
-            <span className="eyebrow">06 · Buscador</span>
+            <span className="eyebrow">07 · Buscador</span>
             <h2 id="ref" style={{ fontSize: 'clamp(1.9rem, 3.6vw, 3rem)' }}>Encuentra tu referencia</h2>
             <p style={{ color: 'var(--muted)', maxWidth: '44ch' }}>Escribe un código de punta, una lima o una presentación. El buscador reconoce {totalRefs} referencias del catálogo, además de los {products.length} modelos.</p>
             <ul className="bul" style={{ color: 'var(--muted)' }}>
@@ -183,7 +208,7 @@ export default async function Home() {
       <section className="sec-tight" style={{ background: 'var(--paper)' }} aria-labelledby="dest">
         <div className="wrap">
           <div className="sec-head">
-            <div><span className="eyebrow">07 · Destacados</span><h2 id="dest">Equipos para ver primero</h2></div>
+            <div><span className="eyebrow">08 · Destacados</span><h2 id="dest">Equipos para ver primero</h2></div>
             <Link href="/productos" className="link">Ver los {products.length} modelos <Icon name="arrow" size={16} /></Link>
           </div>
           <Rail label="Equipos destacados, desplázate horizontalmente">
@@ -198,7 +223,7 @@ export default async function Home() {
             <img src="/images/brand/gamma.webp" alt="Fotografía de la gama EIGHTEETH, página 3 del catálogo" width={1207} height={825} loading="lazy" />
           </Link>
           <div style={{ display: 'grid', gap: 18 }}>
-            <span className="eyebrow">08 · Catálogo</span>
+            <span className="eyebrow">09 · Catálogo</span>
             <h2 id="cat" style={{ fontSize: 'clamp(1.9rem, 3.6vw, 3rem)' }}>Del catálogo a tu consultorio</h2>
             <p style={{ color: 'var(--muted)', maxWidth: '48ch' }}>Consulta el catálogo completo página por página, descarga el PDF original y arma tu selección. Puedes pedir una cotización o, si el equipo tiene precio publicado, comprarlo en línea.</p>
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>

@@ -1180,5 +1180,47 @@
     "w": 1374,
     "h": 1145,
     "doc": "propia"
+  },
+  "finscan-f350/main": {
+    "pdfPage": 1,
+    "box": null,
+    "w": 1230,
+    "h": 1220,
+    "doc": "finscan-f350"
+  },
+  "finscan-f350/front": {
+    "pdfPage": 2,
+    "box": null,
+    "w": 1776,
+    "h": 1320,
+    "doc": "finscan-f350"
+  },
+  "finscan-f350/posiciones": {
+    "pdfPage": 3,
+    "box": null,
+    "w": 1356,
+    "h": 1010,
+    "doc": "finscan-f350"
+  },
+  "finscan-f350/panoramica": {
+    "pdfPage": 4,
+    "box": null,
+    "w": 1800,
+    "h": 869,
+    "doc": "finscan-f350"
+  },
+  "finscan-f350/ceph-lat": {
+    "pdfPage": 4,
+    "box": null,
+    "w": 762,
+    "h": 634,
+    "doc": "finscan-f350"
+  },
+  "finscan-f350/planos": {
+    "pdfPage": 8,
+    "box": null,
+    "w": 1276,
+    "h": 490,
+    "doc": "finscan-f350"
   }
 }

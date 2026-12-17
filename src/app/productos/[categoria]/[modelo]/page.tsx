@@ -9,6 +9,7 @@ import { Showcase } from '@/components/Showcase';
 import { LimasExplorer } from '@/components/Limas';
 import { ConeChart } from '@/components/Cones';
 import { FlowTimeline, PpsPanel } from '@/components/SideLab';
+import { CbctTimes, CbctFov, CbctCapture, CbctQuality, CbctGrid, CbctImplant, CbctCloud, CbctPlans } from '@/components/Cbct';
 import { products, getProduct, getCategory, accentOf, mainImage, productHref, productsIn } from '@/lib/catalog';
 import { toCard } from '@/lib/cards';
 import { abs } from '@/lib/site';
@@ -56,7 +57,8 @@ export default async function Ficha({ params }: Params) {
     ...(p.cycles ? [{ id: 'ciclos', label: 'Ciclos y pruebas' }] : []),
     ...(p.modes ? [{ id: 'modos', label: 'Modos de impresión' }] : []),
     ...(p.pps ? [{ id: 'pps', label: 'Cápsulas PPS' }] : []),
-    ...(p.features.length ? [{ id: 'caracteristicas', label: 'Características' }] : []),
+    ...(p.cbct ? [{ id: 'campos', label: 'Tiempos y FOV' }, { id: 'captura', label: 'Captura' }, { id: 'imagen', label: 'Calidad de imagen' }, { id: 'software', label: 'Software' }, { id: 'implantes', label: 'Implantes' }, { id: 'ecloud', label: 'eCloud y soporte' }] : []),
+    ...(p.features.length ? [{ id: 'caracteristicas', label: p.cbct ? 'Modalidades' : 'Características' }] : []),
     ...(p.groups ? [{ id: 'puntas', label: 'Cuadro de puntas' }] : []),
     { id: 'especificaciones', label: 'Especificaciones' },
     { id: 'documentacion', label: 'Documentación' },
@@ -176,11 +178,58 @@ export default async function Ficha({ params }: Params) {
         </section>
       )}
 
+
+      {p.cbct && (<>
+        <section className="pd-sec" id="campos" aria-labelledby="cbt">
+          <div className="wrap">
+            <div className="sec-head">
+              <div><span className="eyebrow">Modalidades y cobertura</span><h2 id="cbt">Captura CBCT desde 9 segundos</h2></div>
+              <p>Tres modalidades en un solo equipo, con tres campos de visión para ajustar el estudio a la zona de interés.</p>
+            </div>
+            <CbctTimes times={p.cbct.times} title="Tiempos de captura" />
+            <h3 className="cb-h3">Campos de visión (FOV)</h3>
+            <CbctFov fov={p.cbct.fov} note={p.cbct.fovNote} />
+          </div>
+        </section>
+        <section className="pd-sec" id="captura" aria-labelledby="cbc">
+          <div className="wrap">
+            <div className="sec-head"><div><span className="eyebrow">Adquisición y ergonomía</span><h2 id="cbc">Tecnología de captura y posicionamiento flexible</h2></div></div>
+            <CbctCapture capture={p.cbct.capture} positioning={p.cbct.positioning} />
+          </div>
+        </section>
+        <section className="pd-sec cb-dark" id="imagen" aria-labelledby="cbq">
+          <div className="wrap">
+            <div className="sec-head"><div><span className="eyebrow">Calidad de imagen</span><h2 id="cbq">Procesamiento avanzado e imagen 2D</h2></div><p>Toca una imagen para verla completa.</p></div>
+            <CbctQuality quality={p.cbct.quality} pano={p.cbct.pano} ceph={p.cbct.ceph} />
+          </div>
+        </section>
+        <section className="pd-sec" id="software" aria-labelledby="cbs">
+          <div className="wrap">
+            <div className="sec-head"><div><span className="eyebrow">Software de visualización</span><h2 id="cbs">Modos de visualización y herramientas de análisis</h2></div></div>
+            <CbctGrid items={p.cbct.viz} label="Software del FinScan F350" />
+          </div>
+        </section>
+        <section className="pd-sec cb-dark" id="implantes" aria-labelledby="cbi">
+          <div className="wrap">
+            <div className="sec-head"><div><span className="eyebrow">Implantología</span><h2 id="cbi">Planificación de implantes en cinco pasos</h2></div></div>
+            <CbctImplant implant={p.cbct.implant} />
+          </div>
+        </section>
+        <section className="pd-sec" id="ecloud" aria-labelledby="cbe">
+          <div className="wrap">
+            <div className="sec-head"><div><span className="eyebrow">Plataforma digital</span><h2 id="cbe">eCloud para consultar y compartir estudios</h2></div></div>
+            <CbctCloud cloud={p.cbct.cloud} />
+            <h3 className="cb-h3">Planos de instalación</h3>
+            <CbctPlans plans={p.cbct.plans} />
+          </div>
+        </section>
+      </>)}
+
       {p.features.length > 0 && (
         <section className="pd-sec" id="caracteristicas" aria-labelledby="car">
           <div className="wrap">
             <div className="sec-head">
-              <div><span className="eyebrow">Características</span><h2 id="car">Lo que distingue a {p.name}</h2></div>
+              <div><span className="eyebrow">{p.cbct ? 'Tres en uno' : 'Características'}</span><h2 id="car">{p.cbct ? 'Tres modalidades, un solo equipo' : `Lo que distingue a ${p.name}`}</h2></div>
             </div>
             <Stagger className="feats">
               {p.features.map((f, i) => (

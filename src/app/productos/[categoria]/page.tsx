@@ -22,7 +22,7 @@ export default async function Categoria({ params }: { params: Promise<{ categori
       <div className="cat-hero">
         <nav className="crumbs" aria-label="Migas de pan"><Link href="/">Inicio</Link><span aria-hidden="true">/</span><Link href="/productos">Productos</Link><span aria-hidden="true">/</span><span>{c.name}</span></nav>
         <h1>{c.name}</h1>
-        <p>{c.blurb} Sección {c.n} del catálogo: {c.indexEntries} {c.indexEntries === 1 ? 'entrada' : 'entradas'} del índice, {c.models} {c.models === 1 ? 'ficha' : 'fichas'} de modelo en este sitio.</p>
+        <p>{c.blurb} {c.indexEntries ? <>Sección {c.n} del catálogo: {c.indexEntries} {c.indexEntries === 1 ? 'entrada' : 'entradas'} del índice, {c.models} {c.models === 1 ? 'ficha' : 'fichas'} de modelo en este sitio.</> : <>{c.models} {c.models === 1 ? 'ficha' : 'fichas'} de modelo en este sitio, con información del fabricante.</>}</p>
       </div>
       <Explorer items={explorerItems()} cats={explorerCats()} fixedCat={c.slug} />
       <div style={{ height: 80 }} />
