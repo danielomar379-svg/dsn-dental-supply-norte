@@ -1,1051 +1,1184 @@
 {
- "findpex/detail": {
-  "pdfPage": 4,
-  "box": [
-   0.5244,
-   0.0485,
-   0.6769,
-   0.3188
-  ],
-  "w": 736,
-  "h": 892
- },
- "e-pex/detail": {
-  "pdfPage": 5,
-  "box": [
-   0.5244,
-   0.0485,
-   0.6769,
-   0.2182
-  ],
-  "w": 736,
-  "h": 560
- },
- "airpex/accessories": {
-  "pdfPage": 6,
-  "box": [
-   0.5244,
-   0.4885,
-   1.0,
-   0.8727
-  ],
-  "w": 1600,
-  "h": 884
- },
- "e-style-e-flex/main": {
-  "pdfPage": 7,
-  "box": [
-   0.0,
-   0.0,
-   1.0,
-   1.0
-  ],
-  "w": 1600,
-  "h": 1008
- },
- "ultramint/main": {
-  "pdfPage": 16,
-  "box": [
-   0.024,
-   0.2352,
-   0.4292,
-   0.9248
-  ],
-  "w": 1375,
-  "h": 1600
- },
- "ultramint/handpieces": {
-  "pdfPage": 17,
-  "box": [
-   0.0,
-   0.0,
-   0.4996,
-   0.7333
-  ],
-  "w": 1206,
-  "h": 1210
- },
- "fast-pack-pro/family": {
-  "pdfPage": 19,
-  "box": [
-   0.5244,
-   0.0788,
-   0.9544,
-   0.8727
-  ],
-  "w": 1268,
-  "h": 1600
- },
- "fast-fill/family": {
-  "pdfPage": 19,
-  "box": [
-   0.5244,
-   0.0788,
-   0.9544,
-   0.8727
-  ],
-  "w": 1268,
-  "h": 1600
- },
- "space-pack/family": {
-  "pdfPage": 23,
-  "box": [
-   0.5841,
-   0.1139,
-   0.942,
-   0.7588
-  ],
-  "w": 1299,
-  "h": 1600
- },
- "space-fill/family": {
-  "pdfPage": 26,
-  "box": [
-   0.1251,
-   0.0606,
-   0.3753,
-   0.6897
-  ],
-  "w": 931,
-  "h": 1600
- },
- "hyperlight/side": {
-  "pdfPage": 32,
-  "box": [
-   0.1135,
-   0.2885,
-   0.459,
-   0.7333
-  ],
-  "w": 1600,
-  "h": 1408
- },
- "hyperlight-g/main": {
-  "pdfPage": 33,
-  "box": [
-   0.1011,
-   0.2788,
-   0.4176,
-   0.7855
-  ],
-  "w": 1462,
-  "h": 1600
- },
- "hyperlight-m/main": {
-  "pdfPage": 34,
-  "box": [
-   0.0481,
-   0.3321,
-   0.4176,
-   0.7418
-  ],
-  "w": 1600,
-  "h": 1213
- },
- "hyperlight-m/side": {
-  "pdfPage": 35,
-  "box": [
-   0.0597,
-   0.2533,
-   0.4176,
-   0.6897
-  ],
-  "w": 1600,
-  "h": 1333
- },
- "nanopix/main": {
-  "pdfPage": 36,
-  "box": [
-   0.024,
-   0.2097,
-   0.4996,
-   0.96
-  ],
-  "w": 1484,
-  "h": 1600
- },
- "nanopix/ip68": {
-  "pdfPage": 37,
-  "box": [
-   0.0597,
-   0.3842,
-   0.4176,
-   0.7855
-  ],
-  "w": 1600,
-  "h": 1052
- },
- "nanopix-e-1-3/main": {
-  "pdfPage": 38,
-  "box": [
-   0.1375,
-   0.2012,
-   0.4292,
-   0.7855
-  ],
-  "w": 1168,
-  "h": 1600
- },
- "nanopix-m/main": {
-  "pdfPage": 39,
-  "box": [
-   0.1433,
-   0.2618,
-   0.4996,
-   0.9164
-  ],
-  "w": 1274,
-  "h": 1600
- },
- "nanopix-m/sizes": {
-  "pdfPage": 40,
-  "box": [
-   0.0539,
-   0.0958,
-   0.4532,
-   0.5588
-  ],
-  "w": 1600,
-  "h": 1268
- },
- "helios-500/main": {
-  "pdfPage": 41,
-  "box": [
-   0.0,
-   0.2182,
-   0.4416,
-   0.8727
-  ],
-  "w": 1579,
-  "h": 1600
- },
- "helios-500/views": {
-  "pdfPage": 42,
-  "box": [
-   0.0895,
-   0.0958,
-   0.4176,
-   1.0
-  ],
-  "w": 849,
-  "h": 1600
- },
- "helios-500/top": {
-  "pdfPage": 43,
-  "box": [
-   0.0,
-   0.1576,
-   0.4772,
-   1.0
-  ],
-  "w": 1326,
-  "h": 1600
- },
- "helios-680/main": {
-  "pdfPage": 44,
-  "box": [
-   0.0116,
-   0.2885,
-   0.4996,
-   0.8376
-  ],
-  "w": 1600,
-  "h": 1231
- },
- "helios-680/front": {
-  "pdfPage": 45,
-  "box": [
-   0.256,
-   0.0703,
-   0.4772,
-   0.9248
-  ],
-  "w": 606,
-  "h": 1600
- },
- "acuvision-x/main": {
-  "pdfPage": 46,
-  "box": [
-   0.1011,
-   0.2012,
-   0.4714,
-   0.9418
-  ],
-  "w": 1171,
-  "h": 1600
- },
- "acuvision-x/front": {
-  "pdfPage": 50,
-  "box": [
-   0.0539,
-   0.0,
-   0.4325,
-   0.8376
-  ],
-  "w": 1058,
-  "h": 1600
- },
- "acuvision-x/head": {
-  "pdfPage": 46,
-  "box": [
-   0.8053,
-   0.4885,
-   0.966,
-   0.9164
-  ],
-  "w": 776,
-  "h": 1412
- },
- "acuvision-x/optics": {
-  "pdfPage": 47,
-  "box": [
-   0.0298,
-   0.0436,
-   0.1906,
-   0.4497
-  ],
-  "w": 776,
-  "h": 1340
- },
- "acuvision-x/overview": {
-  "pdfPage": 49,
-  "box": [
-   0.0298,
-   0.0436,
-   0.4772,
-   0.9297
-  ],
-  "w": 1182,
-  "h": 1600
- },
- "acuvision-x/mounting": {
-  "pdfPage": 49,
-  "box": [
-   0.5236,
-   0.0436,
-   0.9718,
-   0.9297
-  ],
-  "w": 1184,
-  "h": 1600
- },
- "brilliance/main": {
-  "pdfPage": 51,
-  "box": [
-   0.0597,
-   0.3055,
-   0.4772,
-   0.9164
-  ],
-  "w": 1600,
-  "h": 1600
- },
- "brilliance-bp/main": {
-  "pdfPage": 52,
-  "box": [
-   0.1011,
-   0.2618,
-   0.5012,
-   0.6461
-  ],
-  "w": 1600,
-  "h": 1050
- },
- "brilliance-48-pro/main": {
-  "pdfPage": 53,
-  "box": [
-   0.0,
-   0.3224,
-   0.4996,
-   0.7988
-  ],
-  "w": 1206,
-  "h": 786
- },
- "softouch/main": {
-  "pdfPage": 54,
-  "box": [
-   0.1193,
-   0.1915,
-   0.4648,
-   0.7152
-  ],
-  "w": 1544,
-  "h": 1600
- },
- "wireless-z-plus/main": {
-  "pdfPage": 55,
-  "box": [
-   0.0597,
-   0.3745,
-   0.4996,
-   0.8982
-  ],
-  "w": 1600,
-  "h": 1302
- },
- "motorsurg/main": {
-  "pdfPage": 56,
-  "box": [
-   0.024,
-   0.2097,
-   0.483,
-   0.663
-  ],
-  "w": 1600,
-  "h": 1080
- },
- "motorsurg/set": {
-  "pdfPage": 57,
-  "box": [
-   0.0356,
-   0.297,
-   0.4772,
-   0.8376
-  ],
-  "w": 1600,
-  "h": 1339
- },
- "e-flow/main": {
-  "pdfPage": 58,
-  "box": [
-   0.0356,
-   0.2448,
-   0.4714,
-   0.8727
-  ],
-  "w": 1600,
-  "h": 1576
- },
- "motorturbo-e-asp1/main": {
-  "pdfPage": 59,
-  "box": [
-   0.0356,
-   0.2182,
-   0.4946,
-   1.0
-  ],
-  "w": 1374,
-  "h": 1600
- },
- "motorturbo-e-asp1/e-asp1": {
-  "pdfPage": 60,
-  "box": [
-   0.0779,
-   0.0788,
-   0.4176,
-   1.0
-  ],
-  "w": 863,
-  "h": 1600
- },
- "space-pack/scene": {
-  "pdfPage": 24,
-  "box": [
-   0.0895,
-   0.2267,
-   0.4648,
-   0.9418
-  ],
-  "w": 1228,
-  "h": 1600
- },
- "fast-fill/scene": {
-  "pdfPage": 21,
-  "box": [
-   0.1972,
-   0.1394,
-   0.4946,
-   0.96
-  ],
-  "w": 848,
-  "h": 1600
- },
- "e-sanit/main": {
-  "pdfPage": 61,
-  "box": [
-   0.0597,
-   0.2885,
-   0.4474,
-   0.7236
-  ],
-  "w": 1600,
-  "h": 1227
- },
- "brand/gamma": {
-  "pdfPage": 3,
-  "box": [
-   0.0,
-   0.0,
-   1.0,
-   1.0
-  ],
-  "w": 1207,
-  "h": 825
- },
- "brand/cover": {
-  "pdfPage": 1,
-  "box": [
-   0.4996,
-   0.0,
-   1.0,
-   1.0
-  ],
-  "w": 604,
-  "h": 825
- },
- "brand/index": {
-  "pdfPage": 2,
-  "box": [
-   0.0,
-   0.0,
-   1.0,
-   1.0
-  ],
-  "w": 1207,
-  "h": 825
- },
- "helios-700/main": {
-  "pdfPage": 1,
-  "box": null,
-  "w": 1505,
-  "h": 1600,
-  "doc": "helios-700"
- },
- "helios-700/scene": {
-  "pdfPage": 3,
-  "box": null,
-  "w": 1241,
-  "h": 680,
-  "doc": "helios-700"
- },
- "helios-700/side": {
-  "pdfPage": 6,
-  "box": null,
-  "w": 1600,
-  "h": 904,
-  "doc": "helios-700"
- },
- "helios-700/detail": {
-  "pdfPage": 4,
-  "box": null,
-  "w": 1600,
-  "h": 510,
-  "doc": "helios-700"
- },
- "helios-700/accessories": {
-  "pdfPage": 5,
-  "box": null,
-  "w": 1132,
-  "h": 1600,
-  "doc": "helios-700"
- },
- "helios-700/set": {
-  "pdfPage": 5,
-  "box": null,
-  "w": 1290,
-  "h": 912,
-  "doc": "helios-700"
- },
- "helios-700/top": {
-  "pdfPage": 5,
-  "box": null,
-  "w": 1600,
-  "h": 1129,
-  "doc": "helios-700"
- },
- "helios-700/views": {
-  "pdfPage": 5,
-  "box": null,
-  "w": 1131,
-  "h": 1600,
-  "doc": "helios-700"
- },
- "sidelab-p1/main": {
-  "pdfPage": 3,
-  "box": null,
-  "w": 1230,
-  "h": 1450,
-  "doc": "sidelab-p1"
- },
- "sidelab-p1/detail": {
-  "pdfPage": 2,
-  "box": null,
-  "w": 1600,
-  "h": 1249,
-  "doc": "sidelab-p1"
- },
- "sidelab-p1/accessories": {
-  "pdfPage": 1,
-  "box": null,
-  "w": 1091,
-  "h": 1600,
-  "doc": "sidelab-p1"
- },
- "sidelab-p1/set": {
-  "pdfPage": 3,
-  "box": null,
-  "w": 1360,
-  "h": 916,
-  "doc": "sidelab-p1"
- },
- "sidelab-p1/top": {
-  "pdfPage": 3,
-  "box": null,
-  "w": 1352,
-  "h": 916,
-  "doc": "sidelab-p1"
- },
- "sidelab-p1/scene": {
-  "pdfPage": 2,
-  "box": null,
-  "w": 1600,
-  "h": 1078,
-  "doc": "sidelab-p1"
- },
- "sidelab-p1/views": {
-  "pdfPage": 2,
-  "box": null,
-  "w": 1360,
-  "h": 1240,
-  "doc": "sidelab-p1"
- },
- "sidelab-p1/side": {
-  "pdfPage": 2,
-  "box": null,
-  "w": 1420,
-  "h": 1500,
-  "doc": "sidelab-p1"
- },
- "capsulas-pps/main": {
-  "pdfPage": 1,
-  "box": null,
-  "w": 1091,
-  "h": 1600,
-  "doc": "sidelab-p1"
- },
- "e-sanit/front": {
-  "pdfPage": 1,
-  "box": null,
-  "w": 1550,
-  "h": 1410,
-  "doc": "e-sanit"
- },
- "e-sanit/set": {
-  "pdfPage": 2,
-  "box": null,
-  "w": 1600,
-  "h": 737,
-  "doc": "e-sanit"
- },
- "e-sanit/side": {
-  "pdfPage": 3,
-  "box": null,
-  "w": 1200,
-  "h": 1080,
-  "doc": "e-sanit"
- },
- "e-sanit/detail": {
-  "pdfPage": 4,
-  "box": null,
-  "w": 1600,
-  "h": 459,
-  "doc": "e-sanit"
- },
- "findpex/catalogo": {
-  "pdfPage": 4,
-  "box": [
-   0.0713,
-   0.2533,
-   0.4416,
-   0.6364
-  ],
-  "w": 1600,
-  "h": 1131
- },
- "findpex/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "e-pex/catalogo": {
-  "pdfPage": 5,
-  "box": [
-   0.0895,
-   0.3842,
-   0.4532,
-   0.6982
-  ],
-  "w": 1600,
-  "h": 944
- },
- "e-pex/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "airpex/catalogo": {
-  "pdfPage": 6,
-  "box": [
-   0.1309,
-   0.3139,
-   0.3695,
-   0.8291
-  ],
-  "w": 1084,
-  "h": 1600
- },
- "airpex/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "e-xtreme/catalogo": {
-  "pdfPage": 8,
-  "box": [
-   0.0779,
-   0.2788,
-   0.4292,
-   0.8727
-  ],
-  "w": 1384,
-  "h": 1600
- },
- "e-xtreme/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "e-connect/catalogo": {
-  "pdfPage": 9,
-  "box": [
-   0.1193,
-   0.2097,
-   0.4648,
-   0.8376
-  ],
-  "w": 1288,
-  "h": 1600
- },
- "e-connect/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "e-connect-s/catalogo": {
-  "pdfPage": 10,
-  "box": [
-   0.2328,
-   0.2267,
-   0.4532,
-   0.8291
-  ],
-  "w": 856,
-  "h": 1600
- },
- "e-connect-s/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "e-connect-s-plus/catalogo": {
-  "pdfPage": 11,
-  "box": [
-   0.1674,
-   0.2352,
-   0.3339,
-   0.8024
-  ],
-  "w": 687,
-  "h": 1600
- },
- "e-connect-s-plus/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "e-value/catalogo": {
-  "pdfPage": 12,
-  "box": [
-   0.2237,
-   0.2267,
-   0.3339,
-   0.8727
-  ],
-  "w": 399,
-  "h": 1600
- },
- "e-value/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "e-value-e/catalogo": {
-  "pdfPage": 13,
-  "box": [
-   0.2146,
-   0.223,
-   0.2983,
-   0.9079
-  ],
-  "w": 286,
-  "h": 1600
- },
- "e-value-e/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "fast-pack-pro/catalogo": {
-  "pdfPage": 20,
-  "box": [
-   0.227,
-   0.1576,
-   0.4772,
-   0.8545
-  ],
-  "w": 840,
-  "h": 1600
- },
- "fast-pack-pro/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "surfyone/catalogo": {
-  "pdfPage": 15,
-  "box": [
-   0.0597,
-   0.2097,
-   0.4888,
-   0.6461
-  ],
-  "w": 1600,
-  "h": 1112
- },
- "surfyone/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "ultra-x/catalogo": {
-  "pdfPage": 14,
-  "box": [
-   0.2858,
-   0.3491,
-   0.4946,
-   0.9418
-  ],
-  "w": 825,
-  "h": 1600
- },
- "ultra-x/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "fast-fill/catalogo": {
-  "pdfPage": 21,
-  "box": [
-   0.5244,
-   0.0448,
-   0.6512,
-   0.9261
-  ],
-  "w": 337,
-  "h": 1600
- },
- "fast-fill/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "space-fill/catalogo": {
-  "pdfPage": 25,
-  "box": [
-   0.5244,
-   0.0448,
-   0.6512,
-   0.9261
-  ],
-  "w": 337,
-  "h": 1600
- },
- "space-fill/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "space-pack/catalogo": {
-  "pdfPage": 24,
-  "box": [
-   0.5244,
-   0.0448,
-   0.6512,
-   0.9261
-  ],
-  "w": 337,
-  "h": 1600
- },
- "space-pack/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "conos-gutapercha/catalogo": {
-  "pdfPage": 27,
-  "box": [
-   0.1011,
-   0.2012,
-   0.3099,
-   0.497
-  ],
-  "w": 1008,
-  "h": 976
- },
- "conos-gutapercha/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "hyperlight/catalogo": {
-  "pdfPage": 31,
-  "box": [
-   0.0713,
-   0.2885,
-   0.3819,
-   0.663
-  ],
-  "w": 1500,
-  "h": 1236
- },
- "hyperlight/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "curingpen-e/catalogo": {
-  "pdfPage": 29,
-  "box": [
-   0.2502,
-   0.1661,
-   0.4176,
-   0.8727
-  ],
-  "w": 554,
-  "h": 1600
- },
- "curingpen-e/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "puntas-papel/catalogo": {
-  "pdfPage": 27,
-  "box": [
-   0.6205,
-   0.1745,
-   0.8583,
-   0.4715
-  ],
-  "w": 1148,
-  "h": 980
- },
- "puntas-papel/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "curingpen-x/catalogo": {
-  "pdfPage": 30,
-  "box": [
-   0.2254,
-   0.2352,
-   0.3339,
-   0.8642
-  ],
-  "w": 404,
-  "h": 1600
- },
- "curingpen-x/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "curingpen/catalogo": {
-  "pdfPage": 28,
-  "box": [
-   0.2328,
-   0.1479,
-   0.4176,
-   0.96
-  ],
-  "w": 533,
-  "h": 1600
- },
- "curingpen/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- },
- "puntas-ultrasonicas/catalogo": {
-  "pdfPage": 18,
-  "box": [
-   0.0298,
-   0.0788,
-   0.3579,
-   0.6982
-  ],
-  "w": 1240,
-  "h": 1600
- },
- "puntas-ultrasonicas/main": {
-  "pdfPage": null,
-  "box": null,
-  "w": 1374,
-  "h": 1145,
-  "doc": "propia"
- }
+  "findpex/detail": {
+    "pdfPage": 4,
+    "box": [
+      0.5244,
+      0.0485,
+      0.6769,
+      0.3188
+    ],
+    "w": 736,
+    "h": 892
+  },
+  "e-pex/detail": {
+    "pdfPage": 5,
+    "box": [
+      0.5244,
+      0.0485,
+      0.6769,
+      0.2182
+    ],
+    "w": 736,
+    "h": 560
+  },
+  "airpex/accessories": {
+    "pdfPage": 6,
+    "box": [
+      0.5244,
+      0.4885,
+      1.0,
+      0.8727
+    ],
+    "w": 1600,
+    "h": 884
+  },
+  "e-style-e-flex/main": {
+    "pdfPage": 7,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "w": 1600,
+    "h": 1008
+  },
+  "ultramint/main": {
+    "pdfPage": 16,
+    "box": [
+      0.024,
+      0.2352,
+      0.4292,
+      0.9248
+    ],
+    "w": 1375,
+    "h": 1600
+  },
+  "ultramint/handpieces": {
+    "pdfPage": 17,
+    "box": [
+      0.0,
+      0.0,
+      0.4996,
+      0.7333
+    ],
+    "w": 1206,
+    "h": 1210
+  },
+  "fast-pack-pro/family": {
+    "pdfPage": 19,
+    "box": [
+      0.5244,
+      0.0788,
+      0.9544,
+      0.8727
+    ],
+    "w": 1268,
+    "h": 1600
+  },
+  "fast-fill/family": {
+    "pdfPage": 19,
+    "box": [
+      0.5244,
+      0.0788,
+      0.9544,
+      0.8727
+    ],
+    "w": 1268,
+    "h": 1600
+  },
+  "space-pack/family": {
+    "pdfPage": 23,
+    "box": [
+      0.5841,
+      0.1139,
+      0.942,
+      0.7588
+    ],
+    "w": 1299,
+    "h": 1600
+  },
+  "space-fill/family": {
+    "pdfPage": 26,
+    "box": [
+      0.1251,
+      0.0606,
+      0.3753,
+      0.6897
+    ],
+    "w": 931,
+    "h": 1600
+  },
+  "hyperlight/side": {
+    "pdfPage": 32,
+    "box": [
+      0.1135,
+      0.2885,
+      0.459,
+      0.7333
+    ],
+    "w": 1600,
+    "h": 1408
+  },
+  "hyperlight-m/side": {
+    "pdfPage": 35,
+    "box": [
+      0.0597,
+      0.2533,
+      0.4176,
+      0.6897
+    ],
+    "w": 1600,
+    "h": 1333
+  },
+  "nanopix/ip68": {
+    "pdfPage": 37,
+    "box": [
+      0.0597,
+      0.3842,
+      0.4176,
+      0.7855
+    ],
+    "w": 1600,
+    "h": 1052
+  },
+  "nanopix-m/sizes": {
+    "pdfPage": 40,
+    "box": [
+      0.0539,
+      0.0958,
+      0.4532,
+      0.5588
+    ],
+    "w": 1600,
+    "h": 1268
+  },
+  "helios-500/views": {
+    "pdfPage": 42,
+    "box": [
+      0.0895,
+      0.0958,
+      0.4176,
+      1.0
+    ],
+    "w": 849,
+    "h": 1600
+  },
+  "helios-500/top": {
+    "pdfPage": 43,
+    "box": [
+      0.0,
+      0.1576,
+      0.4772,
+      1.0
+    ],
+    "w": 1326,
+    "h": 1600
+  },
+  "helios-680/front": {
+    "pdfPage": 45,
+    "box": [
+      0.256,
+      0.0703,
+      0.4772,
+      0.9248
+    ],
+    "w": 606,
+    "h": 1600
+  },
+  "acuvision-x/front": {
+    "pdfPage": 50,
+    "box": [
+      0.0539,
+      0.0,
+      0.4325,
+      0.8376
+    ],
+    "w": 1058,
+    "h": 1600
+  },
+  "acuvision-x/head": {
+    "pdfPage": 46,
+    "box": [
+      0.8053,
+      0.4885,
+      0.966,
+      0.9164
+    ],
+    "w": 776,
+    "h": 1412
+  },
+  "acuvision-x/optics": {
+    "pdfPage": 47,
+    "box": [
+      0.0298,
+      0.0436,
+      0.1906,
+      0.4497
+    ],
+    "w": 776,
+    "h": 1340
+  },
+  "acuvision-x/overview": {
+    "pdfPage": 49,
+    "box": [
+      0.0298,
+      0.0436,
+      0.4772,
+      0.9297
+    ],
+    "w": 1182,
+    "h": 1600
+  },
+  "acuvision-x/mounting": {
+    "pdfPage": 49,
+    "box": [
+      0.5236,
+      0.0436,
+      0.9718,
+      0.9297
+    ],
+    "w": 1184,
+    "h": 1600
+  },
+  "motorsurg/set": {
+    "pdfPage": 57,
+    "box": [
+      0.0356,
+      0.297,
+      0.4772,
+      0.8376
+    ],
+    "w": 1600,
+    "h": 1339
+  },
+  "motorturbo-e-asp1/e-asp1": {
+    "pdfPage": 60,
+    "box": [
+      0.0779,
+      0.0788,
+      0.4176,
+      1.0
+    ],
+    "w": 863,
+    "h": 1600
+  },
+  "space-pack/scene": {
+    "pdfPage": 24,
+    "box": [
+      0.0895,
+      0.2267,
+      0.4648,
+      0.9418
+    ],
+    "w": 1228,
+    "h": 1600
+  },
+  "fast-fill/scene": {
+    "pdfPage": 21,
+    "box": [
+      0.1972,
+      0.1394,
+      0.4946,
+      0.96
+    ],
+    "w": 848,
+    "h": 1600
+  },
+  "e-sanit/main": {
+    "pdfPage": 61,
+    "box": [
+      0.0597,
+      0.2885,
+      0.4474,
+      0.7236
+    ],
+    "w": 1600,
+    "h": 1227
+  },
+  "brand/gamma": {
+    "pdfPage": 3,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "w": 1207,
+    "h": 825
+  },
+  "brand/cover": {
+    "pdfPage": 1,
+    "box": [
+      0.4996,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "w": 604,
+    "h": 825
+  },
+  "brand/index": {
+    "pdfPage": 2,
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "w": 1207,
+    "h": 825
+  },
+  "helios-700/scene": {
+    "pdfPage": 3,
+    "box": null,
+    "w": 1241,
+    "h": 680,
+    "doc": "helios-700"
+  },
+  "helios-700/side": {
+    "pdfPage": 6,
+    "box": null,
+    "w": 1600,
+    "h": 904,
+    "doc": "helios-700"
+  },
+  "helios-700/detail": {
+    "pdfPage": 4,
+    "box": null,
+    "w": 1600,
+    "h": 510,
+    "doc": "helios-700"
+  },
+  "helios-700/accessories": {
+    "pdfPage": 5,
+    "box": null,
+    "w": 1132,
+    "h": 1600,
+    "doc": "helios-700"
+  },
+  "helios-700/set": {
+    "pdfPage": 5,
+    "box": null,
+    "w": 1290,
+    "h": 912,
+    "doc": "helios-700"
+  },
+  "helios-700/top": {
+    "pdfPage": 5,
+    "box": null,
+    "w": 1600,
+    "h": 1129,
+    "doc": "helios-700"
+  },
+  "helios-700/views": {
+    "pdfPage": 5,
+    "box": null,
+    "w": 1131,
+    "h": 1600,
+    "doc": "helios-700"
+  },
+  "sidelab-p1/detail": {
+    "pdfPage": 2,
+    "box": null,
+    "w": 1600,
+    "h": 1249,
+    "doc": "sidelab-p1"
+  },
+  "sidelab-p1/accessories": {
+    "pdfPage": 1,
+    "box": null,
+    "w": 1091,
+    "h": 1600,
+    "doc": "sidelab-p1"
+  },
+  "sidelab-p1/set": {
+    "pdfPage": 3,
+    "box": null,
+    "w": 1360,
+    "h": 916,
+    "doc": "sidelab-p1"
+  },
+  "sidelab-p1/top": {
+    "pdfPage": 3,
+    "box": null,
+    "w": 1352,
+    "h": 916,
+    "doc": "sidelab-p1"
+  },
+  "sidelab-p1/scene": {
+    "pdfPage": 2,
+    "box": null,
+    "w": 1600,
+    "h": 1078,
+    "doc": "sidelab-p1"
+  },
+  "sidelab-p1/views": {
+    "pdfPage": 2,
+    "box": null,
+    "w": 1360,
+    "h": 1240,
+    "doc": "sidelab-p1"
+  },
+  "sidelab-p1/side": {
+    "pdfPage": 2,
+    "box": null,
+    "w": 1420,
+    "h": 1500,
+    "doc": "sidelab-p1"
+  },
+  "e-sanit/front": {
+    "pdfPage": 1,
+    "box": null,
+    "w": 1550,
+    "h": 1410,
+    "doc": "e-sanit"
+  },
+  "e-sanit/set": {
+    "pdfPage": 2,
+    "box": null,
+    "w": 1600,
+    "h": 737,
+    "doc": "e-sanit"
+  },
+  "e-sanit/side": {
+    "pdfPage": 3,
+    "box": null,
+    "w": 1200,
+    "h": 1080,
+    "doc": "e-sanit"
+  },
+  "e-sanit/detail": {
+    "pdfPage": 4,
+    "box": null,
+    "w": 1600,
+    "h": 459,
+    "doc": "e-sanit"
+  },
+  "findpex/catalogo": {
+    "pdfPage": 4,
+    "box": [
+      0.0713,
+      0.2533,
+      0.4416,
+      0.6364
+    ],
+    "w": 1600,
+    "h": 1131
+  },
+  "findpex/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "e-pex/catalogo": {
+    "pdfPage": 5,
+    "box": [
+      0.0895,
+      0.3842,
+      0.4532,
+      0.6982
+    ],
+    "w": 1600,
+    "h": 944
+  },
+  "e-pex/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "airpex/catalogo": {
+    "pdfPage": 6,
+    "box": [
+      0.1309,
+      0.3139,
+      0.3695,
+      0.8291
+    ],
+    "w": 1084,
+    "h": 1600
+  },
+  "airpex/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "e-xtreme/catalogo": {
+    "pdfPage": 8,
+    "box": [
+      0.0779,
+      0.2788,
+      0.4292,
+      0.8727
+    ],
+    "w": 1384,
+    "h": 1600
+  },
+  "e-xtreme/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "e-connect/catalogo": {
+    "pdfPage": 9,
+    "box": [
+      0.1193,
+      0.2097,
+      0.4648,
+      0.8376
+    ],
+    "w": 1288,
+    "h": 1600
+  },
+  "e-connect/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "e-connect-s/catalogo": {
+    "pdfPage": 10,
+    "box": [
+      0.2328,
+      0.2267,
+      0.4532,
+      0.8291
+    ],
+    "w": 856,
+    "h": 1600
+  },
+  "e-connect-s/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "e-connect-s-plus/catalogo": {
+    "pdfPage": 11,
+    "box": [
+      0.1674,
+      0.2352,
+      0.3339,
+      0.8024
+    ],
+    "w": 687,
+    "h": 1600
+  },
+  "e-connect-s-plus/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "e-value/catalogo": {
+    "pdfPage": 12,
+    "box": [
+      0.2237,
+      0.2267,
+      0.3339,
+      0.8727
+    ],
+    "w": 399,
+    "h": 1600
+  },
+  "e-value/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "e-value-e/catalogo": {
+    "pdfPage": 13,
+    "box": [
+      0.2146,
+      0.223,
+      0.2983,
+      0.9079
+    ],
+    "w": 286,
+    "h": 1600
+  },
+  "e-value-e/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "fast-pack-pro/catalogo": {
+    "pdfPage": 20,
+    "box": [
+      0.227,
+      0.1576,
+      0.4772,
+      0.8545
+    ],
+    "w": 840,
+    "h": 1600
+  },
+  "fast-pack-pro/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "surfyone/catalogo": {
+    "pdfPage": 15,
+    "box": [
+      0.0597,
+      0.2097,
+      0.4888,
+      0.6461
+    ],
+    "w": 1600,
+    "h": 1112
+  },
+  "surfyone/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "ultra-x/catalogo": {
+    "pdfPage": 14,
+    "box": [
+      0.2858,
+      0.3491,
+      0.4946,
+      0.9418
+    ],
+    "w": 825,
+    "h": 1600
+  },
+  "ultra-x/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "fast-fill/catalogo": {
+    "pdfPage": 21,
+    "box": [
+      0.5244,
+      0.0448,
+      0.6512,
+      0.9261
+    ],
+    "w": 337,
+    "h": 1600
+  },
+  "fast-fill/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "space-fill/catalogo": {
+    "pdfPage": 25,
+    "box": [
+      0.5244,
+      0.0448,
+      0.6512,
+      0.9261
+    ],
+    "w": 337,
+    "h": 1600
+  },
+  "space-fill/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "space-pack/catalogo": {
+    "pdfPage": 24,
+    "box": [
+      0.5244,
+      0.0448,
+      0.6512,
+      0.9261
+    ],
+    "w": 337,
+    "h": 1600
+  },
+  "space-pack/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "conos-gutapercha/catalogo": {
+    "pdfPage": 27,
+    "box": [
+      0.1011,
+      0.2012,
+      0.3099,
+      0.497
+    ],
+    "w": 1008,
+    "h": 976
+  },
+  "conos-gutapercha/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "hyperlight/catalogo": {
+    "pdfPage": 31,
+    "box": [
+      0.0713,
+      0.2885,
+      0.3819,
+      0.663
+    ],
+    "w": 1500,
+    "h": 1236
+  },
+  "hyperlight/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "curingpen-e/catalogo": {
+    "pdfPage": 29,
+    "box": [
+      0.2502,
+      0.1661,
+      0.4176,
+      0.8727
+    ],
+    "w": 554,
+    "h": 1600
+  },
+  "curingpen-e/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "puntas-papel/catalogo": {
+    "pdfPage": 27,
+    "box": [
+      0.6205,
+      0.1745,
+      0.8583,
+      0.4715
+    ],
+    "w": 1148,
+    "h": 980
+  },
+  "puntas-papel/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "curingpen-x/catalogo": {
+    "pdfPage": 30,
+    "box": [
+      0.2254,
+      0.2352,
+      0.3339,
+      0.8642
+    ],
+    "w": 404,
+    "h": 1600
+  },
+  "curingpen-x/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "curingpen/catalogo": {
+    "pdfPage": 28,
+    "box": [
+      0.2328,
+      0.1479,
+      0.4176,
+      0.96
+    ],
+    "w": 533,
+    "h": 1600
+  },
+  "curingpen/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "puntas-ultrasonicas/catalogo": {
+    "pdfPage": 18,
+    "box": [
+      0.0298,
+      0.0788,
+      0.3579,
+      0.6982
+    ],
+    "w": 1240,
+    "h": 1600
+  },
+  "puntas-ultrasonicas/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "hyperlight-g/catalogo": {
+    "pdfPage": 33,
+    "box": [
+      0.1011,
+      0.2788,
+      0.4176,
+      0.7855
+    ],
+    "w": 1462,
+    "h": 1600
+  },
+  "hyperlight-g/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "hyperlight-m/catalogo": {
+    "pdfPage": 34,
+    "box": [
+      0.0481,
+      0.3321,
+      0.4176,
+      0.7418
+    ],
+    "w": 1600,
+    "h": 1213
+  },
+  "hyperlight-m/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "nanopix-e-1-3/catalogo": {
+    "pdfPage": 38,
+    "box": [
+      0.1375,
+      0.2012,
+      0.4292,
+      0.7855
+    ],
+    "w": 1168,
+    "h": 1600
+  },
+  "nanopix-e-1-3/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "nanopix-m/catalogo": {
+    "pdfPage": 39,
+    "box": [
+      0.1433,
+      0.2618,
+      0.4996,
+      0.9164
+    ],
+    "w": 1274,
+    "h": 1600
+  },
+  "nanopix-m/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "nanopix/catalogo": {
+    "pdfPage": 36,
+    "box": [
+      0.024,
+      0.2097,
+      0.4996,
+      0.96
+    ],
+    "w": 1484,
+    "h": 1600
+  },
+  "nanopix/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "helios-500/catalogo": {
+    "pdfPage": 41,
+    "box": [
+      0.0,
+      0.2182,
+      0.4416,
+      0.8727
+    ],
+    "w": 1579,
+    "h": 1600
+  },
+  "helios-500/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "helios-680/catalogo": {
+    "pdfPage": 44,
+    "box": [
+      0.0116,
+      0.2885,
+      0.4996,
+      0.8376
+    ],
+    "w": 1600,
+    "h": 1231
+  },
+  "helios-680/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "helios-700/catalogo": {
+    "pdfPage": 1,
+    "box": null,
+    "w": 1505,
+    "h": 1600,
+    "doc": "helios-700"
+  },
+  "helios-700/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "sidelab-p1/catalogo": {
+    "pdfPage": 3,
+    "box": null,
+    "w": 1230,
+    "h": 1450,
+    "doc": "sidelab-p1"
+  },
+  "sidelab-p1/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "capsulas-pps/catalogo": {
+    "pdfPage": 1,
+    "box": null,
+    "w": 1091,
+    "h": 1600,
+    "doc": "sidelab-p1"
+  },
+  "capsulas-pps/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "motorsurg/catalogo": {
+    "pdfPage": 56,
+    "box": [
+      0.024,
+      0.2097,
+      0.483,
+      0.663
+    ],
+    "w": 1600,
+    "h": 1080
+  },
+  "motorsurg/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "e-flow/catalogo": {
+    "pdfPage": 58,
+    "box": [
+      0.0356,
+      0.2448,
+      0.4714,
+      0.8727
+    ],
+    "w": 1600,
+    "h": 1576
+  },
+  "e-flow/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "motorturbo-e-asp1/catalogo": {
+    "pdfPage": 59,
+    "box": [
+      0.0356,
+      0.2182,
+      0.4946,
+      1.0
+    ],
+    "w": 1374,
+    "h": 1600
+  },
+  "motorturbo-e-asp1/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "acuvision-x/catalogo": {
+    "pdfPage": 46,
+    "box": [
+      0.1011,
+      0.2012,
+      0.4714,
+      0.9418
+    ],
+    "w": 1171,
+    "h": 1600
+  },
+  "acuvision-x/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "brilliance/catalogo": {
+    "pdfPage": 51,
+    "box": [
+      0.0597,
+      0.3055,
+      0.4772,
+      0.9164
+    ],
+    "w": 1600,
+    "h": 1600
+  },
+  "brilliance/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "brilliance-48-pro/catalogo": {
+    "pdfPage": 53,
+    "box": [
+      0.0,
+      0.3224,
+      0.4996,
+      0.7988
+    ],
+    "w": 1206,
+    "h": 786
+  },
+  "brilliance-48-pro/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "softouch/catalogo": {
+    "pdfPage": 54,
+    "box": [
+      0.1193,
+      0.1915,
+      0.4648,
+      0.7152
+    ],
+    "w": 1544,
+    "h": 1600
+  },
+  "softouch/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "wireless-z-plus/catalogo": {
+    "pdfPage": 55,
+    "box": [
+      0.0597,
+      0.3745,
+      0.4996,
+      0.8982
+    ],
+    "w": 1600,
+    "h": 1302
+  },
+  "wireless-z-plus/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  },
+  "brilliance-bp/catalogo": {
+    "pdfPage": 52,
+    "box": [
+      0.1011,
+      0.2618,
+      0.5012,
+      0.6461
+    ],
+    "w": 1600,
+    "h": 1050
+  },
+  "brilliance-bp/main": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1374,
+    "h": 1145,
+    "doc": "propia"
+  }
 }
