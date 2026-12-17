@@ -4,6 +4,8 @@ import accentsJson from '../../data-source/accents.json';
 export type Spec = [string, string];
 export type Feature = { t: string; d: string };
 export type Img = { src: string; w: number; h: number; pdfPage: number; box: number[] | null; role: string; doc?: string };
+export type Flow = { title: string; total: string; note: string; steps: { t: string; sub: string; time: string; img: string; href?: string }[] };
+export type Pps = { title: string; sub: string; img: string; claims: string[]; perks: string[]; steps: { t: string; d: string }[]; uses: string; soon: string; stats: [string, string][]; tones: string[]; note: string };
 export type Doc = { id: string; title: string; href: string; pages: number };
 export type Variant = { id: string; name: string; note?: string; specs?: Spec[] };
 export type Presentation = { id: string; name: string; numbers: string[]; colors: string[]; box: string; photo?: string };
@@ -23,7 +25,7 @@ export type Product = {
   hotspots?: string[][]; variants: Variant[]; variantsLabel?: string; presentations?: Presentation[];
   options?: Option[]; groups?: TipGroup[]; included: string[]; optional: string[]; shown: string[];
   notes: string[]; pending: string[]; related: string[]; aliases: string[];
-  images: Img[]; gallery: FabImg[]; doc?: Doc; coneDoc?: { title: string; href: string }; limas?: Limas; alt: string; seoTitle: string; seoDescription: string;
+  images: Img[]; gallery: FabImg[]; doc?: Doc; flow?: Flow; pps?: Pps; modes?: { t: string; d: string; img: string }[]; coneDoc?: { title: string; href: string }; limas?: Limas; alt: string; seoTitle: string; seoDescription: string;
 };
 export type Category = {
   slug: string; n: string; name: string; short: string; cover: string; accent: string; blurb: string;

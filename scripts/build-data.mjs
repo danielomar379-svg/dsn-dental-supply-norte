@@ -12,7 +12,7 @@ const categories = [
   { slug: 'rayos-x', n: '02', name: 'Sistemas de Rayos X', short: 'Rayos X', cover: 'hyperlight-g', accent: '#5B7C99',
     blurb: 'Unidades portátiles de rayos X y sensores intraorales NanoPix.' },
   { slug: 'impresiones-digitales', n: '03', name: 'Impresiones Digitales', short: 'Escáneres', cover: 'helios-500', accent: '#B8A48E',
-    blurb: 'Escáneres intraorales Helios para flujo digital.' },
+    blurb: 'Escáneres intraorales Helios, impresora 3D SideLab P1 y cápsulas PPS para flujo digital.' },
   { slug: 'optica', n: '04', name: 'Óptica', short: 'Óptica', cover: 'brilliance-48-pro', accent: '#C98B5E',
     blurb: 'Microscopio Acuvision X, lupas Brilliance y luces quirúrgicas.' },
   { slug: 'implantes-cirugia', n: '05', name: 'Sistemas de Implantes y Cirugía', short: 'Implantes y cirugía', cover: 'motorsurg', accent: '#4F6B82',

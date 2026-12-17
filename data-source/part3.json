@@ -513,8 +513,391 @@
    "Peso y profundidad de campo tomados del texto descriptivo; la tabla de especificaciones no los repite."
   ],
   "related": [
+   "sidelab-p1",
    "helios-680",
    "helios-500"
+  ]
+ },
+ {
+  "id": "sidelab-p1",
+  "name": "SideLab P1",
+  "aliases": [
+   "SideLab",
+   "Sidelab P1",
+   "impresora 3D",
+   "impresora dental"
+  ],
+  "category": "impresiones-digitales",
+  "subcategory": "Impresión 3D",
+  "kind": "equipo",
+  "tagline": "Impresora 3D · Impresión y curado en un solo equipo",
+  "pdf": [],
+  "folios": "",
+  "doc": {
+   "id": "sidelab-p1",
+   "title": "Información SideLab P1",
+   "href": "/documentos/sidelab-p1.pdf",
+   "pages": 3
+  },
+  "featured": true,
+  "summary": "Impresora 3D de resina con cámara de curado integrada y dos modos de impresión intercambiables, cápsula y plataforma. Con el sistema de cápsulas PPS imprime una corona en 8 a 10 minutos con 30 µm de precisión.",
+  "highlights": [
+   "Impresión y curado en un solo equipo",
+   "Modo cápsula y modo plataforma",
+   "30 µm · 8–10 min por corona"
+  ],
+  "features": [
+   {
+    "t": "Impresión y curado en un solo equipo",
+    "d": "Cámara de curado integrada: la restauración sale de la impresora al curado sin cambiar de equipo."
+   },
+   {
+    "t": "Modo cápsula",
+    "d": "Instalación rápida, sin llenado manual de resina y con menos desperdicio."
+   },
+   {
+    "t": "Modo plataforma",
+    "d": "Mayor área de impresión y configuración flexible."
+   },
+   {
+    "t": "Sistema de cápsulas PPS",
+    "d": "Estereolitografía por presión neumática: hasta 5 coronas por cápsula, reutilizable hasta en 5 ciclos de impresión. Sin llenado manual, cambio rápido y limpio, suministro uniforme."
+   },
+   {
+    "t": "Pantalla LCD 9K",
+    "d": "Con calefacción integrada y luz de 385 y 405 nm."
+   },
+   {
+    "t": "Pantalla táctil de 3.97\"",
+    "d": "Capacitiva y a color."
+   },
+   {
+    "t": "Wi-Fi y USB",
+    "d": "Conectividad inalámbrica y por cable, sin calibración manual."
+   },
+   {
+    "t": "Compacta",
+    "d": "20 × 17 × 25 cm y 4.86 kg."
+   }
+  ],
+  "specGroups": [
+   {
+    "title": "Impresora",
+    "rows": [
+     [
+      "Dimensiones",
+      "20 × 17 × 25 cm"
+     ],
+     [
+      "Peso",
+      "4.86 kg"
+     ],
+     [
+      "Pantalla de impresión",
+      "LCD 9K con calefacción integrada"
+     ],
+     [
+      "Longitud de onda",
+      "385 y 405 nm"
+     ],
+     [
+      "Pantalla de control",
+      "Táctil de 3.97\", capacitiva y a color"
+     ],
+     [
+      "Conectividad",
+      "Wi-Fi y USB"
+     ],
+     [
+      "Calibración",
+      "Sin calibración manual"
+     ],
+     [
+      "Modos de impresión",
+      "Cápsula y plataforma (intercambiables)"
+     ],
+     [
+      "Curado",
+      "Cámara de curado integrada"
+     ]
+    ]
+   },
+   {
+    "title": "Sistema de cápsulas PPS",
+    "rows": [
+     [
+      "Tecnología",
+      "Estereolitografía por presión neumática"
+     ],
+     [
+      "Coronas por cápsula",
+      "Hasta 5"
+     ],
+     [
+      "Reutilización",
+      "Hasta 5 ciclos de impresión"
+     ],
+     [
+      "Impresión de una corona",
+      "8–10 min"
+     ],
+     [
+      "Precisión de impresión",
+      "30 µm"
+     ],
+     [
+      "Resistencia",
+      "200 MPa"
+     ],
+     [
+      "Tonos",
+      "BL1 · A1 · A2 · A3 · B1"
+     ],
+     [
+      "Indicaciones",
+      "Coronas definitivas, coronas sobre implantes e incrustaciones"
+     ]
+    ]
+   }
+  ],
+  "flow": {
+   "title": "Restauración en una sola visita",
+   "total": "Aprox. 20 min",
+   "note": "Los tiempos son orientativos y pueden variar según el caso, las condiciones de trabajo y la experiencia del operador.",
+   "steps": [
+    {
+     "t": "Escaneo",
+     "sub": "Escáner intraoral Helios",
+     "time": "3 min",
+     "img": "/images/products/sidelab-p1/scene.webp",
+     "href": "/productos/impresiones-digitales/helios-700"
+    },
+    {
+     "t": "Diseño con IA",
+     "sub": "AI Crown",
+     "time": "3 min",
+     "img": "/images/products/sidelab-p1/views.webp"
+    },
+    {
+     "t": "Impresión",
+     "sub": "SideLab P1",
+     "time": "8 min",
+     "img": "/images/products/sidelab-p1/side.webp"
+    },
+    {
+     "t": "Fotocurado",
+     "sub": "Cámara de curado integrada",
+     "time": "3 min",
+     "img": "/images/products/sidelab-p1/detail.webp"
+    }
+   ]
+  },
+  "pps": {
+   "title": "Sistema de cápsulas PPS",
+   "sub": "Estereolitografía por presión neumática",
+   "img": "/images/products/sidelab-p1/accessories.webp",
+   "claims": [
+    "Hasta 5 coronas por cápsula",
+    "Reutilizable hasta en 5 ciclos de impresión"
+   ],
+   "perks": [
+    "Sin llenado manual",
+    "Cambio rápido y limpio",
+    "Suministro uniforme"
+   ],
+   "steps": [
+    {
+     "t": "Presión",
+     "d": "La presión neumática actúa sobre la cápsula."
+    },
+    {
+     "t": "Llenado",
+     "d": "La resina de alta viscosidad llega a la zona de impresión."
+    },
+    {
+     "t": "Formación",
+     "d": "El flujo constante permite formar capas uniformes."
+    },
+    {
+     "t": "Precisión",
+     "d": "La dosificación controlada favorece resultados repetibles."
+    }
+   ],
+   "uses": "Coronas definitivas, coronas sobre implantes e incrustaciones.",
+   "soon": "Puentes en cápsula próximamente.",
+   "stats": [
+    [
+     "8–10 min",
+     "Impresión de una corona"
+    ],
+    [
+     "30 µm",
+     "Precisión de impresión"
+    ],
+    [
+     "200 MPa",
+     "Resistencia"
+    ]
+   ],
+   "tones": [
+    "BL1",
+    "A1",
+    "A2",
+    "A3",
+    "B1"
+   ],
+   "note": "Datos de pruebas internas. Los resultados varían según el material, la geometría y los parámetros de impresión."
+  },
+  "modes": [
+   {
+    "t": "Modo cápsula",
+    "d": "Instalación rápida, sin llenado manual de resina y con menos desperdicio.",
+    "img": "/images/products/sidelab-p1/set.webp"
+   },
+   {
+    "t": "Modo plataforma",
+    "d": "Mayor área de impresión y configuración flexible.",
+    "img": "/images/products/sidelab-p1/top.webp"
+   }
+  ],
+  "included": [],
+  "notes": [
+   "Velocidad, precisión y resistencia del sistema PPS son datos de pruebas internas del fabricante; los resultados varían según el material, la geometría y los parámetros de impresión.",
+   "Las aplicaciones dependen del software, los materiales y los procesos validados.",
+   "Puentes en cápsula: anunciados como «próximamente»."
+  ],
+  "related": [
+   "capsulas-pps",
+   "helios-700",
+   "helios-680"
+  ]
+ },
+ {
+  "id": "capsulas-pps",
+  "name": "Cápsulas PPS",
+  "aliases": [
+   "Cápsulas SideLab",
+   "CeramicPro",
+   "PPS",
+   "cápsula de resina"
+  ],
+  "category": "impresiones-digitales",
+  "subcategory": "Consumibles de impresión 3D",
+  "kind": "consumible",
+  "tagline": "Cápsulas de resina para SideLab P1 · 5 tonos naturales",
+  "pdf": [],
+  "folios": "",
+  "doc": {
+   "id": "sidelab-p1",
+   "title": "Información SideLab P1",
+   "href": "/documentos/sidelab-p1.pdf",
+   "pages": 3
+  },
+  "summary": "Cápsulas de resina para el modo cápsula de SideLab P1: hasta 5 coronas por cápsula y reutilizables hasta en 5 ciclos de impresión, en los tonos BL1, A1, A2, A3 y B1.",
+  "highlights": [
+   "Hasta 5 coronas por cápsula",
+   "5 tonos naturales",
+   "Sin llenado manual"
+  ],
+  "features": [
+   {
+    "t": "Hasta 5 coronas por cápsula",
+    "d": "Reutilizable hasta en 5 ciclos de impresión."
+   },
+   {
+    "t": "Sin llenado manual",
+    "d": "Cambio rápido y limpio, con suministro uniforme de resina."
+   },
+   {
+    "t": "Indicaciones",
+    "d": "Coronas definitivas, coronas sobre implantes e incrustaciones. Puentes en cápsula próximamente."
+   }
+  ],
+  "variantsLabel": "Tono",
+  "variants": [
+   {
+    "id": "bl1",
+    "name": "Cápsula PPS BL1",
+    "specs": [
+     [
+      "Tono",
+      "BL1"
+     ]
+    ]
+   },
+   {
+    "id": "a1",
+    "name": "Cápsula PPS A1",
+    "specs": [
+     [
+      "Tono",
+      "A1"
+     ]
+    ]
+   },
+   {
+    "id": "a2",
+    "name": "Cápsula PPS A2",
+    "specs": [
+     [
+      "Tono",
+      "A2"
+     ]
+    ]
+   },
+   {
+    "id": "a3",
+    "name": "Cápsula PPS A3",
+    "specs": [
+     [
+      "Tono",
+      "A3"
+     ]
+    ]
+   },
+   {
+    "id": "b1",
+    "name": "Cápsula PPS B1",
+    "specs": [
+     [
+      "Tono",
+      "B1"
+     ]
+    ]
+   }
+  ],
+  "specs": [
+   [
+    "Equipo",
+    "SideLab P1 (modo cápsula)"
+   ],
+   [
+    "Coronas por cápsula",
+    "Hasta 5"
+   ],
+   [
+    "Reutilización",
+    "Hasta 5 ciclos de impresión"
+   ],
+   [
+    "Tonos",
+    "BL1 · A1 · A2 · A3 · B1"
+   ],
+   [
+    "Resistencia",
+    "200 MPa"
+   ],
+   [
+    "Precisión de impresión",
+    "30 µm"
+   ]
+  ],
+  "notes": [
+   "Datos de pruebas internas del fabricante. Los resultados varían según el material, la geometría y los parámetros de impresión.",
+   "El material no especifica el contenido de resina por cápsula; confirmar con DSN al cotizar."
+  ],
+  "related": [
+   "sidelab-p1"
   ]
  },
  {

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Icon } from '@/components/Icon';
 import { HeroStage, HeliosDuo, AcuvisionTour, RefFinder, Reveal, Rail, Marquee, LimasTeaser, type Scene, type DuoSide, type TourStep, type LineTeaser } from '@/components/home';
 import { Stagger, CountUp } from '@/components/motion';
+import { FlowTimeline } from '@/components/SideLab';
 import { ProductCard } from '@/components/ProductCard';
 import { categories, products, getProduct, mainImage, heroImage, accentOf, productHref, refs, type Product } from '@/lib/catalog';
 import { toCard } from '@/lib/cards';
@@ -135,10 +136,24 @@ export default async function Home() {
         </div>
       </section>
 
+      <section className="sec flow-sec" aria-labelledby="sl">
+        <div className="wrap">
+          <div className="sec-head">
+            <div><span className="eyebrow">04 · Impresión 3D</span><h2 id="sl">Restauración en una sola visita</h2></div>
+            <p>Escanea con Helios, diseña con IA e imprime y fotocura en SideLab P1, la impresora con cámara de curado integrada.</p>
+          </div>
+          <FlowTimeline flow={getProduct('sidelab-p1')!.flow!} compact />
+          <p style={{ marginTop: 24, display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+            <Link className="btn" href={productHref(getProduct('sidelab-p1')!)}>Conocer SideLab P1 <Icon name="arrow" /></Link>
+            <Link className="btn btn-ghost" href={productHref(getProduct('capsulas-pps')!)}>Cápsulas PPS en 5 tonos</Link>
+          </p>
+        </div>
+      </section>
+
       <section className="sec dark" aria-labelledby="acu">
         <div className="wrap">
           <div className="sec-head">
-            <div><span className="eyebrow">04 · Óptica</span><h2 id="acu">Acuvision X, de cerca</h2></div>
+            <div><span className="eyebrow">05 · Óptica</span><h2 id="acu">Acuvision X, de cerca</h2></div>
             <p>Desplázate para recorrer el microscopio: óptica, iluminación, controles y opciones de montaje, con las fotos y planos del catálogo.</p>
           </div>
           <AcuvisionTour steps={steps} />
@@ -152,7 +167,7 @@ export default async function Home() {
       <section className="sec" aria-labelledby="ref">
         <div className="wrap finder">
           <div style={{ display: 'grid', gap: 16 }}>
-            <span className="eyebrow">05 · Buscador</span>
+            <span className="eyebrow">06 · Buscador</span>
             <h2 id="ref" style={{ fontSize: 'clamp(1.9rem, 3.6vw, 3rem)' }}>Encuentra tu referencia</h2>
             <p style={{ color: 'var(--muted)', maxWidth: '44ch' }}>Escribe un código de punta, una lima o una presentación. El buscador reconoce {totalRefs} referencias del catálogo, además de los {products.length} modelos.</p>
             <ul className="bul" style={{ color: 'var(--muted)' }}>
@@ -168,7 +183,7 @@ export default async function Home() {
       <section className="sec-tight" style={{ background: 'var(--paper)' }} aria-labelledby="dest">
         <div className="wrap">
           <div className="sec-head">
-            <div><span className="eyebrow">06 · Destacados</span><h2 id="dest">Equipos para ver primero</h2></div>
+            <div><span className="eyebrow">07 · Destacados</span><h2 id="dest">Equipos para ver primero</h2></div>
             <Link href="/productos" className="link">Ver los {products.length} modelos <Icon name="arrow" size={16} /></Link>
           </div>
           <Rail label="Equipos destacados, desplázate horizontalmente">
@@ -183,7 +198,7 @@ export default async function Home() {
             <img src="/images/brand/gamma.webp" alt="Fotografía de la gama EIGHTEETH, página 3 del catálogo" width={1207} height={825} loading="lazy" />
           </Link>
           <div style={{ display: 'grid', gap: 18 }}>
-            <span className="eyebrow">07 · Catálogo</span>
+            <span className="eyebrow">08 · Catálogo</span>
             <h2 id="cat" style={{ fontSize: 'clamp(1.9rem, 3.6vw, 3rem)' }}>Del catálogo a tu consultorio</h2>
             <p style={{ color: 'var(--muted)', maxWidth: '48ch' }}>Consulta el catálogo completo página por página, descarga el PDF original y arma tu selección. Puedes pedir una cotización o, si el equipo tiene precio publicado, comprarlo en línea.</p>
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>

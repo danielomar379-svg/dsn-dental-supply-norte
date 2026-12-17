@@ -8,6 +8,7 @@ import { SectionNav, Stagger } from '@/components/motion';
 import { Showcase } from '@/components/Showcase';
 import { LimasExplorer } from '@/components/Limas';
 import { ConeChart } from '@/components/Cones';
+import { FlowTimeline, PpsPanel } from '@/components/SideLab';
 import { products, getProduct, getCategory, accentOf, mainImage, productHref, productsIn } from '@/lib/catalog';
 import { toCard } from '@/lib/cards';
 import { abs } from '@/lib/site';
@@ -51,6 +52,9 @@ export default async function Ficha({ params }: Params) {
     ...(p.gallery.length ? [{ id: 'galeria', label: 'Galería' }] : []),
     ...(p.limas ? [{ id: 'limas', label: 'Limas y medidas' }] : []),
     ...(p.id === 'conos-gutapercha' ? [{ id: 'medidas', label: 'Medidas y colores' }] : []),
+    ...(p.flow ? [{ id: 'flujo', label: 'Una sola visita' }] : []),
+    ...(p.modes ? [{ id: 'modos', label: 'Modos de impresión' }] : []),
+    ...(p.pps ? [{ id: 'pps', label: 'Cápsulas PPS' }] : []),
     ...(p.features.length ? [{ id: 'caracteristicas', label: 'Características' }] : []),
     ...(p.groups ? [{ id: 'puntas', label: 'Cuadro de puntas' }] : []),
     { id: 'especificaciones', label: 'Especificaciones' },
@@ -87,6 +91,49 @@ export default async function Ficha({ params }: Params) {
               <p>{p.limas.lines.length} líneas E-FLEX y {limaCount} referencias con código, calibre, conicidad y longitud, tal como aparecen en el catálogo de limas. Agrega a tu cotización la medida exacta que necesitas.</p>
             </div>
             <LimasExplorer data={p.limas} productId={p.id} />
+          </div>
+        </section>
+      )}
+
+      {p.flow && (
+        <section className="pd-sec" id="flujo" aria-labelledby="flu">
+          <div className="wrap">
+            <div className="sec-head">
+              <div><span className="eyebrow">Flujo digital</span><h2 id="flu">{p.flow.title}</h2></div>
+              <p>Del escaneo a la restauración fotocurada en el consultorio, en cuatro pasos.</p>
+            </div>
+            <FlowTimeline flow={p.flow} />
+          </div>
+        </section>
+      )}
+
+      {p.modes && (
+        <section className="pd-sec" id="modos" aria-labelledby="mod">
+          <div className="wrap">
+            <div className="sec-head">
+              <div><span className="eyebrow">Impresión y curado en un solo equipo</span><h2 id="mod">Dos modos de impresión intercambiables</h2></div>
+              <p>Las aplicaciones dependen del software, los materiales y los procesos validados.</p>
+            </div>
+            <Stagger className="modes">
+              {p.modes.map((m) => (
+                <article key={m.t} className="mode-card" data-glow>
+                  <div className="mode-pic"><img src={m.img} alt={`SideLab P1 en ${m.t.toLowerCase()}`} loading="lazy" /></div>
+                  <div className="mode-body"><h3>{m.t}</h3><p>{m.d}</p></div>
+                </article>
+              ))}
+            </Stagger>
+          </div>
+        </section>
+      )}
+
+      {p.pps && (
+        <section className="pd-sec" id="pps" aria-labelledby="ppsh">
+          <div className="wrap">
+            <div className="sec-head">
+              <div><span className="eyebrow">Consumible</span><h2 id="ppsh">{p.pps.title}</h2></div>
+              <p><Link className="link" href="/productos/impresiones-digitales/capsulas-pps">Cotizar cápsulas PPS por tono <Icon name="arrow" size={16} /></Link></p>
+            </div>
+            <PpsPanel pps={p.pps} />
           </div>
         </section>
       )}

@@ -802,5 +802,68 @@
   "w": 461,
   "h": 652,
   "doc": "helios-700"
+ },
+ "sidelab-p1/main": {
+  "pdfPage": 3,
+  "box": null,
+  "w": 615,
+  "h": 725,
+  "doc": "sidelab-p1"
+ },
+ "sidelab-p1/detail": {
+  "pdfPage": 2,
+  "box": null,
+  "w": 474,
+  "h": 370,
+  "doc": "sidelab-p1"
+ },
+ "sidelab-p1/accessories": {
+  "pdfPage": 1,
+  "box": null,
+  "w": 450,
+  "h": 660,
+  "doc": "sidelab-p1"
+ },
+ "sidelab-p1/set": {
+  "pdfPage": 3,
+  "box": null,
+  "w": 340,
+  "h": 229,
+  "doc": "sidelab-p1"
+ },
+ "sidelab-p1/top": {
+  "pdfPage": 3,
+  "box": null,
+  "w": 338,
+  "h": 229,
+  "doc": "sidelab-p1"
+ },
+ "sidelab-p1/scene": {
+  "pdfPage": 2,
+  "box": null,
+  "w": 460,
+  "h": 310,
+  "doc": "sidelab-p1"
+ },
+ "sidelab-p1/views": {
+  "pdfPage": 2,
+  "box": null,
+  "w": 340,
+  "h": 310,
+  "doc": "sidelab-p1"
+ },
+ "sidelab-p1/side": {
+  "pdfPage": 2,
+  "box": null,
+  "w": 355,
+  "h": 375,
+  "doc": "sidelab-p1"
+ },
+ "capsulas-pps/main": {
+  "pdfPage": 1,
+  "box": null,
+  "w": 450,
+  "h": 660,
+  "doc": "sidelab-p1"
  }
 }
