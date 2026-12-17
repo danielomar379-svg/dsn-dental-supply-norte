@@ -2,8 +2,11 @@
 // One source of truth for product pages, search, comparator, cart and PDF summaries.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+/** Short content hash so a changed picture always gets a new address (no stale browser or CDN copies). */
+const ver = (rel) => { try { return crypto.createHash('sha1').update(fs.readFileSync(path.join(root, 'public', rel))).digest('hex').slice(0, 8); } catch { return '0'; } };
 const src = (f) => JSON.parse(fs.readFileSync(path.join(root, 'data-source', f), 'utf8'));
 
 const categories = [
@@ -45,7 +48,7 @@ for (const p of products) {
   p.brand = 'EIGHTEETH';
   p.kindLabel = kindLabel[p.kind];
   const imgs = Object.entries(manifest).filter(([k]) => k.startsWith(p.id + '/')).map(([k, v]) => ({
-    src: `/images/products/${k}.webp`, w: v.w, h: v.h, pdfPage: v.pdfPage, box: v.box, role: k.split('/')[1], doc: v.doc,
+    src: `/images/products/${k}.webp?v=${ver(`images/products/${k}.webp`)}`, w: v.w, h: v.h, pdfPage: v.pdfPage, box: v.box, role: k.split('/')[1], doc: v.doc,
   }));
   imgs.sort((a, b) => (a.role === 'main' ? -1 : b.role === 'main' ? 1 : 0));
   if (!imgs.length) errors.push(`no image ${p.id}`);
