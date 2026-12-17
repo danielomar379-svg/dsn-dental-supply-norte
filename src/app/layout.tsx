@@ -1,5 +1,10 @@
 import type { Metadata, Viewport } from 'next';
+import localFont from 'next/font/local';
 import './globals.css';
+
+// Self-hosted variable fonts with metric-matched fallbacks (no layout shift when they load)
+const manrope = localFont({ src: '../fonts/manrope-latin-wght-normal.woff2', weight: '200 800', variable: '--font-manrope', display: 'swap' });
+const inter = localFont({ src: '../fonts/inter-latin-wght-normal.woff2', weight: '100 900', variable: '--font-inter', display: 'swap' });
 import { AppState } from '@/components/AppState';
 import { Header } from '@/components/Header';
 import { Footer, FloatingActions } from '@/components/Footer';
@@ -22,7 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     count: `${c.models} ${c.models === 1 ? 'ficha' : 'fichas'}${c.references ? ` · ${c.references} referencias` : ''}`,
   }));
   return (
-    <html lang="es-MX">
+    <html lang="es-MX" className={`${manrope.variable} ${inter.variable}`}>
       <body>
         <AppState>
           <Header cats={cats} />

@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { Suspense } from 'react';
 import Link from 'next/link';
 import { ProductView } from '@/components/ProductView';
 import { ProductCard, SeenMarker } from '@/components/ProductCard';
@@ -46,8 +45,7 @@ export default async function Ficha({ params }: Params) {
   return (
     <>
       <SeenMarker id={p.id} />
-      <Suspense fallback={<div className="wrap" style={{ minHeight: 600 }} />}>
-        <ProductView p={p} tone={accentOf(p)} categoryName={cat.name} middle={<>
+              <ProductView p={p} tone={accentOf(p)} categoryName={cat.name} middle={<>
       {p.features.length > 0 && (
         <section className="pd-sec" aria-labelledby="car">
           <div className="wrap">
@@ -87,7 +85,7 @@ export default async function Ficha({ params }: Params) {
       )}
 
         </>} />
-      </Suspense>
+      
 
       <section className="pd-sec" aria-labelledby="docs">
         <div className="wrap two">

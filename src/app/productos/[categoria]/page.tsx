@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { Suspense } from 'react';
 import Link from 'next/link';
 import { Explorer } from '@/components/Explorer';
 import { explorerItems, explorerCats } from '@/lib/explorer';
@@ -25,7 +24,7 @@ export default async function Categoria({ params }: { params: Promise<{ categori
         <h1>{c.name}</h1>
         <p>{c.blurb} Sección {c.n} del catálogo: {c.indexEntries} {c.indexEntries === 1 ? 'entrada' : 'entradas'} del índice, {c.models} {c.models === 1 ? 'ficha' : 'fichas'} de modelo en este sitio.</p>
       </div>
-      <Suspense fallback={null}><Explorer items={explorerItems()} cats={explorerCats()} fixedCat={c.slug} /></Suspense>
+      <Explorer items={explorerItems()} cats={explorerCats()} fixedCat={c.slug} />
       <div style={{ height: 80 }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Inicio', item: '/' }, { '@type': 'ListItem', position: 2, name: 'Productos', item: '/productos' }, { '@type': 'ListItem', position: 3, name: c.name, item: `/productos/${c.slug}` }] }) }} />

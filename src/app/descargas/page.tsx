@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { Suspense } from 'react';
 import { Viewer, type PageInfo } from './Viewer';
 import { products, categories, productHref } from '@/lib/catalog';
 
@@ -19,7 +18,7 @@ export default function Page() {
         <h1>Catálogo y descargas</h1>
         <p>El Catálogo EIGHTEETH 2026 tiene 61 páginas: cubierta, índice, gama y 58 pliegos de producto con dos páginas impresas cada uno. La numeración impresa salta de 74 a 83 y de 92 a 97, tal como en el original.</p>
       </div>
-      <Suspense fallback={<div className="skel" style={{ height: 600 }} />}><Viewer pages={pages} index={index} /></Suspense>
+      <Viewer pages={pages} index={index} />
       <section style={{ marginTop: 64 }} aria-labelledby="fichas">
         <h2 id="fichas" style={{ fontSize: '1.6rem', marginBottom: 6 }}>Resúmenes técnicos</h2>
         <p className="note" style={{ marginBottom: 16 }}>Fichas generadas por DSN a partir del catálogo, listas para imprimir o guardar como PDF. No sustituyen el manual del fabricante; pide el manual de usuario al cotizar.</p>
