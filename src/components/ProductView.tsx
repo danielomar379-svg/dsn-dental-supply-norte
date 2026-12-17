@@ -36,7 +36,7 @@ function Gallery({ p, tone }: { p: Product; tone: string }) {
         onTouchEnd={(e) => { if (touch.current == null) return; const dx = e.changedTouches[0].clientX - touch.current; if (Math.abs(dx) > 40) go(i + (dx < 0 ? 1 : -1)); touch.current = null; }}>
         {imgs.map((im, k) => (
           <img key={im.src} src={im.src} alt={k === i ? `${p.name}: ${im.label}` : ''} width={im.w} height={im.h} data-on={k === i} className={im.fit}
-            fetchPriority={k === 0 ? 'high' : 'low'} loading={k === 0 ? 'eager' : 'lazy'} />
+            fetchPriority={k === 0 ? 'high' : 'low'} loading="eager" decoding="async" />
         ))}
         <button className="gallery-zoom" onClick={() => setOpen(true)} aria-label={`Ampliar imagen ${i + 1} de ${imgs.length}`}><Icon name="zoom" size={16} /> Ampliar</button>
         {imgs.length > 1 && <>
