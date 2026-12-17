@@ -1,0 +1,169 @@
+import Link from 'next/link';
+import { Icon } from '@/components/Icon';
+import { HeroStage, HeliosDuo, AcuvisionTour, RefFinder, Spotlight, Reveal, Rail, type Scene, type DuoSide, type TourStep } from '@/components/home';
+import { ProductCard } from '@/components/ProductCard';
+import { categories, products, getProduct, mainImage, accentOf, productHref, refs, type Product } from '@/lib/catalog';
+import { toCard } from '@/lib/cards';
+import { getPublicData } from '@/lib/server/store';
+
+export const revalidate = 60;
+
+const img = (id: string, role = 'main') => getProduct(id)!.images.find((i) => i.role === role)!;
+
+function scene(id: string, role: string, specialty: string, fit: Scene['fit'], note: string): Scene {
+  const p = getProduct(id)!; const i = img(id, role);
+  return { id, name: p.name, specialty, href: productHref(p), img: i.src, w: i.w, h: i.h, tone: accentOf(p), fit, note };
+}
+
+function duo(p: Product): DuoSide {
+  const scan = p.specGroups![0].rows, pc = p.specGroups![1].rows;
+  const pick = (rows: [string, string][], keys: string[]) => rows.filter(([k]) => keys.some((x) => k.toLowerCase().startsWith(x.toLowerCase())));
+  const m = mainImage(p);
+  return {
+    id: p.id, name: p.name, href: productHref(p), img: m.src, w: m.w, h: m.h, tone: accentOf(p), summary: p.summary,
+    groups: {
+      Captura: pick(scan, ['Exactitud', 'Área de escaneo', 'Velocidad', 'Peso', 'Pieza de mano · peso', 'Pieza de mano · dimensión']),
+      Conectividad: pick(scan, ['Conectividad', 'Longitud del cable', 'Tipo de puerto', 'Calibración', 'Modo avanzado', 'Formato de salida']),
+      Computadora: pc,
+    },
+  };
+}
+
+export default async function Home() {
+  const flags = await getPublicData().then((d) => d.flags).catch(() => ({} as Record<string, { featured: boolean | null; archived: boolean }>));
+  const scenes = [
+    scene('acuvision-x', 'front', 'Óptica · Microscopio', 'cover', 'Vista frontal · catálogo p. 50'),
+    scene('helios-680', 'main', 'Impresiones digitales · Escáner intraoral', 'cover', 'Catálogo p. 44'),
+    scene('e-connect-s-plus', 'main', 'Endodoncia · Endomotor con localizador', 'contain', 'Catálogo p. 11'),
+  ];
+  const ac = getProduct('acuvision-x')!;
+  const steps: TourStep[] = [
+    { title: 'Vista general', text: 'Microscopio dental con óptica apocromática, brazo de equilibrio Float-Free™ y video Full HD integrado.', bullets: ['Base estéreo de 24 mm', 'Distancia de trabajo de 190 a 460 mm', 'Brazo con alcance total ≥1600 mm'], img: img('acuvision-x', 'front').src, w: img('acuvision-x', 'front').w, h: img('acuvision-x', 'front').h, source: 'Catálogo, páginas 46 y 50' },
+    { title: 'Óptica apocromática APO', text: 'Corrección de la luz roja, amarilla y azul con lentes de vidrio óptico de alta transparencia y recubrimiento multicapa.', bullets: ['Cambiador de 6 pasos, relación 1:9', '2.6× · 3.9× · 6.3× · 9.8× · 15.7× · 23.5×', 'Oculares de 12.5×, objetivo VaroF™'], img: img('acuvision-x', 'optics').src, w: img('acuvision-x', 'optics').w, h: img('acuvision-x', 'optics').h, source: 'Catálogo, página 47' },
+    { title: 'Iluminación LED multimodo', text: 'Más de 100 000 lux, temperatura de color superior a 5500 K y CRI mayor a 90, con cinco modos de luz.', bullets: ['Luz real que retarda el curado de resina', 'Filtros verde, blanco y naranja', 'Modo antirreflejos con luz polarizada'], img: img('acuvision-x', 'head').src, w: img('acuvision-x', 'head').w, h: img('acuvision-x', 'head').h, source: 'Catálogo, páginas 46 y 48' },
+    { title: 'Controles y ergonomía', text: 'Perillas de amortiguación y equilibrio, tubo binocular inclinable de 0 a 210° y pantalla LCD central.', bullets: ['Botón de foto y video en la manija', 'Función de péndulo dentro de ±25°', 'Inclinación ±60° y rotación vertical 330°'], img: img('acuvision-x', 'overview').src, w: img('acuvision-x', 'overview').w, h: img('acuvision-x', 'overview').h, source: 'Catálogo, páginas 48 y 49' },
+    { title: 'Cuatro formas de instalarlo', text: 'Base móvil de serie y montaje en pared, techo o fijación al suelo como opción.', bullets: ['Base en estrella de 640 × 640 mm', 'Techo: 0.6 a 1.6 m · Pared: 0.2 a 0.8 m', 'Fijación al suelo: altura 1.67 m'], img: img('acuvision-x', 'mounting').src, w: img('acuvision-x', 'mounting').w, h: img('acuvision-x', 'mounting').h, source: 'Catálogo, páginas 49 y 50' },
+  ];
+  const featured = products.filter((p) => !flags[p.id]?.archived && (flags[p.id]?.featured ?? p.featured));
+  const totalRefs = refs.filter((r) => r.type !== 'producto').length;
+  const bentoOrder = ['endodoncia-restauracion', 'impresiones-digitales', 'rayos-x', 'optica', 'implantes-cirugia', 'equipos-grandes'];
+  // Covers named in the brief; portrait shots are shown whole (contain) on their own matte tone.
+  const tileCover: Record<string, string> = { 'endodoncia-restauracion': 'e-connect-s-plus', 'impresiones-digitales': 'helios-500', 'rayos-x': 'hyperlight-g', optica: 'brilliance-48-pro', 'implantes-cirugia': 'motorsurg', 'equipos-grandes': 'e-sanit' };
+
+  return (
+    <>
+      <section className="hero">
+        <div className="wrap hero-in">
+          <div className="hero-copy">
+            <span className="chapter">Catálogo EIGHTEETH 2026 <i /> 6 especialidades</span>
+            <h1>La precisión está <span>en los detalles</span></h1>
+            <p className="lead">Explora equipos EIGHTEETH, compara sus especificaciones y arma una cotización para tu consultorio.</p>
+            <div className="hero-cta">
+              <Link href="/productos" className="btn btn-cyan">Explorar equipos <Icon name="arrow" /></Link>
+              <Link href="/comparar?ids=helios-500,helios-680" className="btn btn-ghost-dark">Comparar modelos</Link>
+            </div>
+            <span className="hero-badge"><Icon name="shield" /><span><b>DSN Dental Supply Norte</b> · distribuidor autorizado EIGHTEETH</span></span>
+          </div>
+          <HeroStage scenes={scenes} />
+        </div>
+      </section>
+
+      <section className="sec" aria-labelledby="esp">
+        <div className="wrap">
+          <div className="sec-head">
+            <h2 id="esp">Explora por especialidad</h2>
+            <p>Las seis secciones del catálogo. Cada ficha tiene su propia página con especificaciones, fotos y referencia a la página original.</p>
+          </div>
+          <Spotlight />
+          <Reveal className="bento">
+            {bentoOrder.map((slug) => {
+              const c = categories.find((x) => x.slug === slug)!;
+              const cover = getProduct(tileCover[slug])!; const m = mainImage(cover);
+              return (
+                <Link key={c.slug} href={`/productos/${c.slug}`} className="tile" style={{ ['--tone' as any]: accentOf(cover) }}>
+                  <span className="pic"><img src={m.src} alt="" width={m.w} height={m.h} loading="lazy" style={m.h > m.w * 1.2 ? { objectFit: 'contain' } : undefined} /></span>
+                  <span className="spot" />
+                  <span className="cap">
+                    <span className="n">Sección {c.n} del catálogo</span>
+                    <h3>{c.name}</h3>
+                    <p>{c.blurb}</p>
+                    <span className="count">{c.models} {c.models === 1 ? 'ficha de modelo' : 'fichas de modelo'}{c.references ? ` · ${c.references} referencias` : ''}</span>
+                  </span>
+                </Link>
+              );
+            })}
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="sec" style={{ background: 'var(--paper)' }} aria-labelledby="scan">
+        <div className="wrap">
+          <div className="sec-head">
+            <h2 id="scan">Dos formas de escanear</h2>
+            <p>Helios 500 y Helios 680, lado a lado: captura, conectividad y lo que pide tu computadora.</p>
+          </div>
+          <HeliosDuo a={duo(getProduct('helios-500')!)} b={duo(getProduct('helios-680')!)} />
+          <p style={{ marginTop: 20 }}><Link className="btn btn-ghost" href="/comparar?ids=helios-500,helios-680">Abrir en el comparador <Icon name="compare" /></Link></p>
+        </div>
+      </section>
+
+      <section className="sec dark" aria-labelledby="acu">
+        <div className="wrap">
+          <div className="sec-head">
+            <h2 id="acu">Acuvision X, de cerca</h2>
+            <p>Desplázate para recorrer el microscopio: óptica, iluminación, controles y opciones de montaje, con las fotos y planos del catálogo.</p>
+          </div>
+          <AcuvisionTour steps={steps} />
+          <div style={{ marginTop: 32, display: 'flex', gap: 12, flexWrap: 'wrap' }}>
+            <Link href={productHref(ac)} className="btn btn-cyan">Ver ficha de Acuvision X <Icon name="arrow" /></Link>
+            <Link href="/descargas?p=46" className="btn btn-ghost-dark">Abrir en el catálogo, página 46</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec" aria-labelledby="ref">
+        <div className="wrap finder">
+          <div style={{ display: 'grid', gap: 16 }}>
+            <h2 id="ref" style={{ fontSize: 'clamp(1.9rem, 3.6vw, 3rem)' }}>Encuentra tu referencia</h2>
+            <p style={{ color: 'var(--muted)', maxWidth: '44ch' }}>Escribe un código de punta, una lima o una presentación. El buscador reconoce {totalRefs} referencias del catálogo, además de los {products.length} modelos.</p>
+            <ul className="bul" style={{ color: 'var(--muted)' }}>
+              <li>74 puntas ultrasónicas UltraMint, de G1 a TC1-SD</li>
+              <li>10 limas NiTi E-STYLE y E-FLEX</li>
+              <li>Conos de gutapercha y puntas de papel por conicidad</li>
+            </ul>
+          </div>
+          <RefFinder examples={['P50L-S', 'TC1-SD', 'E-FLEX ONE', 'GP F2', 'NanoPix-M 1.5', 'E-ASP1']} />
+        </div>
+      </section>
+
+      <section className="sec-tight" style={{ background: 'var(--paper)' }} aria-labelledby="dest">
+        <div className="wrap">
+          <div className="sec-head">
+            <h2 id="dest">Equipos para ver primero</h2>
+            <Link href="/productos" className="link">Ver los {products.length} modelos <Icon name="arrow" size={16} /></Link>
+          </div>
+          <Rail label="Equipos destacados, desplázate horizontalmente">
+            {featured.map((p) => <ProductCard key={p.id} p={toCard(p)} />)}
+          </Rail>
+        </div>
+      </section>
+
+      <section className="sec" aria-labelledby="cat">
+        <div className="wrap two" style={{ alignItems: 'center' }}>
+          <Link href="/descargas" style={{ display: 'block', borderRadius: 'var(--r-lg)', overflow: 'hidden', boxShadow: 'var(--shadow-lift)' }}>
+            <img src="/images/brand/gamma.webp" alt="Fotografía de la gama EIGHTEETH, página 3 del catálogo" width={1207} height={825} loading="lazy" />
+          </Link>
+          <div style={{ display: 'grid', gap: 18 }}>
+            <h2 id="cat" style={{ fontSize: 'clamp(1.9rem, 3.6vw, 3rem)' }}>Del catálogo a tu consultorio</h2>
+            <p style={{ color: 'var(--muted)', maxWidth: '48ch' }}>Consulta el catálogo completo página por página, descarga el PDF original y arma tu selección. Puedes pedir una cotización o, si el equipo tiene precio publicado, comprarlo en línea.</p>
+            <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
+              <Link href="/descargas" className="btn"><Icon name="book" />Ver el catálogo</Link>
+              <a href="/documentos/catalogo-eighteeth-2026.pdf" className="btn btn-ghost" download><Icon name="download" />Descargar PDF (4.4 MB)</a>
+              <Link href="/cotizacion" className="btn btn-ghost"><Icon name="cart" />Mi cotización</Link>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

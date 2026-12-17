@@ -1,0 +1,123 @@
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import { Suspense } from 'react';
+import Link from 'next/link';
+import { ProductView } from '@/components/ProductView';
+import { ProductCard, SeenMarker } from '@/components/ProductCard';
+import { Icon } from '@/components/Icon';
+import { products, getProduct, getCategory, accentOf, mainImage, productHref, productsIn } from '@/lib/catalog';
+import { toCard } from '@/lib/cards';
+import { abs } from '@/lib/site';
+
+export const dynamicParams = false;
+export function generateStaticParams() { return products.map((p) => ({ categoria: p.category, modelo: p.slug })); }
+
+type Params = { params: Promise<{ categoria: string; modelo: string }> };
+async function load(params: Params['params']) {
+  const { categoria, modelo } = await params;
+  const p = getProduct(modelo);
+  return p && p.category === categoria ? p : null;
+}
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const p = await load(params);
+  if (!p) return {};
+  const m = mainImage(p);
+  return { title: { absolute: p.seoTitle }, description: p.seoDescription, alternates: { canonical: productHref(p) },
+    openGraph: { title: p.name, description: p.seoDescription, images: [{ url: m.src, width: m.w, height: m.h, alt: p.alt }] } };
+}
+
+const ICONS = ['spark', 'layers', 'shield', 'check', 'zoom', 'dot'];
+
+export default async function Ficha({ params }: Params) {
+  const p = await load(params);
+  if (!p) notFound();
+  const cat = getCategory(p.category)!;
+  const related = [...p.related.map((id) => getProduct(id)!).filter(Boolean),
+    ...productsIn(p.category).filter((x) => x.id !== p.id && x.subcategory === p.subcategory && !p.related.includes(x.id))].slice(0, 4);
+  const ld = [
+    { '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: p.summary, brand: { '@type': 'Brand', name: 'EIGHTEETH' },
+      category: `${cat.name} > ${p.subcategory}`, image: p.images.map((i) => abs(i.src)), url: abs(productHref(p)),
+      additionalProperty: p.specs.slice(0, 12).map(([name, value]) => ({ '@type': 'PropertyValue', name, value })) },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: abs('/') }, { '@type': 'ListItem', position: 2, name: 'Productos', item: abs('/productos') },
+      { '@type': 'ListItem', position: 3, name: cat.name, item: abs(`/productos/${cat.slug}`) }, { '@type': 'ListItem', position: 4, name: p.name, item: abs(productHref(p)) }] },
+  ];
+  return (
+    <>
+      <SeenMarker id={p.id} />
+      <Suspense fallback={<div className="wrap" style={{ minHeight: 600 }} />}>
+        <ProductView p={p} tone={accentOf(p)} categoryName={cat.name} middle={<>
+      {p.features.length > 0 && (
+        <section className="pd-sec" aria-labelledby="car">
+          <div className="wrap">
+            <h2 id="car">Características principales</h2>
+            <div className="feats">
+              {p.features.map((f, i) => (
+                <article key={f.t} className="feat-item"><Icon name={ICONS[i % ICONS.length]} /><h3>{f.t}</h3><p>{f.d}</p></article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {p.hotspots && (
+        <section className="pd-sec dark" aria-labelledby="hot">
+          <div className="wrap two" style={{ alignItems: 'start' }}>
+            <div>
+              <h2 id="hot">Componentes rotulados en el catálogo</h2>
+              <p className="muted" style={{ marginBottom: 18 }}>Los nombres y funciones de esta lista vienen de la descripción general del equipo (catálogo, página 49).</p>
+              <ol style={{ margin: 0, paddingLeft: 22, display: 'grid', gap: 10 }}>
+                {p.hotspots.map(([n, d]) => <li key={n}><b>{n}</b><span style={{ color: 'rgba(255,255,255,0.7)' }}> · {d}</span></li>)}
+              </ol>
+            </div>
+            <img src={p.images.find((i) => i.role === 'overview')?.src} alt="Descripción general de controles de Acuvision X, página 49 del catálogo" width={540} height={730} loading="lazy" style={{ borderRadius: 'var(--r-lg)', background: '#fff' }} />
+          </div>
+        </section>
+      )}
+
+      {p.technologies.length > 0 && (
+        <section className="pd-sec" aria-labelledby="tec">
+          <div className="wrap">
+            <h2 id="tec">Tecnología incorporada</h2>
+            <div className="chips">{p.technologies.map((t) => <Link key={t} className="chip" href={`/productos?tec=${encodeURIComponent(t)}`}>{t}</Link>)}</div>
+            <p className="note" style={{ marginTop: 12 }}>Cada tecnología enlaza a los demás equipos del catálogo que la mencionan. <Link className="link" href="/tecnologia">Leer sobre las tecnologías EIGHTEETH</Link></p>
+          </div>
+        </section>
+      )}
+
+        </>} />
+      </Suspense>
+
+      <section className="pd-sec" aria-labelledby="docs">
+        <div className="wrap two">
+          <div>
+            <h2 id="docs">Documentación</h2>
+            <div style={{ display: 'grid', gap: 10 }}>
+              <Link className="btn btn-ghost" style={{ justifyContent: 'flex-start' }} href={`${productHref(p)}/ficha`}><Icon name="doc" />Resumen técnico del catálogo (PDF imprimible)</Link>
+              <Link className="btn btn-ghost" style={{ justifyContent: 'flex-start' }} href={`/descargas?p=${p.pdf[0]}`}><Icon name="book" />Abrir en el visor del catálogo · página {p.pdf[0]}</Link>
+              <a className="btn btn-ghost" style={{ justifyContent: 'flex-start' }} href={`/documentos/catalogo-eighteeth-2026.pdf#page=${p.pdf[0]}`} target="_blank" rel="noopener"><Icon name="download" />Catálogo original en PDF</a>
+            </div>
+            <p className="note" style={{ marginTop: 10 }}>El manual de usuario y las certificaciones no vienen en el catálogo. Pídelos a DSN al cotizar.</p>
+          </div>
+          <div className="box" style={{ display: 'grid', gap: 12, alignContent: 'start' }}>
+            <h3>Cotización para tu consultorio</h3>
+            <p className="note">Agrega {p.name} a tu selección con la variante y cantidad que necesitas. La solicitud llega a DSN con el producto ya identificado.</p>
+            <Link className="btn" href="#main"><Icon name="plus" />Elegir y agregar</Link>
+            <Link className="link" href="/cotizacion">Ir a mi cotización <Icon name="arrow" size={16} /></Link>
+          </div>
+        </div>
+      </section>
+
+      {related.length > 0 && (
+        <section className="pd-sec" aria-labelledby="rel">
+          <div className="wrap">
+            <h2 id="rel">Relacionados</h2>
+            <div className="cards">{related.map((r) => <ProductCard key={r.id} p={toCard(r)} />)}</div>
+          </div>
+        </section>
+      )}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+    </>
+  );
+}
