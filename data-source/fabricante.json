@@ -1,0 +1,564 @@
+{
+ "map": {
+  "eflex-gold": "e-style-e-flex",
+  "eflex-blue": "e-style-e-flex",
+  "eflex-s": "e-style-e-flex",
+  "eflex-rec": "e-style-e-flex",
+  "eflex-one": "e-style-e-flex",
+  "eflex-mini": "e-style-e-flex",
+  "eflex-rt": "e-style-e-flex",
+  "eflex-path": "e-style-e-flex",
+  "estyle": "e-style-e-flex",
+  "gp": "conos-gutapercha",
+  "pp": "puntas-papel",
+  "brilliance-48": "brilliance-48-pro",
+  "wireless-z": "wireless-z-plus",
+  "motorturbo": "motorturbo-e-asp1",
+  "nanopix-e": "nanopix-e-1-3",
+  "space": "space-pack"
+ },
+ "images": {
+  "acuvision-x": [
+   {
+    "src": "/images/fab/acuvision-x-00.webp",
+    "thumb": "/images/fab/acuvision-x-00-s.webp",
+    "w": 750,
+    "h": 731
+   },
+   {
+    "src": "/images/fab/acuvision-x-01.webp",
+    "thumb": "/images/fab/acuvision-x-01-s.webp",
+    "w": 700,
+    "h": 630
+   },
+   {
+    "src": "/images/fab/acuvision-x-03.webp",
+    "thumb": "/images/fab/acuvision-x-03-s.webp",
+    "w": 825,
+    "h": 807
+   }
+  ],
+  "airpex": [
+   {
+    "src": "/images/fab/airpex-01.webp",
+    "thumb": "/images/fab/airpex-01-s.webp",
+    "w": 1100,
+    "h": 554
+   },
+   {
+    "src": "/images/fab/airpex-03.webp",
+    "thumb": "/images/fab/airpex-03-s.webp",
+    "w": 1400,
+    "h": 707
+   }
+  ],
+  "brilliance": [
+   {
+    "src": "/images/fab/brilliance-00.webp",
+    "thumb": "/images/fab/brilliance-00-s.webp",
+    "w": 1000,
+    "h": 500
+   }
+  ],
+  "brilliance-48": [
+   {
+    "src": "/images/fab/brilliance-48-00.webp",
+    "thumb": "/images/fab/brilliance-48-00-s.webp",
+    "w": 800,
+    "h": 781
+   },
+   {
+    "src": "/images/fab/brilliance-48-01.webp",
+    "thumb": "/images/fab/brilliance-48-01-s.webp",
+    "w": 950,
+    "h": 479
+   },
+   {
+    "src": "/images/fab/brilliance-48-02.webp",
+    "thumb": "/images/fab/brilliance-48-02-s.webp",
+    "w": 1150,
+    "h": 580
+   },
+   {
+    "src": "/images/fab/brilliance-48-04.webp",
+    "thumb": "/images/fab/brilliance-48-04-s.webp",
+    "w": 675,
+    "h": 605
+   },
+   {
+    "src": "/images/fab/brilliance-48-05.webp",
+    "thumb": "/images/fab/brilliance-48-05-s.webp",
+    "w": 775,
+    "h": 655
+   }
+  ],
+  "brilliance-bp": [
+   {
+    "src": "/images/fab/brilliance-bp-00.webp",
+    "thumb": "/images/fab/brilliance-bp-00-s.webp",
+    "w": 820,
+    "h": 460
+   }
+  ],
+  "curingpen": [
+   {
+    "src": "/images/fab/curingpen-02.webp",
+    "thumb": "/images/fab/curingpen-02-s.webp",
+    "w": 800,
+    "h": 580
+   },
+   {
+    "src": "/images/fab/curingpen-03.webp",
+    "thumb": "/images/fab/curingpen-03-s.webp",
+    "w": 925,
+    "h": 529
+   }
+  ],
+  "curingpen-x": [
+   {
+    "src": "/images/fab/curingpen-x-00.webp",
+    "thumb": "/images/fab/curingpen-x-00-s.webp",
+    "w": 850,
+    "h": 807
+   }
+  ],
+  "e-connect": [
+   {
+    "src": "/images/fab/e-connect-00.webp",
+    "thumb": "/images/fab/e-connect-00-s.webp",
+    "w": 940,
+    "h": 800
+   },
+   {
+    "src": "/images/fab/e-connect-02.webp",
+    "thumb": "/images/fab/e-connect-02-s.webp",
+    "w": 1025,
+    "h": 807
+   },
+   {
+    "src": "/images/fab/e-connect-03.webp",
+    "thumb": "/images/fab/e-connect-03-s.webp",
+    "w": 825,
+    "h": 479
+   }
+  ],
+  "e-connect-s": [
+   {
+    "src": "/images/fab/e-connect-s-00.webp",
+    "thumb": "/images/fab/e-connect-s-00-s.webp",
+    "w": 1000,
+    "h": 807
+   },
+   {
+    "src": "/images/fab/e-connect-s-02.webp",
+    "thumb": "/images/fab/e-connect-s-02-s.webp",
+    "w": 825,
+    "h": 807
+   }
+  ],
+  "e-connect-s-plus": [
+   {
+    "src": "/images/fab/e-connect-s-plus-00.webp",
+    "thumb": "/images/fab/e-connect-s-plus-00-s.webp",
+    "w": 975,
+    "h": 806
+   }
+  ],
+  "e-flow": [
+   {
+    "src": "/images/fab/e-flow-00.webp",
+    "thumb": "/images/fab/e-flow-00-s.webp",
+    "w": 900,
+    "h": 600
+   }
+  ],
+  "e-pex": [
+   {
+    "src": "/images/fab/e-pex-00.webp",
+    "thumb": "/images/fab/e-pex-00-s.webp",
+    "w": 720,
+    "h": 540
+   }
+  ],
+  "e-sanit": [
+   {
+    "src": "/images/fab/e-sanit-00.webp",
+    "thumb": "/images/fab/e-sanit-00-s.webp",
+    "w": 925,
+    "h": 807
+   }
+  ],
+  "e-value": [
+   {
+    "src": "/images/fab/e-value-00.webp",
+    "thumb": "/images/fab/e-value-00-s.webp",
+    "w": 1050,
+    "h": 529
+   },
+   {
+    "src": "/images/fab/e-value-02.webp",
+    "thumb": "/images/fab/e-value-02-s.webp",
+    "w": 875,
+    "h": 807
+   }
+  ],
+  "e-value-e": [
+   {
+    "src": "/images/fab/e-value-e-00.webp",
+    "thumb": "/images/fab/e-value-e-00-s.webp",
+    "w": 825,
+    "h": 504
+   },
+   {
+    "src": "/images/fab/e-value-e-01.webp",
+    "thumb": "/images/fab/e-value-e-01-s.webp",
+    "w": 725,
+    "h": 554
+   },
+   {
+    "src": "/images/fab/e-value-e-02.webp",
+    "thumb": "/images/fab/e-value-e-02-s.webp",
+    "w": 825,
+    "h": 554
+   }
+  ],
+  "e-xtreme": [
+   {
+    "src": "/images/fab/e-xtreme-00.webp",
+    "thumb": "/images/fab/e-xtreme-00-s.webp",
+    "w": 1000,
+    "h": 807
+   },
+   {
+    "src": "/images/fab/e-xtreme-02.webp",
+    "thumb": "/images/fab/e-xtreme-02-s.webp",
+    "w": 950,
+    "h": 479
+   },
+   {
+    "src": "/images/fab/e-xtreme-03.webp",
+    "thumb": "/images/fab/e-xtreme-03-s.webp",
+    "w": 1000,
+    "h": 807
+   },
+   {
+    "src": "/images/fab/e-xtreme-04.webp",
+    "thumb": "/images/fab/e-xtreme-04-s.webp",
+    "w": 1100,
+    "h": 555
+   }
+  ],
+  "estyle": [
+   {
+    "src": "/images/fab/estyle-00.webp",
+    "thumb": "/images/fab/estyle-00-s.webp",
+    "w": 1050,
+    "h": 529
+   },
+   {
+    "src": "/images/fab/estyle-06.webp",
+    "thumb": "/images/fab/estyle-06-s.webp",
+    "w": 925,
+    "h": 807
+   }
+  ],
+  "fast-fill": [
+   {
+    "src": "/images/fab/fast-fill-02.webp",
+    "thumb": "/images/fab/fast-fill-02-s.webp",
+    "w": 725,
+    "h": 706
+   }
+  ],
+  "fast-pack-pro": [
+   {
+    "src": "/images/fab/fast-pack-pro-00.webp",
+    "thumb": "/images/fab/fast-pack-pro-00-s.webp",
+    "w": 1025,
+    "h": 554
+   },
+   {
+    "src": "/images/fab/fast-pack-pro-01.webp",
+    "thumb": "/images/fab/fast-pack-pro-01-s.webp",
+    "w": 1050,
+    "h": 808
+   },
+   {
+    "src": "/images/fab/fast-pack-pro-03.webp",
+    "thumb": "/images/fab/fast-pack-pro-03-s.webp",
+    "w": 900,
+    "h": 555
+   }
+  ],
+  "findpex": [
+   {
+    "src": "/images/fab/findpex-00.webp",
+    "thumb": "/images/fab/findpex-00-s.webp",
+    "w": 725,
+    "h": 705
+   },
+   {
+    "src": "/images/fab/findpex-02.webp",
+    "thumb": "/images/fab/findpex-02-s.webp",
+    "w": 850,
+    "h": 806
+   }
+  ],
+  "gp": [
+   {
+    "src": "/images/fab/gp-03.webp",
+    "thumb": "/images/fab/gp-03-s.webp",
+    "w": 675,
+    "h": 655
+   }
+  ],
+  "helios-500": [
+   {
+    "src": "/images/fab/helios-500-00.webp",
+    "thumb": "/images/fab/helios-500-00-s.webp",
+    "w": 720,
+    "h": 660
+   },
+   {
+    "src": "/images/fab/helios-500-05.webp",
+    "thumb": "/images/fab/helios-500-05-s.webp",
+    "w": 975,
+    "h": 807
+   }
+  ],
+  "helios-680": [
+   {
+    "src": "/images/fab/helios-680-00.webp",
+    "thumb": "/images/fab/helios-680-00-s.webp",
+    "w": 900,
+    "h": 806
+   },
+   {
+    "src": "/images/fab/helios-680-01.webp",
+    "thumb": "/images/fab/helios-680-01-s.webp",
+    "w": 800,
+    "h": 579
+   },
+   {
+    "src": "/images/fab/helios-680-04.webp",
+    "thumb": "/images/fab/helios-680-04-s.webp",
+    "w": 975,
+    "h": 806
+   }
+  ],
+  "hyperlight": [
+   {
+    "src": "/images/fab/hyperlight-01.webp",
+    "thumb": "/images/fab/hyperlight-01-s.webp",
+    "w": 875,
+    "h": 807
+   },
+   {
+    "src": "/images/fab/hyperlight-02.webp",
+    "thumb": "/images/fab/hyperlight-02-s.webp",
+    "w": 1075,
+    "h": 580
+   },
+   {
+    "src": "/images/fab/hyperlight-04.webp",
+    "thumb": "/images/fab/hyperlight-04-s.webp",
+    "w": 1200,
+    "h": 806
+   },
+   {
+    "src": "/images/fab/hyperlight-05.webp",
+    "thumb": "/images/fab/hyperlight-05-s.webp",
+    "w": 1000,
+    "h": 807
+   }
+  ],
+  "hyperlight-g": [
+   {
+    "src": "/images/fab/hyperlight-g-00.webp",
+    "thumb": "/images/fab/hyperlight-g-00-s.webp",
+    "w": 975,
+    "h": 807
+   }
+  ],
+  "hyperlight-m": [
+   {
+    "src": "/images/fab/hyperlight-m-00.webp",
+    "thumb": "/images/fab/hyperlight-m-00-s.webp",
+    "w": 975,
+    "h": 807
+   },
+   {
+    "src": "/images/fab/hyperlight-m-01.webp",
+    "thumb": "/images/fab/hyperlight-m-01-s.webp",
+    "w": 675,
+    "h": 656
+   },
+   {
+    "src": "/images/fab/hyperlight-m-05.webp",
+    "thumb": "/images/fab/hyperlight-m-05-s.webp",
+    "w": 825,
+    "h": 807
+   }
+  ],
+  "motorsurg": [
+   {
+    "src": "/images/fab/motorsurg-00.webp",
+    "thumb": "/images/fab/motorsurg-00-s.webp",
+    "w": 1000,
+    "h": 504
+   },
+   {
+    "src": "/images/fab/motorsurg-01.webp",
+    "thumb": "/images/fab/motorsurg-01-s.webp",
+    "w": 750,
+    "h": 731
+   },
+   {
+    "src": "/images/fab/motorsurg-03.webp",
+    "thumb": "/images/fab/motorsurg-03-s.webp",
+    "w": 775,
+    "h": 756
+   },
+   {
+    "src": "/images/fab/motorsurg-05.webp",
+    "thumb": "/images/fab/motorsurg-05-s.webp",
+    "w": 950,
+    "h": 807
+   },
+   {
+    "src": "/images/fab/motorsurg-06.webp",
+    "thumb": "/images/fab/motorsurg-06-s.webp",
+    "w": 1050,
+    "h": 529
+   },
+   {
+    "src": "/images/fab/motorsurg-07.webp",
+    "thumb": "/images/fab/motorsurg-07-s.webp",
+    "w": 875,
+    "h": 807
+   }
+  ],
+  "motorturbo": [
+   {
+    "src": "/images/fab/motorturbo-00.webp",
+    "thumb": "/images/fab/motorturbo-00-s.webp",
+    "w": 1125,
+    "h": 630
+   }
+  ],
+  "nanopix": [
+   {
+    "src": "/images/fab/nanopix-05.webp",
+    "thumb": "/images/fab/nanopix-05-s.webp",
+    "w": 1080,
+    "h": 540
+   }
+  ],
+  "nanopix-e": [
+   {
+    "src": "/images/fab/nanopix-e-00.webp",
+    "thumb": "/images/fab/nanopix-e-00-s.webp",
+    "w": 900,
+    "h": 453
+   },
+   {
+    "src": "/images/fab/nanopix-e-01.webp",
+    "thumb": "/images/fab/nanopix-e-01-s.webp",
+    "w": 650,
+    "h": 604
+   }
+  ],
+  "nanopix-m": [
+   {
+    "src": "/images/fab/nanopix-m-03.webp",
+    "thumb": "/images/fab/nanopix-m-03-s.webp",
+    "w": 650,
+    "h": 630
+   },
+   {
+    "src": "/images/fab/nanopix-m-05.webp",
+    "thumb": "/images/fab/nanopix-m-05-s.webp",
+    "w": 725,
+    "h": 706
+   }
+  ],
+  "softouch": [
+   {
+    "src": "/images/fab/softouch-00.webp",
+    "thumb": "/images/fab/softouch-00-s.webp",
+    "w": 875,
+    "h": 807
+   },
+   {
+    "src": "/images/fab/softouch-03.webp",
+    "thumb": "/images/fab/softouch-03-s.webp",
+    "w": 775,
+    "h": 756
+   }
+  ],
+  "space": [
+   {
+    "src": "/images/fab/space-04.webp",
+    "thumb": "/images/fab/space-04-s.webp",
+    "w": 825,
+    "h": 807
+   }
+  ],
+  "surfyone": [
+   {
+    "src": "/images/fab/surfyone-02.webp",
+    "thumb": "/images/fab/surfyone-02-s.webp",
+    "w": 725,
+    "h": 707
+   }
+  ],
+  "ultra-x": [
+   {
+    "src": "/images/fab/ultra-x-01.webp",
+    "thumb": "/images/fab/ultra-x-01-s.webp",
+    "w": 960,
+    "h": 570
+   }
+  ],
+  "ultramint": [
+   {
+    "src": "/images/fab/ultramint-00.webp",
+    "thumb": "/images/fab/ultramint-00-s.webp",
+    "w": 1400,
+    "h": 706
+   },
+   {
+    "src": "/images/fab/ultramint-01.webp",
+    "thumb": "/images/fab/ultramint-01-s.webp",
+    "w": 900,
+    "h": 807
+   },
+   {
+    "src": "/images/fab/ultramint-03.webp",
+    "thumb": "/images/fab/ultramint-03-s.webp",
+    "w": 900,
+    "h": 807
+   }
+  ],
+  "wireless-z": [
+   {
+    "src": "/images/fab/wireless-z-00.webp",
+    "thumb": "/images/fab/wireless-z-00-s.webp",
+    "w": 900,
+    "h": 453
+   },
+   {
+    "src": "/images/fab/wireless-z-01.webp",
+    "thumb": "/images/fab/wireless-z-01-s.webp",
+    "w": 675,
+    "h": 654
+   },
+   {
+    "src": "/images/fab/wireless-z-05.webp",
+    "thumb": "/images/fab/wireless-z-05-s.webp",
+    "w": 1000,
+    "h": 806
+   }
+  ]
+ }
+}

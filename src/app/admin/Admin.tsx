@@ -168,6 +168,7 @@ type PriceKey = { key: string; label: string; group: string };
 function priceKeys(): PriceKey[] {
   const out: PriceKey[] = [];
   for (const p of liteProducts) {
+    if (p.files) { for (const f of p.files) out.push({ key: `${p.id}:${f.line}:${f.code}`, label: f.label, group: `${p.name} · ${f.lineName} · ${f.code}` }); }
     if (p.groups) { for (const g of p.groups) for (const c of g.codes) out.push({ key: `${p.id}:${c}`, label: `Punta ${c}`, group: `${p.name} · ${g.name}` }); continue; }
     if (p.presentations) { for (const pr of p.presentations) out.push({ key: `${p.id}:${pr.id}`, label: `${p.aliases[1]} ${pr.name}`, group: p.name }); continue; }
     out.push({ key: p.id, label: p.variants.length ? `${p.name} (sin elegir ${p.variantsLabel?.toLowerCase() || 'variante'})` : p.name, group: p.name });

@@ -6,7 +6,10 @@ export type LiteProduct = {
   presentations?: { id: string; name: string; numbers: string[]; colors: string[]; box: string }[];
   options?: { id: string; label: string; values: string[] }[];
   groups?: { name: string; codes: string[] }[];
+  files?: { code: string; line: string; lineName: string; label: string }[];
 };
+/** A file (lima) reference in the cart: `línea:código`, because the catalog repeats a few codes across lines. */
+export const fileRef = (line: string, code: string) => `${line}:${code}`;
 export const liteProducts = lite.products as LiteProduct[];
 export const liteRefs = lite.refs as { id: string; type: string; label: string; sub: string; product: string; variant?: string; href: string; terms: string[] }[];
 export const lp = (id: string) => liteProducts.find((p) => p.id === id);
@@ -34,7 +37,13 @@ export function describe(l: Omit<CartLine, 'qty'>): Described | null {
   const parts: string[] = [];
   let label = p.name;
   let href = `/productos/${p.category}/${p.id}`;
-  if (l.ref) {
+  if (l.ref && p.files) {
+    const f = p.files.find((x) => fileRef(x.line, x.code) === l.ref);
+    if (!f) return null;
+    label = f.label;
+    parts.push(`${f.lineName} · Código ${f.code}`);
+    href += `?lima=${encodeURIComponent(f.code)}&linea=${f.line}#limas`;
+  } else if (l.ref) {
     const g = p.groups?.find((g) => g.codes.includes(l.ref!));
     if (!g) return null;
     label = `Punta ${l.ref}`;

@@ -4,39 +4,88 @@ import { useEffect, useRef, useState } from 'react';
 import { Icon } from './Icon';
 import { SearchResults } from './SearchDialog';
 
-/* ───────── Hero: three manual scenes, no autoplay ───────── */
+/* ───────── Hero: cinematic stage, autoplay that pauses on hover/focus and never runs with reduced motion ───────── */
 export type Scene = { id: string; name: string; specialty: string; href: string; img: string; w: number; h: number; tone: string; fit: 'cover' | 'contain'; note: string };
 
+const DUR = 6500;
 export function HeroStage({ scenes }: { scenes: Scene[] }) {
   const [i, setI] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const [still, setStill] = useState(false);
   const touch = useRef<number | null>(null);
   const go = (n: number) => setI((n + scenes.length) % scenes.length);
+  useEffect(() => { setStill(matchMedia('(prefers-reduced-motion: reduce)').matches); }, []);
+  useEffect(() => {
+    if (paused || still) return;
+    const t = setTimeout(() => go(i + 1), DUR);
+    return () => clearTimeout(t);
+  }, [i, paused, still]); // eslint-disable-line
   const s = scenes[i];
   return (
-    <div className="stage" role="region" aria-roledescription="carrusel" aria-label="Equipos destacados"
+    <div className="stage" role="region" aria-roledescription="carrusel" aria-label="Equipos destacados" data-paused={paused || still}
+      onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocus={() => setPaused(true)} onBlur={() => setPaused(false)}
       onKeyDown={(e) => { if (e.key === 'ArrowRight') go(i + 1); if (e.key === 'ArrowLeft') go(i - 1); }}>
-      <div className="stage-frame" style={{ background: s.tone, transition: 'background-color 420ms ease' }}
+      <div className="stage-frame"
         onTouchStart={(e) => { touch.current = e.touches[0].clientX; }}
         onTouchEnd={(e) => { if (touch.current == null) return; const dx = e.changedTouches[0].clientX - touch.current; if (Math.abs(dx) > 40) go(i + (dx < 0 ? 1 : -1)); touch.current = null; }}>
-        <span className="stage-tag">{s.note}</span>
         {scenes.map((sc, k) => (
           <div key={sc.id} className={`stage-shot ${sc.fit === 'contain' ? 'contain' : ''}`} data-on={k === i} aria-hidden={k !== i}>
-            <img src={sc.img} alt={k === i ? `${sc.name}, fotografía del catálogo EIGHTEETH` : ''} width={sc.w} height={sc.h}
+            <img src={sc.img} alt={k === i ? `${sc.name}, fotografía de producto` : ''} width={sc.w} height={sc.h}
               fetchPriority={k === 0 ? 'high' : 'low'} loading={k === 0 ? 'eager' : 'lazy'} />
           </div>
         ))}
-      </div>
-      <div className="stage-meta">
-        <div className="who" aria-live="polite">
-          <b>{s.name}</b>
-          <span>{s.specialty} · <Link href={s.href} className="link" style={{ color: 'var(--cyan)' }}>Ver equipo <Icon name="arrow" size={16} /></Link></span>
+        <div className="stage-shade" aria-hidden="true" />
+        <div className="stage-cap" aria-live="polite">
+          <span className="stage-kicker">{s.specialty}</span>
+          <b key={s.id}>{s.name}</b>
+          <Link href={s.href} className="stage-link">Ver equipo <Icon name="arrow" size={16} /></Link>
         </div>
-        <div className="stage-ctrl">
-          <div className="dots">
-            {scenes.map((sc, k) => <button key={sc.id} aria-label={`Mostrar ${sc.name}`} aria-current={k === i} onClick={() => go(k)} />)}
-          </div>
-          <button className="btn btn-ghost-dark btn-icon" onClick={() => go(i - 1)} aria-label="Equipo anterior"><Icon name="left" /></button>
-          <button className="btn btn-ghost-dark btn-icon" onClick={() => go(i + 1)} aria-label="Equipo siguiente"><Icon name="right" /></button>
+        <span className="stage-n num" aria-hidden="true">{String(i + 1).padStart(2, '0')}<i>/{String(scenes.length).padStart(2, '0')}</i></span>
+      </div>
+      <div className="stage-tabs" role="group" aria-label="Elegir equipo">
+        {scenes.map((sc, k) => (
+          <button key={sc.id} aria-current={k === i} onClick={() => go(k)} aria-label={`Mostrar ${sc.name}`}>
+            <span className="t-name">{sc.name}</span>
+            <span className="t-bar" aria-hidden="true"><i key={k === i ? `on-${i}` : 'off'} style={{ animationDuration: `${DUR}ms` }} /></span>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+/** Infinite marquee of names. Duplicated for a seamless loop; hidden from assistive tech (the list is in the catalog). */
+export function Marquee({ items }: { items: string[] }) {
+  return (
+    <div className="marquee" aria-hidden="true">
+      <div className="marquee-track">
+        {[0, 1].map((r) => <span key={r}>{items.map((x) => <span key={x + r} className="mq-item">{x}<i /></span>)}</span>)}
+      </div>
+    </div>
+  );
+}
+
+/** Line picker teaser for the E-FLEX catalog on the home page. */
+export type LineTeaser = { id: string; name: string; count: number; lengths: string; photo: string; w: number; h: number; color: string };
+export function LimasTeaser({ lines, href }: { lines: LineTeaser[]; href: string }) {
+  const [k, setK] = useState(0);
+  const L = lines[k];
+  return (
+    <div className="lt" style={{ ['--lc' as any]: L.color }}>
+      <div className="lt-pics">
+        {lines.map((x, j) => <img key={x.id} src={x.photo} alt={j === k ? `${x.name}, blíster con limas` : ''} width={x.w} height={x.h} data-on={j === k} loading="lazy" />)}
+      </div>
+      <div className="lt-side">
+        <div className="lt-chips" role="group" aria-label="Líneas E-FLEX">
+          {lines.map((x, j) => <button key={x.id} aria-pressed={j === k} style={{ ['--c' as any]: x.color }} onClick={() => setK(j)}><i />{x.name.replace('E-FLEX ', '') === 'E-FLEX' ? 'E-FLEX' : x.name.replace('E-FLEX ', '')}</button>)}
+        </div>
+        <div className="lt-card" key={L.id}>
+          <b>{L.name}</b>
+          <dl>
+            <div><dt>Referencias</dt><dd className="num">{L.count}</dd></div>
+            <div><dt>Longitudes</dt><dd className="num">{L.lengths}</dd></div>
+          </dl>
+          <Link className="btn" href={`${href}?linea=${L.id}#limas`}>Ver medidas de {L.name} <Icon name="arrow" /></Link>
         </div>
       </div>
     </div>

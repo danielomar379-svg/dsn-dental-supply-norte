@@ -4,6 +4,9 @@ import Link from 'next/link';
 import { ProductView } from '@/components/ProductView';
 import { ProductCard, SeenMarker } from '@/components/ProductCard';
 import { Icon } from '@/components/Icon';
+import { SectionNav, Stagger } from '@/components/motion';
+import { Showcase } from '@/components/Showcase';
+import { LimasExplorer } from '@/components/Limas';
 import { products, getProduct, getCategory, accentOf, mainImage, productHref, productsIn } from '@/lib/catalog';
 import { toCard } from '@/lib/cards';
 import { abs } from '@/lib/site';
@@ -42,19 +45,61 @@ export default async function Ficha({ params }: Params) {
       { '@type': 'ListItem', position: 1, name: 'Inicio', item: abs('/') }, { '@type': 'ListItem', position: 2, name: 'Productos', item: abs('/productos') },
       { '@type': 'ListItem', position: 3, name: cat.name, item: abs(`/productos/${cat.slug}`) }, { '@type': 'ListItem', position: 4, name: p.name, item: abs(productHref(p)) }] },
   ];
+  const nav = [
+    { id: 'resumen', label: 'Resumen' },
+    ...(p.gallery.length ? [{ id: 'galeria', label: 'Galería' }] : []),
+    ...(p.limas ? [{ id: 'limas', label: 'Limas y medidas' }] : []),
+    ...(p.features.length ? [{ id: 'caracteristicas', label: 'Características' }] : []),
+    ...(p.groups ? [{ id: 'puntas', label: 'Cuadro de puntas' }] : []),
+    { id: 'especificaciones', label: 'Especificaciones' },
+    { id: 'documentacion', label: 'Documentación' },
+    ...(related.length ? [{ id: 'relacionados', label: 'Relacionados' }] : []),
+  ];
+  const limaCount = p.limas ? p.limas.lines.reduce((s, L) => s + L.refs.length, 0) : 0;
   return (
     <>
       <SeenMarker id={p.id} />
               <ProductView p={p} tone={accentOf(p)} categoryName={cat.name} middle={<>
-      {p.features.length > 0 && (
-        <section className="pd-sec" aria-labelledby="car">
-          <div className="wrap">
-            <h2 id="car">Características principales</h2>
-            <div className="feats">
-              {p.features.map((f, i) => (
-                <article key={f.t} className="feat-item"><Icon name={ICONS[i % ICONS.length]} /><h3>{f.t}</h3><p>{f.d}</p></article>
-              ))}
+      <SectionNav items={nav} />
+      {p.gallery.length > 0 && (
+        <section className="pd-sec pd-show" id="galeria" aria-labelledby="gal">
+          <div className="wrap sec-head">
+            <div>
+              <span className="eyebrow">Galería</span>
+              <h2 id="gal">{p.name}, en detalle</h2>
             </div>
+            <p>Fotografías de producto del fabricante EIGHTEETH. Arrastra, desliza o usa las flechas.</p>
+          </div>
+          <Showcase label={`Galería de ${p.name}`} items={p.gallery.map((g, k) => ({ src: g.src, w: g.w, h: g.h, alt: `${p.name}, fotografía ${k + 1} del fabricante` }))} />
+        </section>
+      )}
+
+      {p.limas && (
+        <section className="pd-sec" id="limas" aria-labelledby="lim">
+          <div className="wrap">
+            <div className="sec-head">
+              <div>
+                <span className="eyebrow">Catálogo de limas</span>
+                <h2 id="lim">Cada línea, con su medida</h2>
+              </div>
+              <p>{p.limas.lines.length} líneas E-FLEX y {limaCount} referencias con código, calibre, conicidad y longitud, tal como aparecen en el catálogo de limas. Agrega a tu cotización la medida exacta que necesitas.</p>
+            </div>
+            <LimasExplorer data={p.limas} productId={p.id} />
+          </div>
+        </section>
+      )}
+
+      {p.features.length > 0 && (
+        <section className="pd-sec" id="caracteristicas" aria-labelledby="car">
+          <div className="wrap">
+            <div className="sec-head">
+              <div><span className="eyebrow">Características</span><h2 id="car">Lo que distingue a {p.name}</h2></div>
+            </div>
+            <Stagger className="feats">
+              {p.features.map((f, i) => (
+                <article key={f.t} className="feat-item" data-glow><span className="feat-n num">{String(i + 1).padStart(2, '0')}</span><Icon name={ICONS[i % ICONS.length]} /><h3>{f.t}</h3><p>{f.d}</p></article>
+              ))}
+            </Stagger>
           </div>
         </section>
       )}
@@ -87,7 +132,7 @@ export default async function Ficha({ params }: Params) {
         </>} />
       
 
-      <section className="pd-sec" aria-labelledby="docs">
+      <section className="pd-sec" id="documentacion" aria-labelledby="docs">
         <div className="wrap two">
           <div>
             <h2 id="docs">Documentación</h2>
@@ -108,7 +153,7 @@ export default async function Ficha({ params }: Params) {
       </section>
 
       {related.length > 0 && (
-        <section className="pd-sec" aria-labelledby="rel">
+        <section className="pd-sec" id="relacionados" aria-labelledby="rel">
           <div className="wrap">
             <h2 id="rel">Relacionados</h2>
             <div className="cards">{related.map((r) => <ProductCard key={r.id} p={toCard(r)} />)}</div>

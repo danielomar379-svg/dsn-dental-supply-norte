@@ -7,7 +7,7 @@ import { money } from '@/lib/cart';
 
 export type CardData = {
   id: string; name: string; href: string; img: string; imgW: number; imgH: number; tone: string;
-  category: string; sub: string; kind: string; tagline: string; summary: string; highlights: string[]; hasVariants: boolean;
+  category: string; sub: string; kind: string; tagline: string; summary: string; highlights: string[]; hasVariants: boolean; alt?: string; photos?: number;
 };
 
 export function ProductCard({ p, view = 'grid', priority = false }: { p: CardData; view?: 'grid' | 'list'; priority?: boolean }) {
@@ -18,6 +18,8 @@ export function ProductCard({ p, view = 'grid', priority = false }: { p: CardDat
     <article className={`card ${view === 'list' ? 'list' : ''}`} style={{ ['--tone' as any]: p.tone }}>
       <Link href={p.href} className="pic" tabIndex={-1} aria-hidden="true">
         <img src={p.img} alt="" width={p.imgW} height={p.imgH} loading={priority ? 'eager' : 'lazy'} className={p.imgH > p.imgW * 1.15 ? 'tall' : undefined} />
+        {p.alt && <img src={p.alt} alt="" className="pic-alt" loading="lazy" width={640} height={400} />}
+        {p.photos && p.photos > 1 ? <span className="pic-n num">{p.photos} fotos</span> : null}
       </Link>
       <div className="body">
         <div className="meta"><span>{p.category}</span><span aria-hidden="true">·</span><span>{p.kind}</span></div>

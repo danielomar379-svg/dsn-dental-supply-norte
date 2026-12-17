@@ -75,7 +75,7 @@ export function Header({ cats }: { cats: MegaCat[] }) {
               <h3>Accesos rápidos</h3>
               <Link href="/productos">Todo el catálogo <Icon name="arrow" size={16} /></Link>
               <Link href="/productos/endodoncia-restauracion/puntas-ultrasonicas">Puntas ultrasónicas (74) <Icon name="arrow" size={16} /></Link>
-              <Link href="/productos/endodoncia-restauracion/e-style-e-flex">Limas NiTi E-STYLE y E-FLEX <Icon name="arrow" size={16} /></Link>
+              <Link href="/productos/endodoncia-restauracion/e-style-e-flex#limas">Limas E-FLEX por medida (136) <Icon name="arrow" size={16} /></Link>
               <Link href="/productos?tipo=consumible">Consumibles <Icon name="arrow" size={16} /></Link>
               <Link href="/productos?tipo=accesorio">Accesorios <Icon name="arrow" size={16} /></Link>
               {mobile && <>

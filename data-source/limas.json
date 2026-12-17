@@ -1,0 +1,1501 @@
+{
+ "source": "Catálogo de limas E-FLEX",
+ "stock": "Se verifican existencias",
+ "pack": "Limas en set e individuales, 6 limas por empaque",
+ "lines": [
+  {
+   "id": "eflex",
+   "name": "E-FLEX",
+   "page": 4,
+   "refs": [
+    {
+     "code": "5181282",
+     "text": "EFLEX 04 21 MM",
+     "length": 21,
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181283",
+     "text": "EFLEX 04 25 MM",
+     "length": 25,
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181284",
+     "text": "EFLEX 04 31 MM",
+     "length": 31,
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181285",
+     "text": "EFLEX 06 21 MM",
+     "length": 21,
+     "taper": "06",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181286",
+     "text": "EFLEX 06 25 MM",
+     "length": 25,
+     "taper": "06",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181287",
+     "text": "EFLEX 06 31 MM",
+     "length": 31,
+     "taper": "06",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181280",
+     "text": "EFLEX 15-40 04 21 MM",
+     "length": 21,
+     "size": "15–40",
+     "taper": "04",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181028",
+     "text": "EFLEX 15-40 04 25 MM",
+     "length": 25,
+     "size": "15–40",
+     "taper": "04",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181281",
+     "text": "EFLEX 15-40 04 31 MM",
+     "length": 31,
+     "size": "15–40",
+     "taper": "04",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181288",
+     "text": "EFLEX 15-40 06 21 MM",
+     "length": 21,
+     "size": "15–40",
+     "taper": "06",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181289",
+     "text": "EFLEX 15-40 06 25 MM",
+     "length": 25,
+     "size": "15–40",
+     "taper": "06",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181290",
+     "text": "EFLEX 15-40 06 31 MM",
+     "length": 31,
+     "size": "15–40",
+     "taper": "06",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181291",
+     "text": "EFLEX 40/04 21 MM",
+     "length": 21,
+     "size": 40,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181292",
+     "text": "EFLEX 40/04 25 MM",
+     "length": 25,
+     "size": 40,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181293",
+     "text": "EFLEX 45/04 21 MM",
+     "length": 21,
+     "size": 45,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181294",
+     "text": "EFLEX 45/04 25 MM",
+     "length": 25,
+     "size": 45,
+     "taper": "04",
+     "kind": "individual"
+    }
+   ],
+   "photos": [
+    {
+     "src": "/images/limas/eflex-5181283-empaque.webp",
+     "caption": "EFLEX 04 25 MM",
+     "role": "empaque",
+     "page": 2,
+     "w": 864,
+     "h": 510
+    },
+    {
+     "src": "/images/limas/eflex-5181283-blister.webp",
+     "caption": "EFLEX 04 25 MM",
+     "role": "blister",
+     "page": 2,
+     "w": 873,
+     "h": 534
+    },
+    {
+     "src": "/images/limas/eflex-5181286-empaque.webp",
+     "caption": "EFLEX 06 25 MM",
+     "role": "empaque",
+     "page": 2,
+     "w": 882,
+     "h": 522
+    },
+    {
+     "src": "/images/limas/eflex-5181286-blister.webp",
+     "caption": "EFLEX 06 25 MM",
+     "role": "blister",
+     "page": 2,
+     "w": 888,
+     "h": 534
+    },
+    {
+     "src": "/images/limas/eflex-5181028-empaque.webp",
+     "caption": "EFLEX 15-40 04 25 MM",
+     "role": "empaque",
+     "page": 3,
+     "w": 828,
+     "h": 498
+    },
+    {
+     "src": "/images/limas/eflex-5181028-blister.webp",
+     "caption": "EFLEX 15-40 04 25 MM",
+     "role": "blister",
+     "page": 3,
+     "w": 822,
+     "h": 501
+    },
+    {
+     "src": "/images/limas/eflex-5181289-empaque.webp",
+     "caption": "EFLEX 15-40 06 25 MM",
+     "role": "empaque",
+     "page": 3,
+     "w": 819,
+     "h": 489
+    },
+    {
+     "src": "/images/limas/eflex-5181289-blister.webp",
+     "caption": "EFLEX 15-40 06 25 MM",
+     "role": "blister",
+     "page": 3,
+     "w": 819,
+     "h": 507
+    }
+   ]
+  },
+  {
+   "id": "blue",
+   "name": "E-FLEX BLUE",
+   "page": 7,
+   "refs": [
+    {
+     "code": "5181256",
+     "text": "EFLEX BLUE 04 21 MM",
+     "length": 21,
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181257",
+     "text": "EFLEX BLUE 04 25 MM",
+     "length": 25,
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181258",
+     "text": "EFLEX BLUE 04 31 MM",
+     "length": 31,
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181259",
+     "text": "EFLEX BLUE 06 21 MM",
+     "length": 21,
+     "taper": "06",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181260",
+     "text": "EFLEX BLUE 06 25 MM",
+     "length": 25,
+     "taper": "06",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181261",
+     "text": "EFLEX BLUE 06 31 MM",
+     "length": 31,
+     "taper": "06",
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028692",
+     "text": "EFLEX BLUE 15-40 04 21 MM",
+     "length": 21,
+     "size": "15–40",
+     "taper": "04",
+     "kind": "surtido"
+    },
+    {
+     "code": "6028690",
+     "text": "EFLEX BLUE 15-40 04 25 MM",
+     "length": 25,
+     "size": "15–40",
+     "taper": "04",
+     "kind": "surtido"
+    },
+    {
+     "code": "6028693",
+     "text": "EFLEX BLUE 15-40 04 31 MM",
+     "length": 31,
+     "size": "15–40",
+     "taper": "04",
+     "kind": "surtido"
+    },
+    {
+     "code": "6028467",
+     "text": "EFLEX BLUE 15-40 06 21 MM",
+     "length": 21,
+     "size": "15–40",
+     "taper": "06",
+     "kind": "surtido"
+    },
+    {
+     "code": "6028689",
+     "text": "EFLEX BLUE 15-40 06 25 MM",
+     "length": 25,
+     "size": "15–40",
+     "taper": "06",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181059",
+     "text": "EFLEX BLUE 15-40 06 31 MM",
+     "length": 31,
+     "size": "15–40",
+     "taper": "06",
+     "kind": "surtido"
+    },
+    {
+     "code": "6028663",
+     "text": "EFLEX BLUE 15/04 21 MM",
+     "length": 21,
+     "size": 15,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "6028694",
+     "text": "EFLEX BLUE 15/04 25 MM",
+     "length": 25,
+     "size": 15,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "6028672",
+     "text": "EFLEX BLUE 15/06 21 MM",
+     "length": 21,
+     "size": 15,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028451",
+     "text": "EFLEX BLUE 15/06 25 MM",
+     "length": 25,
+     "size": 15,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028469",
+     "text": "EFLEX BLUE 17/08 19 MM",
+     "length": 19,
+     "size": 17,
+     "taper": "08",
+     "kind": "individual"
+    },
+    {
+     "code": "5181262",
+     "text": "EFLEX BLUE 19/02 25 MM",
+     "length": 25,
+     "size": 19,
+     "taper": "02",
+     "kind": "individual"
+    },
+    {
+     "code": "6028470",
+     "text": "EFLEX BLUE 20/04 21 MM",
+     "length": 21,
+     "size": 20,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "6028695",
+     "text": "EFLEX BLUE 20/04 25 MM",
+     "length": 25,
+     "size": 20,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "6028499",
+     "text": "EFLEX BLUE 20/06 21 MM",
+     "length": 21,
+     "size": 20,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028452",
+     "text": "EFLEX BLUE 20/06 25 MM",
+     "length": 25,
+     "size": 20,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028666",
+     "text": "EFLEX BLUE 25/04 21 MM",
+     "length": 21,
+     "size": 25,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "6028696",
+     "text": "EFLEX BLUE 25/04 25 MM",
+     "length": 25,
+     "size": 25,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "6028675",
+     "text": "EFLEX BLUE 25/06 21 MM",
+     "length": 21,
+     "size": 25,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028453",
+     "text": "EFLEX BLUE 25/06 25 MM",
+     "length": 25,
+     "size": 25,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028471",
+     "text": "EFLEX BLUE 30/04 21 MM",
+     "length": 21,
+     "size": 30,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "6028697",
+     "text": "EFLEX BLUE 30/04 25 MM",
+     "length": 25,
+     "size": 30,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181184",
+     "text": "EFLEX BLUE 30/06 21 MM",
+     "length": 21,
+     "size": 30,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028454",
+     "text": "EFLEX BLUE 30/06 25 MM",
+     "length": 25,
+     "size": 30,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028472",
+     "text": "EFLEX BLUE 35/04 21 MM",
+     "length": 21,
+     "size": 35,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "6028698",
+     "text": "EFLEX BLUE 35/04 25 MM",
+     "length": 25,
+     "size": 35,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181186",
+     "text": "EFLEX BLUE 35/06 21 MM",
+     "length": 21,
+     "size": 35,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028455",
+     "text": "EFLEX BLUE 35/06 25 MM",
+     "length": 25,
+     "size": 35,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028468",
+     "text": "EFLEX BLUE 40/04 21 MM",
+     "length": 21,
+     "size": 40,
+     "taper": "04",
+     "kind": "individual",
+     "check": "Este código aparece también en otra referencia (E-FLEX BLUE 40/04 21 mm y E-FLEX GOLD 40/04 21 mm). Confirmar con el proveedor."
+    },
+    {
+     "code": "6028699",
+     "text": "EFLEX BLUE 40/04 25 MM",
+     "length": 25,
+     "size": 40,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "6028671",
+     "text": "EFLEX BLUE 40/04 31 MM",
+     "length": 31,
+     "size": 40,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5151163",
+     "text": "EFLEX BLUE 45/04 21 MM",
+     "length": 21,
+     "size": 45,
+     "taper": "04",
+     "kind": "individual",
+     "check": "No sigue la numeración de las referencias vecinas (5181xxx). Confirmar con el proveedor."
+    },
+    {
+     "code": "5181162",
+     "text": "EFLEX BLUE 45/04 25 MM",
+     "length": 25,
+     "size": 45,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181164",
+     "text": "EFLEX BLUE 45/04 31 MM",
+     "length": 31,
+     "size": 45,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181166",
+     "text": "EFLEX BLUE 50/04 21 MM",
+     "length": 21,
+     "size": 50,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181165",
+     "text": "EFLEX BLUE 50/04 25 MM",
+     "length": 25,
+     "size": 50,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181167",
+     "text": "EFLEX BLUE 50/04 31 MM",
+     "length": 31,
+     "size": 50,
+     "taper": "04",
+     "kind": "individual",
+     "check": "Este código aparece también en otra referencia (E-FLEX BLUE 50/04 31 mm y E-FLEX GOLD 15/04 25 mm). Confirmar con el proveedor."
+    },
+    {
+     "code": "5181169",
+     "text": "EFLEX BLUE 55/04 21 MM",
+     "length": 21,
+     "size": 55,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181168",
+     "text": "EFLEX BLUE 55/04 25 MM",
+     "length": 25,
+     "size": 55,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181170",
+     "text": "EFLEX BLUE 55/04 31 MM",
+     "length": 31,
+     "size": 55,
+     "taper": "04",
+     "kind": "individual"
+    }
+   ],
+   "photos": [
+    {
+     "src": "/images/limas/blue-5181257-empaque.webp",
+     "caption": "EFLEX BLUE 04 25 MM",
+     "role": "empaque",
+     "page": 5,
+     "w": 906,
+     "h": 552
+    },
+    {
+     "src": "/images/limas/blue-5181257-blister.webp",
+     "caption": "EFLEX BLUE 04 25 MM",
+     "role": "blister",
+     "page": 5,
+     "w": 912,
+     "h": 549
+    },
+    {
+     "src": "/images/limas/blue-5181260-empaque.webp",
+     "caption": "EFLEX BLUE 06 25 MM",
+     "role": "empaque",
+     "page": 5,
+     "w": 909,
+     "h": 549
+    },
+    {
+     "src": "/images/limas/blue-5181260-blister.webp",
+     "caption": "EFLEX BLUE 06 25 MM",
+     "role": "blister",
+     "page": 5,
+     "w": 909,
+     "h": 555
+    },
+    {
+     "src": "/images/limas/blue-6028690-empaque.webp",
+     "caption": "EFLEX BLUE 15-40 04 25 MM",
+     "role": "empaque",
+     "page": 6,
+     "w": 837,
+     "h": 507
+    },
+    {
+     "src": "/images/limas/blue-6028690-blister.webp",
+     "caption": "EFLEX BLUE 15-40 04 25 MM",
+     "role": "blister",
+     "page": 6,
+     "w": 819,
+     "h": 504
+    },
+    {
+     "src": "/images/limas/blue-6028689-empaque.webp",
+     "caption": "EFLEX BLUE 15-40 06 25 MM",
+     "role": "empaque",
+     "page": 6,
+     "w": 813,
+     "h": 513
+    },
+    {
+     "src": "/images/limas/blue-6028689-blister.webp",
+     "caption": "EFLEX BLUE 15-40 06 25 MM",
+     "role": "blister",
+     "page": 6,
+     "w": 810,
+     "h": 504
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "name": "E-FLEX GOLD",
+   "page": 10,
+   "refs": [
+    {
+     "code": "6028551",
+     "text": "EFLEX GOLD 21 MM",
+     "length": 21,
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028552",
+     "text": "EFLEX GOLD 25 MM",
+     "length": 25,
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028553",
+     "text": "EFLEX GOLD 31 MM",
+     "length": 31,
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028586",
+     "text": "EFLEX GOLD 04 25 MM",
+     "length": 25,
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181197",
+     "text": "EFLEX GOLD 15-40 04 21 MM",
+     "length": 21,
+     "size": "15–40",
+     "taper": "04",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181196",
+     "text": "EFLEX GOLD 15-40 04 25 MM",
+     "length": 25,
+     "size": "15–40",
+     "taper": "04",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181198",
+     "text": "EFLEX GOLD 15-40 04 31 MM",
+     "length": 31,
+     "size": "15–40",
+     "taper": "04",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181263",
+     "text": "EFLEX GOLD 15-40 06 21 MM",
+     "length": 21,
+     "size": "15–40",
+     "taper": "06",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181264",
+     "text": "EFLEX GOLD 15-40 06 25 MM",
+     "length": 25,
+     "size": "15–40",
+     "taper": "06",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181265",
+     "text": "EFLEX GOLD 15-40 06 31 MM",
+     "length": 31,
+     "size": "15–40",
+     "taper": "06",
+     "kind": "surtido"
+    },
+    {
+     "code": "5181266",
+     "text": "EFLEX GOLD PATH FILE 21 MM",
+     "length": 21,
+     "file": "Path File",
+     "kind": "permeabilizacion"
+    },
+    {
+     "code": "5181267",
+     "text": "EFLEX GOLD PATH FILE 25 MM",
+     "length": 25,
+     "file": "Path File",
+     "kind": "permeabilizacion"
+    },
+    {
+     "code": "5181268",
+     "text": "EFLEX GOLD 13/02 21 MM",
+     "length": 21,
+     "size": 13,
+     "taper": "02",
+     "kind": "individual"
+    },
+    {
+     "code": "6028596",
+     "text": "EFLEX GOLD 13/02 25 MM",
+     "length": 25,
+     "size": 13,
+     "taper": "02",
+     "kind": "individual"
+    },
+    {
+     "code": "5181051",
+     "text": "EFLEX GOLD 15/04 21 MM",
+     "length": 21,
+     "size": 15,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181167",
+     "text": "EFLEX GOLD 15/04 25 MM",
+     "length": 25,
+     "size": 15,
+     "taper": "04",
+     "kind": "individual",
+     "check": "Este código aparece también en otra referencia (E-FLEX BLUE 50/04 31 mm y E-FLEX GOLD 15/04 25 mm). Confirmar con el proveedor."
+    },
+    {
+     "code": "5181067",
+     "text": "EFLEX GOLD 15/06 21 MM",
+     "length": 21,
+     "size": 15,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028561",
+     "text": "EFLEX GOLD 15/06 25 MM",
+     "length": 25,
+     "size": 15,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "5181269",
+     "text": "EFLEX GOLD 16/02 21 MM",
+     "length": 21,
+     "size": 16,
+     "taper": "02",
+     "kind": "individual"
+    },
+    {
+     "code": "6028799",
+     "text": "EFLEX GOLD 16/02 25 MM",
+     "length": 25,
+     "size": 16,
+     "taper": "02",
+     "kind": "individual"
+    },
+    {
+     "code": "6028554",
+     "text": "EFLEX GOLD 17/08 19 MM",
+     "length": 19,
+     "size": 17,
+     "taper": "08",
+     "kind": "individual"
+    },
+    {
+     "code": "5181053",
+     "text": "EFLEX GOLD 20/04 21 MM",
+     "length": 21,
+     "size": 20,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "6028558",
+     "text": "EFLEX GOLD 20/04 25 MM",
+     "length": 25,
+     "size": 20,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181277",
+     "text": "EFLEX GOLD 20/06 21 MM",
+     "length": 21,
+     "size": 20,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028566",
+     "text": "EFLEX GOLD 20/06 25 MM",
+     "length": 25,
+     "size": 20,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6181055",
+     "text": "EFLEX GOLD 25/04 21 MM",
+     "length": 21,
+     "size": 25,
+     "taper": "04",
+     "kind": "individual",
+     "check": "No sigue la numeración de las referencias vecinas (5181xxx). Confirmar con el proveedor."
+    },
+    {
+     "code": "6028557",
+     "text": "EFLEX GOLD 25/04 25 MM",
+     "length": 25,
+     "size": 25,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181057",
+     "text": "EFLEX GOLD 25/06 21 MM",
+     "length": 21,
+     "size": 25,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028562",
+     "text": "EFLEX GOLD 25/06 25 MM",
+     "length": 25,
+     "size": 25,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "5181061",
+     "text": "EFLEX GOLD 30/04 21 MM",
+     "length": 21,
+     "size": 30,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "6028559",
+     "text": "EFLEX GOLD 30/04 25 MM",
+     "length": 25,
+     "size": 30,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181063",
+     "text": "EFLEX GOLD 35/04 21 MM",
+     "length": 21,
+     "size": 35,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "6028560",
+     "text": "EFLEX GOLD 35/04 25 MM",
+     "length": 25,
+     "size": 35,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181279",
+     "text": "EFLEX GOLD 35/06 21 MM",
+     "length": 21,
+     "size": 35,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028591",
+     "text": "EFLEX GOLD 35/06 25 MM",
+     "length": 25,
+     "size": 35,
+     "taper": "06",
+     "kind": "individual"
+    },
+    {
+     "code": "6028468",
+     "text": "EFLEX GOLD 40/04 21 MM",
+     "length": 21,
+     "size": 40,
+     "taper": "04",
+     "kind": "individual",
+     "check": "Este código aparece también en otra referencia (E-FLEX BLUE 40/04 21 mm y E-FLEX GOLD 40/04 21 mm). Confirmar con el proveedor."
+    },
+    {
+     "code": "6028590",
+     "text": "EFLEX GOLD 40/04 25 MM",
+     "length": 25,
+     "size": 40,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181066",
+     "text": "EFLEX GOLD 40/04 31 MM",
+     "length": 31,
+     "size": 40,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181271",
+     "text": "EFLEX GOLD 45/04 21 MM",
+     "length": 21,
+     "size": 45,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181272",
+     "text": "EFLEX GOLD 45/04 25 MM",
+     "length": 25,
+     "size": 45,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181776",
+     "text": "EFLEX GOLD 45/04 31 MM",
+     "length": 31,
+     "size": 45,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181273",
+     "text": "EFLEX GOLD 50/04 21 MM",
+     "length": 21,
+     "size": 50,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181274",
+     "text": "EFLEX GOLD 50/04 25 MM",
+     "length": 25,
+     "size": 50,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181777",
+     "text": "EFLEX GOLD 50/04 31 MM",
+     "length": 31,
+     "size": 50,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181275",
+     "text": "EFLEX GOLD 55/04 21 MM",
+     "length": 21,
+     "size": 55,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181276",
+     "text": "EFLEX GOLD 55/04 25 MM",
+     "length": 25,
+     "size": 55,
+     "taper": "04",
+     "kind": "individual"
+    },
+    {
+     "code": "5181778",
+     "text": "EFLEX GOLD 55/04 31 MM",
+     "length": 31,
+     "size": 55,
+     "taper": "04",
+     "kind": "individual"
+    }
+   ],
+   "photos": [
+    {
+     "src": "/images/limas/gold-6028586-empaque.webp",
+     "caption": "EFLEX GOLD 04 25 MM",
+     "role": "empaque",
+     "page": 8,
+     "w": 843,
+     "h": 543
+    },
+    {
+     "src": "/images/limas/gold-6028586-blister.webp",
+     "caption": "EFLEX GOLD 04 25 MM",
+     "role": "blister",
+     "page": 8,
+     "w": 834,
+     "h": 519
+    },
+    {
+     "src": "/images/limas/gold-6028552-empaque.webp",
+     "caption": "EFLEX GOLD 25 MM",
+     "role": "empaque",
+     "page": 8,
+     "w": 849,
+     "h": 519
+    },
+    {
+     "src": "/images/limas/gold-6028552-blister.webp",
+     "caption": "EFLEX GOLD 25 MM",
+     "role": "blister",
+     "page": 8,
+     "w": 846,
+     "h": 525
+    },
+    {
+     "src": "/images/limas/gold-5181267-empaque.webp",
+     "caption": "EFLEX GOLD PATH FILE 25 MM",
+     "role": "empaque",
+     "page": 8,
+     "w": 849,
+     "h": 519
+    },
+    {
+     "src": "/images/limas/gold-5181267-blister.webp",
+     "caption": "EFLEX GOLD PATH FILE 25 MM",
+     "role": "blister",
+     "page": 8,
+     "w": 849,
+     "h": 525
+    },
+    {
+     "src": "/images/limas/gold-5181196-empaque.webp",
+     "caption": "EFLEX GOLD 15-40 04 25 MM",
+     "role": "empaque",
+     "page": 9,
+     "w": 843,
+     "h": 510
+    },
+    {
+     "src": "/images/limas/gold-5181196-blister.webp",
+     "caption": "EFLEX GOLD 15-40 04 25 MM",
+     "role": "blister",
+     "page": 9,
+     "w": 867,
+     "h": 534
+    },
+    {
+     "src": "/images/limas/gold-5181264-empaque.webp",
+     "caption": "EFLEX GOLD 15-40 06 25 MM",
+     "role": "empaque",
+     "page": 9,
+     "w": 879,
+     "h": 534
+    },
+    {
+     "src": "/images/limas/gold-5181264-blister.webp",
+     "caption": "EFLEX GOLD 15-40 06 25 MM",
+     "role": "blister",
+     "page": 9,
+     "w": 867,
+     "h": 537
+    }
+   ]
+  },
+  {
+   "id": "mini",
+   "name": "E-FLEX MINI",
+   "page": 11,
+   "refs": [
+    {
+     "code": "6028852",
+     "text": "EFLEX MINI 04 16 MM",
+     "length": 16,
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028853",
+     "text": "EFLEX MINI 06 16 MM",
+     "length": 16,
+     "taper": "06",
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028854",
+     "text": "EFLEX MINI 04 06 16 MM",
+     "length": 16,
+     "taper": "04 y 06",
+     "kind": "secuencia"
+    }
+   ],
+   "photos": [
+    {
+     "src": "/images/limas/mini-6028852-empaque.webp",
+     "caption": "EFLEX MINI 04 16 MM",
+     "role": "empaque",
+     "page": 11,
+     "w": 825,
+     "h": 507
+    },
+    {
+     "src": "/images/limas/mini-6028852-blister.webp",
+     "caption": "EFLEX MINI 04 16 MM",
+     "role": "blister",
+     "page": 11,
+     "w": 822,
+     "h": 498
+    },
+    {
+     "src": "/images/limas/mini-6028853-empaque.webp",
+     "caption": "EFLEX MINI 06 16 MM",
+     "role": "empaque",
+     "page": 11,
+     "w": 834,
+     "h": 516
+    },
+    {
+     "src": "/images/limas/mini-6028853-blister.webp",
+     "caption": "EFLEX MINI 06 16 MM",
+     "role": "blister",
+     "page": 11,
+     "w": 822,
+     "h": 498
+    },
+    {
+     "src": "/images/limas/mini-6028854-empaque.webp",
+     "caption": "EFLEX MINI 04 06 16 MM",
+     "role": "empaque",
+     "page": 11,
+     "w": 858,
+     "h": 495
+    },
+    {
+     "src": "/images/limas/mini-6028854-blister.webp",
+     "caption": "EFLEX MINI 04 06 16 MM",
+     "role": "blister",
+     "page": 11,
+     "w": 837,
+     "h": 498
+    }
+   ]
+  },
+  {
+   "id": "one",
+   "name": "E-FLEX ONE",
+   "page": 13,
+   "refs": [
+    {
+     "code": "6028071",
+     "text": "EFLEX ONE 04 21 MM",
+     "length": 21,
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028069",
+     "text": "EFLEX ONE 04 25 MM",
+     "length": 25,
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028072",
+     "text": "EFLEX ONE 06 21 MM",
+     "length": 21,
+     "taper": "06",
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028070",
+     "text": "EFLEX ONE 06 25 MM",
+     "length": 25,
+     "taper": "06",
+     "kind": "secuencia"
+    }
+   ],
+   "photos": [
+    {
+     "src": "/images/limas/one-6028069-empaque.webp",
+     "caption": "EFLEX ONE 04 25 MM",
+     "role": "empaque",
+     "page": 12,
+     "w": 924,
+     "h": 543
+    },
+    {
+     "src": "/images/limas/one-6028069-blister.webp",
+     "caption": "EFLEX ONE 04 25 MM",
+     "role": "blister",
+     "page": 12,
+     "w": 927,
+     "h": 540
+    },
+    {
+     "src": "/images/limas/one-6028070-empaque.webp",
+     "caption": "EFLEX ONE 06 25 MM",
+     "role": "empaque",
+     "page": 12,
+     "w": 918,
+     "h": 549
+    },
+    {
+     "src": "/images/limas/one-6028070-blister.webp",
+     "caption": "EFLEX ONE 06 25 MM",
+     "role": "blister",
+     "page": 12,
+     "w": 912,
+     "h": 546
+    }
+   ]
+  },
+  {
+   "id": "rec",
+   "name": "E-FLEX REC",
+   "page": 15,
+   "refs": [
+    {
+     "code": "5181334",
+     "text": "EFLEX REC BLUE 04 25 MM",
+     "length": 25,
+     "variant": "Blue",
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181335",
+     "text": "EFLEX REC BLUE 06 25 MM",
+     "length": 25,
+     "variant": "Blue",
+     "taper": "06",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181336",
+     "text": "EFLEX REC GOLD 04 25 MM",
+     "length": 25,
+     "variant": "Gold",
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181337",
+     "text": "EFLEX REC GOLD 06 25 MM",
+     "length": 25,
+     "variant": "Gold",
+     "taper": "06",
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028174",
+     "text": "EFLEX REC SILVER 04 21 MM",
+     "length": 21,
+     "variant": "Silver",
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028175",
+     "text": "EFLEX REC SILVER 04 25 MM",
+     "length": 25,
+     "variant": "Silver",
+     "taper": "04",
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028176",
+     "text": "EFLEX REC SILVER 06 25 MM",
+     "length": 25,
+     "variant": "Silver",
+     "taper": "06",
+     "kind": "secuencia"
+    }
+   ],
+   "photos": [
+    {
+     "src": "/images/limas/rec-6028175-empaque.webp",
+     "caption": "EFLEX REC SILVER 04 25 MM",
+     "role": "empaque",
+     "page": 14,
+     "w": 924,
+     "h": 573
+    },
+    {
+     "src": "/images/limas/rec-6028175-blister.webp",
+     "caption": "EFLEX REC SILVER 04 25 MM",
+     "role": "blister",
+     "page": 14,
+     "w": 930,
+     "h": 573
+    },
+    {
+     "src": "/images/limas/rec-6028176-empaque.webp",
+     "caption": "EFLEX REC SILVER 06 25 MM",
+     "role": "empaque",
+     "page": 14,
+     "w": 921,
+     "h": 573
+    },
+    {
+     "src": "/images/limas/rec-6028176-blister.webp",
+     "caption": "EFLEX REC SILVER 06 25 MM",
+     "role": "blister",
+     "page": 14,
+     "w": 933,
+     "h": 567
+    }
+   ]
+  },
+  {
+   "id": "rt",
+   "name": "E-FLEX RT",
+   "page": 16,
+   "refs": [
+    {
+     "code": "6028398",
+     "text": "EFLEX RT",
+     "length": null,
+     "kind": "secuencia"
+    }
+   ],
+   "photos": [
+    {
+     "src": "/images/limas/rt-6028398-empaque.webp",
+     "caption": "EFLEX RT",
+     "role": "empaque",
+     "page": 16,
+     "w": 1314,
+     "h": 792
+    },
+    {
+     "src": "/images/limas/rt-6028398-blister.webp",
+     "caption": "EFLEX RT",
+     "role": "blister",
+     "page": 16,
+     "w": 1248,
+     "h": 774
+    }
+   ]
+  },
+  {
+   "id": "s",
+   "name": "E-FLEX S",
+   "page": 18,
+   "refs": [
+    {
+     "code": "6028351",
+     "text": "EFLEX S 21 MM",
+     "length": 21,
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028352",
+     "text": "EFLEX S 25 MM",
+     "length": 25,
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028353",
+     "text": "EFLEX S 31 MM",
+     "length": 31,
+     "kind": "secuencia"
+    },
+    {
+     "code": "6028364",
+     "text": "EFLEX S F1 25 MM",
+     "length": 25,
+     "file": "F1",
+     "kind": "individual"
+    },
+    {
+     "code": "6028367",
+     "text": "EFLEX S F2 25 MM",
+     "length": 25,
+     "file": "F2",
+     "kind": "individual"
+    },
+    {
+     "code": "6028370",
+     "text": "EFLEX S F3 25 MM",
+     "length": 25,
+     "file": "F3",
+     "kind": "individual"
+    },
+    {
+     "code": "5181019",
+     "text": "EFLEX S F4 25 MM",
+     "length": 25,
+     "file": "F4",
+     "kind": "individual"
+    },
+    {
+     "code": "6028373",
+     "text": "EFLEX S F4 F5 25 MM",
+     "length": 25,
+     "file": "F4 + F5",
+     "kind": "secuencia"
+    },
+    {
+     "code": "5181020",
+     "text": "EFLEX S F5 25 MM",
+     "length": 25,
+     "file": "F5",
+     "kind": "individual"
+    },
+    {
+     "code": "6028358",
+     "text": "EFLEX S S1 25 MM",
+     "length": 25,
+     "file": "S1",
+     "kind": "individual"
+    },
+    {
+     "code": "6028361",
+     "text": "EFLEX S S2 25 MM",
+     "length": 25,
+     "file": "S2",
+     "kind": "individual"
+    },
+    {
+     "code": "6028372",
+     "text": "EFLEX S SX 19 MM",
+     "length": 19,
+     "file": "SX",
+     "kind": "individual"
+    }
+   ],
+   "photos": [
+    {
+     "src": "/images/limas/s-6028352-empaque.webp",
+     "caption": "EFLEX S 25 MM",
+     "role": "empaque",
+     "page": 17,
+     "w": 825,
+     "h": 507
+    },
+    {
+     "src": "/images/limas/s-6028352-blister.webp",
+     "caption": "EFLEX S 25 MM",
+     "role": "blister",
+     "page": 17,
+     "w": 819,
+     "h": 507
+    },
+    {
+     "src": "/images/limas/s-6028373-empaque.webp",
+     "caption": "EFLEX S F4 F5 25 MM",
+     "role": "empaque",
+     "page": 17,
+     "w": 828,
+     "h": 507
+    },
+    {
+     "src": "/images/limas/s-6028373-blister.webp",
+     "caption": "EFLEX S F4 F5 25 MM",
+     "role": "blister",
+     "page": 17,
+     "w": 828,
+     "h": 507
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "En las páginas de foto de E-FLEX S, ambas fotos aparecen con el código 6028398 (el mismo de E-FLEX RT); la tabla de la página 18 asigna 6028352 a E-FLEX S 25 mm y 6028373 a E-FLEX S F4-F5 25 mm.",
+  "E-FLEX MINI y E-FLEX RT no tienen tabla en el catálogo; sus códigos vienen de las páginas de foto.",
+  "Las fotos son imagen visual del empaque, según indica el catálogo."
+ ]
+}

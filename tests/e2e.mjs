@@ -181,8 +181,35 @@ for (const w of [360, 390, 768, 1440, 1920]) {
 await test('Movimiento reducido', async (page) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto(BASE + '/');
-  const op = await page.locator('.reveal').first().evaluate((el) => getComputedStyle(el).opacity);
+  const op = await page.locator('.stagger > *').first().evaluate((el) => getComputedStyle(el).opacity);
   assert.equal(op, '1');
+  const tr = await page.locator('.split > span > span').first().evaluate((el) => getComputedStyle(el).animationName);
+  assert.equal(tr, 'none');
+});
+
+await test('Limas: 136 referencias, filtro por medida y cotización de una lima', async (page) => {
+  await page.goto(BASE + '/productos/endodoncia-restauracion/e-style-e-flex?linea=blue#limas');
+  await page.waitForSelector('.limas-line[aria-selected="true"]');
+  const total = await page.locator('.limas-line small').allTextContents();
+  assert.equal(total.reduce((s, t) => s + parseInt(t), 0), 136);
+  assert.match(await page.locator('.limas-head h3').textContent(), /E-FLEX BLUE/);
+  await page.getByRole('button', { name: '31 mm', exact: true }).click();
+  const rows = await page.locator('.limas-table tbody tr').count();
+  assert.equal(rows, 8);
+  await page.locator('#lima-5181258 .lbtn').click();
+  await page.goto(BASE + '/cotizacion');
+  await page.waitForSelector('.line');
+  const txt = await page.locator('.line').first().textContent();
+  assert.match(txt, /E-FLEX BLUE 04 31/); assert.match(txt, /5181258/);
+});
+
+await test('Búsqueda por código de lima «6028352»', async (page) => {
+  await page.goto(BASE + '/');
+  await page.keyboard.press('/');
+  await page.locator('.search-field input').first().fill('6028352');
+  const first = page.locator('.result').first();
+  await first.waitFor();
+  assert.match(await first.textContent(), /E-FLEX S 25/);
 });
 
 for (const r of results) console.log(r.join(' · '));

@@ -2,55 +2,71 @@
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useQuery } from '@/lib/useQuery';
-import { useEffect, useMemo, useState } from 'react';
-import type { Product, Img } from '@/lib/catalog';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import type { Product } from '@/lib/catalog';
 import { useApp } from './AppState';
 import { Icon } from './Icon';
 import { money, describe, type CartLine } from '@/lib/cart';
 import { waLink } from './Footer';
 
+type GImg = { src: string; thumb: string; w: number; h: number; label: string; source: string; fit: 'cover' | 'contain' };
+
 function Gallery({ p, tone }: { p: Product; tone: string }) {
+  const imgs: GImg[] = useMemo(() => [
+    ...p.images.map((im) => ({ src: im.src, thumb: im.src, w: im.w, h: im.h, label: roleName(im.role), source: `Catálogo EIGHTEETH 2026, página ${im.pdfPage}`, fit: (im.h > im.w * 1.15 || im.role !== 'main' ? 'contain' : 'cover') as GImg['fit'] })),
+    ...p.gallery.map((im, k) => ({ src: im.src, thumb: im.thumb, w: im.w, h: im.h, label: `imagen ${k + 1} del fabricante`, source: 'Imagen del fabricante EIGHTEETH', fit: 'cover' as const })),
+  ], [p]);
   const [i, setI] = useState(0);
   const [open, setOpen] = useState(false);
   const [zoom, setZoom] = useState(false);
-  const imgs = p.images;
+  const touch = useRef<number | null>(null);
   const cur = imgs[i];
+  const go = (n: number) => { setI((n + imgs.length) % imgs.length); setZoom(false); };
   useEffect(() => {
     if (!open) return;
-    const k = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); if (e.key === 'ArrowRight') setI((x) => (x + 1) % imgs.length); if (e.key === 'ArrowLeft') setI((x) => (x - 1 + imgs.length) % imgs.length); };
+    const k = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); if (e.key === 'ArrowRight') go(i + 1); if (e.key === 'ArrowLeft') go(i - 1); };
     window.addEventListener('keydown', k); document.body.style.overflow = 'hidden';
     return () => { window.removeEventListener('keydown', k); document.body.style.overflow = ''; };
-  }, [open, imgs.length]);
-  const fit = (im: Img) => (im.h > im.w * 1.15 || im.role !== 'main' ? '' : 'cover');
+  }, [open, i]); // eslint-disable-line
   return (
     <div className="gallery">
-      <button className={`gallery-main ${fit(cur)}`} style={{ ['--tone' as any]: tone }} onClick={() => setOpen(true)} aria-label={`Ampliar imagen ${i + 1} de ${imgs.length}`}>
-        <img src={cur.src} alt={`${p.name}: ${roleName(cur.role)} (catálogo, página ${cur.pdfPage})`} width={cur.w} height={cur.h} fetchPriority="high" />
-        <span className="stage-tag" style={{ left: 'auto', right: 14, top: 14 }}><Icon name="zoom" size={14} /> Ampliar</span>
-      </button>
+      <div className="gallery-main" style={{ ['--tone' as any]: tone }}
+        onTouchStart={(e) => { touch.current = e.touches[0].clientX; }}
+        onTouchEnd={(e) => { if (touch.current == null) return; const dx = e.changedTouches[0].clientX - touch.current; if (Math.abs(dx) > 40) go(i + (dx < 0 ? 1 : -1)); touch.current = null; }}>
+        {imgs.map((im, k) => (
+          <img key={im.src} src={im.src} alt={k === i ? `${p.name}: ${im.label}` : ''} width={im.w} height={im.h} data-on={k === i} className={im.fit}
+            fetchPriority={k === 0 ? 'high' : 'low'} loading={k === 0 ? 'eager' : 'lazy'} />
+        ))}
+        <button className="gallery-zoom" onClick={() => setOpen(true)} aria-label={`Ampliar imagen ${i + 1} de ${imgs.length}`}><Icon name="zoom" size={16} /> Ampliar</button>
+        {imgs.length > 1 && <>
+          <button className="gallery-arrow l" onClick={() => go(i - 1)} aria-label="Imagen anterior"><Icon name="left" /></button>
+          <button className="gallery-arrow r" onClick={() => go(i + 1)} aria-label="Imagen siguiente"><Icon name="right" /></button>
+          <span className="gallery-count num" aria-hidden="true">{String(i + 1).padStart(2, '0')} / {String(imgs.length).padStart(2, '0')}</span>
+        </>}
+      </div>
       {imgs.length > 1 && (
         <div className="thumbs" role="group" aria-label="Fotografías">
-          {imgs.map((im, k) => <button key={im.src} aria-current={k === i} onClick={() => setI(k)} aria-label={`Ver ${roleName(im.role)}`}><img src={im.src} alt="" width={76} height={76} loading="lazy" /></button>)}
+          {imgs.map((im, k) => <button key={im.src} aria-current={k === i} onClick={() => go(k)} aria-label={`Ver ${im.label}`}><img src={im.thumb} alt="" width={76} height={76} loading="lazy" /></button>)}
         </div>
       )}
-      <p className="source">Fotografías del Catálogo EIGHTEETH 2026, página {cur.pdfPage}. Resolución limitada a la del documento original.</p>
+      <p className="source">{cur.source}.{p.gallery.length ? ` ${p.images.length} fotos del catálogo y ${p.gallery.length} del fabricante.` : ''}</p>
       {open && (
         <div className="lb" role="dialog" aria-modal="true" aria-label={`Galería de ${p.name}`}>
           <div className="lb-top">
-            <span>{p.name} · {roleName(cur.role)} · {i + 1}/{imgs.length}</span>
+            <span>{p.name} · {cur.label} · {i + 1}/{imgs.length}</span>
             <span style={{ display: 'flex', gap: 8 }}>
               <button className="btn btn-ghost-dark btn-icon" onClick={() => setZoom((z) => !z)} aria-pressed={zoom} aria-label="Acercar"><Icon name="zoom" /></button>
               <button className="btn btn-ghost-dark btn-icon" onClick={() => setOpen(false)} aria-label="Cerrar" autoFocus><Icon name="close" /></button>
             </span>
           </div>
           <div className="lb-img" onClick={() => setZoom((z) => !z)}>
-            <img src={cur.src} alt={`${p.name}: ${roleName(cur.role)}`} style={{ transform: zoom ? 'scale(1.8)' : 'none', cursor: zoom ? 'zoom-out' : 'zoom-in' }} />
+            <img key={cur.src} src={cur.src} alt={`${p.name}: ${cur.label}`} style={{ transform: zoom ? 'scale(1.8)' : 'none', cursor: zoom ? 'zoom-out' : 'zoom-in' }} />
           </div>
           {imgs.length > 1 && <>
-            <button className="btn btn-ghost-dark btn-icon lb-nav" style={{ left: 12 }} onClick={() => setI((x) => (x - 1 + imgs.length) % imgs.length)} aria-label="Anterior"><Icon name="left" /></button>
-            <button className="btn btn-ghost-dark btn-icon lb-nav" style={{ right: 12 }} onClick={() => setI((x) => (x + 1) % imgs.length)} aria-label="Siguiente"><Icon name="right" /></button>
+            <button className="btn btn-ghost-dark btn-icon lb-nav" style={{ left: 12 }} onClick={() => go(i - 1)} aria-label="Anterior"><Icon name="left" /></button>
+            <button className="btn btn-ghost-dark btn-icon lb-nav" style={{ right: 12 }} onClick={() => go(i + 1)} aria-label="Siguiente"><Icon name="right" /></button>
           </>}
-          <div />
+          <div className="lb-strip">{imgs.map((im, k) => <button key={im.src} aria-current={k === i} onClick={() => go(k)} aria-label={`Ver ${im.label}`}><img src={im.thumb} alt="" /></button>)}</div>
         </div>
       )}
     </div>
@@ -105,7 +121,7 @@ export function ProductView({ p, tone, categoryName, middle }: { p: Product; ton
 
   return (
     <>
-      <div className="wrap pd-top">
+      <div className="wrap pd-top" id="resumen">
         <Gallery p={p} tone={tone} />
         <div className="pd-info">
           <nav className="crumbs" aria-label="Migas de pan" style={{ marginBottom: 0 }}>
@@ -114,7 +130,7 @@ export function ProductView({ p, tone, categoryName, middle }: { p: Product; ton
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
             <span className="flag">{p.subcategory}</span><span className="flag">{p.kindLabel}</span><span className="flag">EIGHTEETH</span>
           </div>
-          <h1>{p.name}</h1>
+          <h1 className="pd-title">{p.name}</h1>
           <p className="tagline">{p.tagline}</p>
           <p className="summary">{p.summary}</p>
           {p.highlights.length > 0 && <div className="hl">{p.highlights.slice(0, 3).map((h) => <div key={h}>{h}</div>)}</div>}
@@ -207,7 +223,7 @@ export function ProductView({ p, tone, categoryName, middle }: { p: Product; ton
         </section>
       )}
 
-      <section className="pd-sec" aria-labelledby="specs">
+      <section className="pd-sec" id="especificaciones" aria-labelledby="specs">
         <div className="wrap two">
           <div>
             <h2 id="specs">Especificaciones técnicas{v ? ` · ${v.name}` : ''}</h2>

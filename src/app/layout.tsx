@@ -9,6 +9,7 @@ import { AppState } from '@/components/AppState';
 import { Header } from '@/components/Header';
 import { Footer, FloatingActions } from '@/components/Footer';
 import { categories, products, mainImage } from '@/lib/catalog';
+import { ScrollProgress, Glow } from '@/components/motion';
 
 const site = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
 
@@ -30,6 +31,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="es-MX" className={`${manrope.variable} ${inter.variable}`}>
       <body>
         <AppState>
+          <ScrollProgress />
+          <Glow />
           <Header cats={cats} />
           <main id="main">{children}</main>
           <Footer cats={cats} />

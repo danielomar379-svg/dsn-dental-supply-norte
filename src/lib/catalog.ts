@@ -8,6 +8,10 @@ export type Variant = { id: string; name: string; note?: string; specs?: Spec[] 
 export type Presentation = { id: string; name: string; numbers: string[]; colors: string[]; box: string };
 export type Option = { id: string; label: string; values: string[] };
 export type TipGroup = { name: string; items: { codes: string[]; d: string }[] };
+export type FabImg = { src: string; thumb: string; w: number; h: number; set: string };
+export type LimaRef = { code: string; text: string; length: number | null; size?: number | string; taper?: string; file?: string; variant?: string; kind: string; check?: string };
+export type LimaLine = { id: string; name: string; page: number; refs: LimaRef[]; photos: { src: string; caption: string; role: string; page: number; w: number; h: number }[] };
+export type Limas = { source: string; stock: string; pack: string; lines: LimaLine[]; notes: string[] };
 export type Table = { title: string; head: string[]; rows: string[][] };
 export type Product = {
   id: string; slug: string; name: string; brand: string; category: string; subcategory: string;
@@ -18,7 +22,7 @@ export type Product = {
   hotspots?: string[][]; variants: Variant[]; variantsLabel?: string; presentations?: Presentation[];
   options?: Option[]; groups?: TipGroup[]; included: string[]; optional: string[]; shown: string[];
   notes: string[]; pending: string[]; related: string[]; aliases: string[];
-  images: Img[]; alt: string; seoTitle: string; seoDescription: string;
+  images: Img[]; gallery: FabImg[]; limas?: Limas; alt: string; seoTitle: string; seoDescription: string;
 };
 export type Category = {
   slug: string; n: string; name: string; short: string; cover: string; accent: string; blurb: string;
@@ -36,6 +40,8 @@ export const getProduct = (id: string) => products.find((p) => p.id === id);
 export const getCategory = (slug: string) => categories.find((c) => c.slug === slug);
 export const productHref = (p: Product) => `/productos/${p.category}/${p.slug}`;
 export const accentOf = (p: Product) => accents[p.id] || '#C9D2DC';
+/** Wide hero picture: the first manufacturer image, else the catalog photo. */
+export const heroImage = (p: Product) => p.gallery[0] ? { src: p.gallery[0].src, w: p.gallery[0].w, h: p.gallery[0].h } : mainImage(p);
 export const mainImage = (p: Product) => p.images.find((i) => i.role === 'main') || p.images[0];
 export const productsIn = (slug: string) => products.filter((p) => p.category === slug);
 
