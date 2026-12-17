@@ -65,17 +65,6 @@
   "w": 1206,
   "h": 1210
  },
- "puntas-ultrasonicas/main": {
-  "pdfPage": 18,
-  "box": [
-   0.0298,
-   0.0788,
-   0.3579,
-   0.6982
-  ],
-  "w": 1240,
-  "h": 1600
- },
  "fast-pack-pro/family": {
   "pdfPage": 19,
   "box": [
@@ -118,50 +107,6 @@
    0.6897
   ],
   "w": 931,
-  "h": 1600
- },
- "puntas-papel/main": {
-  "pdfPage": 27,
-  "box": [
-   0.6205,
-   0.1745,
-   0.8583,
-   0.4715
-  ],
-  "w": 1148,
-  "h": 980
- },
- "curingpen/main": {
-  "pdfPage": 28,
-  "box": [
-   0.2328,
-   0.1479,
-   0.4176,
-   0.96
-  ],
-  "w": 533,
-  "h": 1600
- },
- "curingpen-e/main": {
-  "pdfPage": 29,
-  "box": [
-   0.2502,
-   0.1661,
-   0.4176,
-   0.8727
-  ],
-  "w": 554,
-  "h": 1600
- },
- "curingpen-x/main": {
-  "pdfPage": 30,
-  "box": [
-   0.2254,
-   0.2352,
-   0.3339,
-   0.8642
-  ],
-  "w": 404,
   "h": 1600
  },
  "hyperlight/side": {
@@ -1007,6 +952,96 @@
   "h": 1236
  },
  "hyperlight/main": {
+  "pdfPage": null,
+  "box": null,
+  "w": 1374,
+  "h": 1145,
+  "doc": "propia"
+ },
+ "curingpen-e/catalogo": {
+  "pdfPage": 29,
+  "box": [
+   0.2502,
+   0.1661,
+   0.4176,
+   0.8727
+  ],
+  "w": 554,
+  "h": 1600
+ },
+ "curingpen-e/main": {
+  "pdfPage": null,
+  "box": null,
+  "w": 1374,
+  "h": 1145,
+  "doc": "propia"
+ },
+ "puntas-papel/catalogo": {
+  "pdfPage": 27,
+  "box": [
+   0.6205,
+   0.1745,
+   0.8583,
+   0.4715
+  ],
+  "w": 1148,
+  "h": 980
+ },
+ "puntas-papel/main": {
+  "pdfPage": null,
+  "box": null,
+  "w": 1374,
+  "h": 1145,
+  "doc": "propia"
+ },
+ "curingpen-x/catalogo": {
+  "pdfPage": 30,
+  "box": [
+   0.2254,
+   0.2352,
+   0.3339,
+   0.8642
+  ],
+  "w": 404,
+  "h": 1600
+ },
+ "curingpen-x/main": {
+  "pdfPage": null,
+  "box": null,
+  "w": 1374,
+  "h": 1145,
+  "doc": "propia"
+ },
+ "curingpen/catalogo": {
+  "pdfPage": 28,
+  "box": [
+   0.2328,
+   0.1479,
+   0.4176,
+   0.96
+  ],
+  "w": 533,
+  "h": 1600
+ },
+ "curingpen/main": {
+  "pdfPage": null,
+  "box": null,
+  "w": 1374,
+  "h": 1145,
+  "doc": "propia"
+ },
+ "puntas-ultrasonicas/catalogo": {
+  "pdfPage": 18,
+  "box": [
+   0.0298,
+   0.0788,
+   0.3579,
+   0.6982
+  ],
+  "w": 1240,
+  "h": 1600
+ },
+ "puntas-ultrasonicas/main": {
   "pdfPage": null,
   "box": null,
   "w": 1374,
