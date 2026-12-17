@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { products, getProduct, getCategory, mainImage, productHref, specsFor } from '@/lib/catalog';
+import { sourceLabel } from '@/lib/source';
 import { PrintButton } from '@/components/PrintButton';
 
 export const dynamicParams = false;
@@ -43,7 +44,7 @@ export default async function Resumen({ params, searchParams }: Params) {
       {(p.included.length > 0 || p.optional.length > 0) && <><h2 style={{ fontSize: '1.2rem', margin: '24px 0 8px' }}>Contenido</h2><ul className="bul">{p.included.map((x) => <li key={x}>Incluido: {x}</li>)}{p.optional.map((x) => <li key={x}>Opcional: {x}</li>)}</ul></>}
       {p.notes.length > 0 && <><h2 style={{ fontSize: '1.2rem', margin: '24px 0 8px' }}>Notas</h2><ul className="bul">{p.notes.map((x) => <li key={x}>{x}</li>)}</ul></>}
       <p className="source" style={{ marginTop: 28, borderTop: '1px solid var(--line)', paddingTop: 12 }}>
-        Fuente: Catálogo EIGHTEETH 2026, página(s) {p.pdf.join(', ')} del PDF, folios impresos {p.folios}. Este resumen no sustituye el manual del fabricante. Precios y disponibilidad bajo cotización con DSN.
+        Fuente: {sourceLabel(p)}. Este resumen no sustituye el manual del fabricante. Precios y disponibilidad bajo cotización con DSN.
       </p>
     </div>
   );

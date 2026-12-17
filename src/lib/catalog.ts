@@ -3,9 +3,10 @@ import accentsJson from '../../data-source/accents.json';
 
 export type Spec = [string, string];
 export type Feature = { t: string; d: string };
-export type Img = { src: string; w: number; h: number; pdfPage: number; box: number[]; role: string };
+export type Img = { src: string; w: number; h: number; pdfPage: number; box: number[] | null; role: string; doc?: string };
+export type Doc = { id: string; title: string; href: string; pages: number };
 export type Variant = { id: string; name: string; note?: string; specs?: Spec[] };
-export type Presentation = { id: string; name: string; numbers: string[]; colors: string[]; box: string };
+export type Presentation = { id: string; name: string; numbers: string[]; colors: string[]; box: string; photo?: string };
 export type Option = { id: string; label: string; values: string[] };
 export type TipGroup = { name: string; items: { codes: string[]; d: string }[] };
 export type FabImg = { src: string; thumb: string; w: number; h: number; set: string };
@@ -22,7 +23,7 @@ export type Product = {
   hotspots?: string[][]; variants: Variant[]; variantsLabel?: string; presentations?: Presentation[];
   options?: Option[]; groups?: TipGroup[]; included: string[]; optional: string[]; shown: string[];
   notes: string[]; pending: string[]; related: string[]; aliases: string[];
-  images: Img[]; gallery: FabImg[]; limas?: Limas; alt: string; seoTitle: string; seoDescription: string;
+  images: Img[]; gallery: FabImg[]; doc?: Doc; coneDoc?: { title: string; href: string }; limas?: Limas; alt: string; seoTitle: string; seoDescription: string;
 };
 export type Category = {
   slug: string; n: string; name: string; short: string; cover: string; accent: string; blurb: string;
@@ -61,3 +62,5 @@ export function specsFor(p: Product, variantId?: string): Spec[] {
 }
 
 export const tipCodes = () => (getProduct('puntas-ultrasonicas')?.groups || []).flatMap((g) => g.items.flatMap((i) => i.codes.map((c) => ({ code: c, group: g.name, d: i.d }))));
+
+export { sourceLabel } from './source';

@@ -7,6 +7,7 @@ import { Icon } from '@/components/Icon';
 import { SectionNav, Stagger } from '@/components/motion';
 import { Showcase } from '@/components/Showcase';
 import { LimasExplorer } from '@/components/Limas';
+import { ConeChart } from '@/components/Cones';
 import { products, getProduct, getCategory, accentOf, mainImage, productHref, productsIn } from '@/lib/catalog';
 import { toCard } from '@/lib/cards';
 import { abs } from '@/lib/site';
@@ -49,6 +50,7 @@ export default async function Ficha({ params }: Params) {
     { id: 'resumen', label: 'Resumen' },
     ...(p.gallery.length ? [{ id: 'galeria', label: 'Galería' }] : []),
     ...(p.limas ? [{ id: 'limas', label: 'Limas y medidas' }] : []),
+    ...(p.id === 'conos-gutapercha' ? [{ id: 'medidas', label: 'Medidas y colores' }] : []),
     ...(p.features.length ? [{ id: 'caracteristicas', label: 'Características' }] : []),
     ...(p.groups ? [{ id: 'puntas', label: 'Cuadro de puntas' }] : []),
     { id: 'especificaciones', label: 'Especificaciones' },
@@ -85,6 +87,18 @@ export default async function Ficha({ params }: Params) {
               <p>{p.limas.lines.length} líneas E-FLEX y {limaCount} referencias con código, calibre, conicidad y longitud, tal como aparecen en el catálogo de limas. Agrega a tu cotización la medida exacta que necesitas.</p>
             </div>
             <LimasExplorer data={p.limas} productId={p.id} />
+          </div>
+        </section>
+      )}
+
+      {p.id === 'conos-gutapercha' && p.presentations && (
+        <section className="pd-sec" id="medidas" aria-labelledby="med">
+          <div className="wrap">
+            <div className="sec-head">
+              <div><span className="eyebrow">Catálogo de conos de gutapercha</span><h2 id="med">Cada medida, con su conicidad y su color</h2></div>
+              <p>{p.presentations.length} presentaciones y {p.presentations.reduce((s, x) => s + x.numbers.length, 0)} medidas, con la codificación de color ISO y la cantidad por caja del catálogo.</p>
+            </div>
+            <ConeChart productId={p.id} presentations={p.presentations} />
           </div>
         </section>
       )}
@@ -138,8 +152,13 @@ export default async function Ficha({ params }: Params) {
             <h2 id="docs">Documentación</h2>
             <div style={{ display: 'grid', gap: 10 }}>
               <Link className="btn btn-ghost" style={{ justifyContent: 'flex-start' }} href={`${productHref(p)}/ficha`}><Icon name="doc" />Resumen técnico del catálogo (PDF imprimible)</Link>
-              <Link className="btn btn-ghost" style={{ justifyContent: 'flex-start' }} href={`/descargas?p=${p.pdf[0]}`}><Icon name="book" />Abrir en el visor del catálogo · página {p.pdf[0]}</Link>
-              <a className="btn btn-ghost" style={{ justifyContent: 'flex-start' }} href={`/documentos/catalogo-eighteeth-2026.pdf#page=${p.pdf[0]}`} target="_blank" rel="noopener"><Icon name="download" />Catálogo original en PDF</a>
+              {p.doc ? (
+                <a className="btn btn-ghost" style={{ justifyContent: 'flex-start' }} href={p.doc.href} target="_blank" rel="noopener"><Icon name="download" />{p.doc.title} en PDF</a>
+              ) : (<>
+                <Link className="btn btn-ghost" style={{ justifyContent: 'flex-start' }} href={`/descargas?p=${p.pdf[0]}`}><Icon name="book" />Abrir en el visor del catálogo · página {p.pdf[0]}</Link>
+                <a className="btn btn-ghost" style={{ justifyContent: 'flex-start' }} href={`/documentos/catalogo-eighteeth-2026.pdf#page=${p.pdf[0]}`} target="_blank" rel="noopener"><Icon name="download" />Catálogo original en PDF</a>
+              </>)}
+              {p.coneDoc && <a className="btn btn-ghost" style={{ justifyContent: 'flex-start' }} href={p.coneDoc.href} target="_blank" rel="noopener"><Icon name="download" />{p.coneDoc.title} en PDF</a>}
             </div>
             <p className="note" style={{ marginTop: 10 }}>El manual de usuario y las certificaciones no vienen en el catálogo. Pídelos a DSN al cotizar.</p>
           </div>

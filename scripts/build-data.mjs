@@ -45,7 +45,7 @@ for (const p of products) {
   p.brand = 'EIGHTEETH';
   p.kindLabel = kindLabel[p.kind];
   const imgs = Object.entries(manifest).filter(([k]) => k.startsWith(p.id + '/')).map(([k, v]) => ({
-    src: `/images/products/${k}.webp`, w: v.w, h: v.h, pdfPage: v.pdfPage, box: v.box, role: k.split('/')[1],
+    src: `/images/products/${k}.webp`, w: v.w, h: v.h, pdfPage: v.pdfPage, box: v.box, role: k.split('/')[1], doc: v.doc,
   }));
   imgs.sort((a, b) => (a.role === 'main' ? -1 : b.role === 'main' ? 1 : 0));
   if (!imgs.length) errors.push(`no image ${p.id}`);

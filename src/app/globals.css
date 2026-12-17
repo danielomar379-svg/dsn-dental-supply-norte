@@ -834,3 +834,52 @@ html { scroll-padding-top: calc(var(--header-h) + 64px); scroll-behavior: smooth
   .stage-cap { left: 16px; right: 16px; bottom: 14px; }
   .stage-cap b { font-size: 1.4rem; }
 }
+.doc-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.doc-card { display: flex; gap: 14px; align-items: center; padding: 12px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); text-decoration: none; color: var(--text); transition: box-shadow 250ms ease, transform 250ms var(--ease-out); }
+.doc-card img { width: 92px; height: 72px; object-fit: contain; border-radius: 12px; background: var(--mist); flex: none; }
+.doc-card span { display: grid; gap: 3px; } .doc-card b { color: var(--ink); font-family: var(--f-display); } .doc-card small { color: var(--muted); }
+@media (hover: hover) { .doc-card:hover { box-shadow: var(--shadow-lift); transform: translateY(-2px); } }
+
+/* Helios trio */
+.duo[data-n='3'] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.duo[data-n='3'] .duo-card h3 { font-size: 1.35rem; }
+.duo[data-n='3'] .spec th { width: 46%; }
+@media (max-width: 1100px) { .duo[data-n='3'] { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 760px) { .duo[data-n='3'] { grid-template-columns: 1fr; } }
+
+/* ───── Gutta-percha cone chart ───── */
+.cones { display: grid; gap: 22px; }
+.cones-top { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 16px; }
+.taper-fig { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 22px; padding: 18px 22px; display: grid; grid-template-columns: 180px 1fr; gap: 18px; align-items: center; }
+.taper-fig svg { width: 100%; height: auto; }
+.taper-fig figcaption { color: var(--muted); font-size: 0.95rem; }
+.iso-legend { background: var(--paper); border: 1px solid var(--line); border-radius: 22px; padding: 20px 22px; display: grid; gap: 12px; align-content: start; }
+.iso-legend h3 { font-size: 1.1rem; }
+.iso-legend ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.iso-legend li { display: grid; justify-items: center; gap: 6px; padding: 12px 6px; border-radius: 14px; background: var(--porcelain); text-align: center; }
+.iso-legend i { width: 30px; height: 30px; border-radius: 99px; }
+.iso-legend b { font-family: var(--f-display); color: var(--ink); font-size: 0.95rem; }
+.iso-legend span { font-size: 0.8rem; color: var(--muted); }
+.cone-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.cone-card { position: relative; background: var(--paper); border: 1px solid var(--line); border-radius: 22px; padding: 18px; display: grid; gap: 14px; overflow: hidden; transition: box-shadow 300ms ease, transform 400ms var(--ease-out); }
+.cone-card::after { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 300ms ease; background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), rgba(216,67,47,0.07), transparent 65%); }
+@media (hover: hover) and (pointer: fine) { .cone-card:hover { box-shadow: var(--shadow-lift); transform: translateY(-3px); } .cone-card:hover::after { opacity: 1; } }
+.cone-card header { display: flex; gap: 14px; align-items: center; }
+.cone-card header img { width: 112px; height: auto; border-radius: 8px; flex: none; box-shadow: 0 10px 24px -14px rgba(10,36,69,0.5); }
+.cone-card h3 { font-size: 1.15rem; }
+.cone-card .taper { margin: 2px 0 8px; color: var(--muted); font-size: 0.86rem; }
+.cone-row { display: flex; justify-content: space-around; gap: 6px; padding: 14px 6px 6px; border-radius: 16px; background: linear-gradient(180deg, var(--porcelain), #fff); }
+.cone { display: grid; justify-items: center; gap: 6px; border: 0; background: none; cursor: pointer; padding: 6px 4px; border-radius: 12px; min-width: 52px; transition: background-color 200ms ease; }
+.cone-n { font-family: var(--f-display); font-weight: 760; color: var(--ink); font-size: 1rem; }
+.cone-svg { transition: transform 400ms var(--ease-spring); transform-origin: 50% 0; }
+.cone-c { font-size: 0.74rem; color: var(--muted); text-transform: capitalize; }
+.cone-add { display: inline-flex; align-items: center; gap: 3px; font-size: 0.72rem; font-weight: 700; color: var(--cyan-ink); opacity: 0; transform: translateY(-3px); transition: opacity 200ms ease, transform 200ms var(--ease-out); }
+.cone:hover .cone-add, .cone:focus-visible .cone-add, .cone[data-on='true'] .cone-add { opacity: 1; transform: none; }
+.cone[data-on='true'] .cone-add { color: var(--ok, #1f8a5b); }
+@media (hover: hover) { .cone:hover { background: rgba(10,36,69,0.04); } .cone:hover .cone-svg { transform: translateY(-4px); } }
+@media (hover: none) { .cone-add { opacity: 1; transform: none; } }
+@media (max-width: 900px) { .cones-top { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .taper-fig { grid-template-columns: 130px 1fr; } .iso-legend ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .cone-svg, .cone-card { transition: none !important; } }
+.feat-item { align-content: start; }
+.hdr { background: rgba(247, 249, 251, 0.94); }

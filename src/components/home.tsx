@@ -122,7 +122,7 @@ export function Reveal({ children, className = '', as: Tag = 'div' }: { children
 
 /* ───────── Helios 500 vs 680 ───────── */
 export type DuoSide = { id: string; name: string; href: string; img: string; w: number; h: number; tone: string; summary: string; groups: Record<string, [string, string][]> };
-export function HeliosDuo({ a, b }: { a: DuoSide; b: DuoSide }) {
+export function HeliosDuo({ sides }: { sides: DuoSide[] }) {
   const tabs = ['Captura', 'Conectividad', 'Computadora'];
   const [t, setT] = useState(tabs[0]);
   return (
@@ -130,8 +130,8 @@ export function HeliosDuo({ a, b }: { a: DuoSide; b: DuoSide }) {
       <div className="seg" role="group" aria-label="Aspecto a comparar" style={{ marginBottom: 18 }}>
         {tabs.map((x) => <button key={x} aria-pressed={t === x} onClick={() => setT(x)}>{x === 'Computadora' ? 'Requisitos de la computadora' : x}</button>)}
       </div>
-      <div className="duo">
-        {[a, b].map((s) => (
+      <div className="duo" data-n={sides.length}>
+        {sides.map((s) => (
           <article key={s.id} className="duo-card" style={{ ['--tone' as any]: s.tone }}>
             <div className="pic"><img src={s.img} alt={`${s.name}, escáner intraoral EIGHTEETH`} width={s.w} height={s.h} loading="lazy" /></div>
             <div className="body">

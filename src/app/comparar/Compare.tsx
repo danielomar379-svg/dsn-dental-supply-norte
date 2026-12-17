@@ -28,7 +28,7 @@ export function Compare({ selected, options, ids }: { selected: CmpProduct[]; op
     { k: 'Tecnologías', get: (p: CmpProduct) => p.techs.join(', ') || undefined },
     { k: 'Incluido', get: (p: CmpProduct) => p.included.join('; ') || undefined },
     { k: 'Opcional', get: (p: CmpProduct) => p.optional.join('; ') || undefined },
-    { k: 'Páginas del catálogo', get: (p: CmpProduct) => p.pdf.join(', ') },
+    { k: 'Páginas del catálogo', get: (p: CmpProduct) => p.pdf.length ? p.pdf.join(', ') : 'Catálogo independiente' },
   ];
   const rows = rowsAll.filter((r) => {
     if (!onlyDiff) return true;

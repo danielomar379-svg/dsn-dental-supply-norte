@@ -4,6 +4,7 @@ import { useRouter } from 'next/navigation';
 import { useQuery } from '@/lib/useQuery';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Product } from '@/lib/catalog';
+import { sourceLabel } from '@/lib/source';
 import { useApp } from './AppState';
 import { Icon } from './Icon';
 import { money, describe, type CartLine } from '@/lib/cart';
@@ -13,7 +14,7 @@ type GImg = { src: string; thumb: string; w: number; h: number; label: string; s
 
 function Gallery({ p, tone }: { p: Product; tone: string }) {
   const imgs: GImg[] = useMemo(() => [
-    ...p.images.map((im) => ({ src: im.src, thumb: im.src, w: im.w, h: im.h, label: roleName(im.role), source: `Catálogo EIGHTEETH 2026, página ${im.pdfPage}`, fit: (im.h > im.w * 1.15 || im.role !== 'main' ? 'contain' : 'cover') as GImg['fit'] })),
+    ...p.images.map((im) => ({ src: im.src, thumb: im.src, w: im.w, h: im.h, label: roleName(im.role), source: im.doc && p.doc ? `${p.doc.title}, página ${im.pdfPage}` : `Catálogo EIGHTEETH 2026, página ${im.pdfPage}`, fit: (im.h > im.w * 1.15 || im.role !== 'main' ? 'contain' : 'cover') as GImg['fit'] })),
     ...p.gallery.map((im, k) => ({ src: im.src, thumb: im.thumb, w: im.w, h: im.h, label: `imagen ${k + 1} del fabricante`, source: 'Imagen del fabricante EIGHTEETH', fit: 'cover' as const })),
   ], [p]);
   const [i, setI] = useState(0);
@@ -191,7 +192,9 @@ export function ProductView({ p, tone, categoryName, middle }: { p: Product; ton
               <button className="btn btn-ghost btn-sm" aria-pressed={compare.includes(p.id)} onClick={() => toggleCompare(p.id)}><Icon name="compare" />{compare.includes(p.id) ? 'En el comparador' : 'Comparar'}</button>
               <button className="btn btn-ghost btn-sm" aria-pressed={favs.includes(p.id)} onClick={() => toggleFav(p.id)}><Icon name="heart" />{favs.includes(p.id) ? 'Guardado' : 'Favorito'}</button>
               {wa && <a className="btn btn-ghost btn-sm" target="_blank" rel="noopener" href={waLink(wa, `Hola DSN, me interesa ${desc?.label || p.name}${desc?.detail ? ` (${desc.detail})` : ''}. Cantidad: ${qty}.`)}><Icon name="whatsapp" />WhatsApp</a>}
-              <Link className="btn btn-ghost btn-sm" href={`/descargas?p=${p.pdf[0]}`}><Icon name="book" />Ver en el catálogo (p. {p.pdf.join(', ')})</Link>
+              {p.doc
+                ? <a className="btn btn-ghost btn-sm" href={p.doc.href} target="_blank" rel="noopener"><Icon name="book" />{p.doc.title} (PDF)</a>
+                : <Link className="btn btn-ghost btn-sm" href={`/descargas?p=${p.pdf[0]}`}><Icon name="book" />Ver en el catálogo (p. {p.pdf.join(', ')})</Link>}
               <Link className="btn btn-ghost btn-sm" href={`/productos/${p.category}/${p.slug}/ficha${variant ? `?v=${variant}` : ''}`}><Icon name="doc" />Ficha técnica</Link>
             </div>
           </div>
@@ -236,7 +239,7 @@ export function ProductView({ p, tone, categoryName, middle }: { p: Product; ton
                 <table className="spec"><tbody>{g.rows.map(([k, val]) => <tr key={k}><th scope="row">{k}</th><td>{val}</td></tr>)}</tbody></table>
               </div>
             ))}
-            <p className="source" style={{ marginTop: 10 }}>Fuente: Catálogo EIGHTEETH 2026, página{p.pdf.length > 1 ? 's' : ''} {p.pdf.join(', ')} del PDF (folios impresos {p.folios}). Unidades como en el original.</p>
+            <p className="source" style={{ marginTop: 10 }}>Fuente: {sourceLabel(p)}. Unidades como en el original.</p>
           </div>
           <div style={{ display: 'grid', gap: 14, alignContent: 'start' }}>
             {p.tables?.map((t) => (

@@ -746,5 +746,61 @@
   ],
   "w": 1207,
   "h": 825
+ },
+ "helios-700/main": {
+  "pdfPage": 1,
+  "box": null,
+  "w": 1091,
+  "h": 1160,
+  "doc": "helios-700"
+ },
+ "helios-700/scene": {
+  "pdfPage": 3,
+  "box": null,
+  "w": 1241,
+  "h": 680,
+  "doc": "helios-700"
+ },
+ "helios-700/side": {
+  "pdfPage": 6,
+  "box": null,
+  "w": 991,
+  "h": 560,
+  "doc": "helios-700"
+ },
+ "helios-700/detail": {
+  "pdfPage": 4,
+  "box": null,
+  "w": 1161,
+  "h": 370,
+  "doc": "helios-700"
+ },
+ "helios-700/accessories": {
+  "pdfPage": 5,
+  "box": null,
+  "w": 600,
+  "h": 848,
+  "doc": "helios-700"
+ },
+ "helios-700/set": {
+  "pdfPage": 5,
+  "box": null,
+  "w": 645,
+  "h": 456,
+  "doc": "helios-700"
+ },
+ "helios-700/top": {
+  "pdfPage": 5,
+  "box": null,
+  "w": 544,
+  "h": 384,
+  "doc": "helios-700"
+ },
+ "helios-700/views": {
+  "pdfPage": 5,
+  "box": null,
+  "w": 461,
+  "h": 652,
+  "doc": "helios-700"
  }
 }

@@ -1513,7 +1513,27 @@
   "features": [
    {
     "t": "Para conductos preparados con limas rotatorias",
-    "d": "Ideal para obturar conductos preparados con limas GT, Profile, Quantec, etc. GREATER TAPER 0.04 y 0.06 disponibles en tamaños individuales surtidos."
+    "d": "Ideal para obturar conductos radiculares preparados con limas GT, Profile, Quantec, etc. GREATER TAPER 0.04 y 0.06 están disponibles en tamaños individuales surtidos."
+   },
+   {
+    "t": "Diámetro ISO, mayor conicidad",
+    "d": "En el diámetro de los puntos, el diámetro corresponde al tamaño ISO, pero luego la conicidad es mayor que la de los puntos ISO."
+   },
+   {
+    "t": "Codificados por colores",
+    "d": "Conos codificados por colores para una diferenciación fácil."
+   },
+   {
+    "t": "Sin olor y no irritantes",
+    "d": "Excelente biocompatibilidad, superando rigurosas pruebas."
+   },
+   {
+    "t": "Radiopacos",
+    "d": "Permiten una clara observación de las condiciones del llenado del conducto radicular."
+   },
+   {
+    "t": "Gran flexibilidad",
+    "d": "Facilitan la entrada en conductos radiculares pequeños y curvos."
    }
   ],
   "presentations": [
@@ -1532,7 +1552,8 @@
      "rojo",
      "azul"
     ],
-    "box": "120 conos por caja"
+    "box": "120 conos por caja",
+    "photo": "/images/gp/gp-002.webp"
    },
    {
     "id": "gp-004",
@@ -1549,7 +1570,8 @@
      "azul",
      "verde"
     ],
-    "box": "60 conos por caja"
+    "box": "60 conos por caja",
+    "photo": "/images/gp/gp-004.webp"
    },
    {
     "id": "gp-006",
@@ -1566,7 +1588,8 @@
      "azul",
      "verde"
     ],
-    "box": "60 conos por caja"
+    "box": "60 conos por caja",
+    "photo": "/images/gp/gp-006.webp"
    },
    {
     "id": "gp-f2",
@@ -1577,7 +1600,8 @@
     "colors": [
      "rojo"
     ],
-    "box": "60 conos por caja"
+    "box": "60 conos por caja",
+    "photo": "/images/gp/gp-f2.webp"
    },
    {
     "id": "gp-f3",
@@ -1588,7 +1612,8 @@
     "colors": [
      "azul"
     ],
-    "box": "60 conos por caja"
+    "box": "60 conos por caja",
+    "photo": "/images/gp/gp-f3.webp"
    }
   ],
   "specs": [
@@ -1602,8 +1627,13 @@
    ]
   ],
   "notes": [
-   "El catálogo no indica si cada caja es de un solo número o surtida; confirmar con DSN al cotizar."
-  ]
+   "El catálogo no indica si cada caja es de un solo número o surtida; confirmar con DSN al cotizar.",
+   "Los colores siguen la codificación ISO impresa en el catálogo de conos: No. 15 blanco, 20 amarillo, 25 rojo, 30 azul y 35 verde."
+  ],
+  "coneDoc": {
+   "title": "Catálogo de conos de gutapercha",
+   "href": "/documentos/conos-gutapercha.pdf"
+  }
  },
  {
   "id": "puntas-papel",

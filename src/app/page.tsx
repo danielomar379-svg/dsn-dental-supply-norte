@@ -24,8 +24,8 @@ function duo(p: Product): DuoSide {
   return {
     id: p.id, name: p.name, href: productHref(p), img: m.src, w: m.w, h: m.h, tone: accentOf(p), summary: p.summary,
     groups: {
-      Captura: pick(scan, ['Exactitud', 'Área de escaneo', 'Velocidad', 'Peso', 'Pieza de mano · peso', 'Pieza de mano · dimensión']),
-      Conectividad: pick(scan, ['Conectividad', 'Longitud del cable', 'Tipo de puerto', 'Calibración', 'Modo avanzado', 'Formato de salida']),
+      Captura: pick(scan, ['Exactitud', 'Precisión', 'Área de escaneo', 'Campo de escaneo', 'Velocidad', 'Peso', 'Pieza de mano · peso', 'Pieza de mano · dimensión', 'Profundidad']),
+      Conectividad: pick(scan, ['Conectividad', 'Método de conexión', 'Rango', 'Capacidad de batería', 'Duración de batería', 'Cantidad de baterías', 'Longitud del cable', 'Tipo de puerto', 'Calibración', 'Modo avanzado', 'Formato de salida', 'Salida de datos']),
       Computadora: pc,
     },
   };
@@ -127,11 +127,11 @@ export default async function Home() {
       <section className="sec" style={{ background: 'var(--paper)' }} aria-labelledby="scan">
         <div className="wrap">
           <div className="sec-head">
-            <div><span className="eyebrow">03 · Impresiones digitales</span><h2 id="scan">Dos formas de escanear</h2></div>
-            <p>Helios 500 y Helios 680, lado a lado: captura, conectividad y lo que pide tu computadora.</p>
+            <div><span className="eyebrow">03 · Impresiones digitales</span><h2 id="scan">Tres formas de escanear</h2></div>
+            <p>Helios 500, Helios 680 y el nuevo Helios 700 inalámbrico, lado a lado: captura, conectividad y lo que pide tu computadora.</p>
           </div>
-          <HeliosDuo a={duo(getProduct('helios-500')!)} b={duo(getProduct('helios-680')!)} />
-          <p style={{ marginTop: 20 }}><Link className="btn btn-ghost" href="/comparar?ids=helios-500,helios-680">Abrir en el comparador <Icon name="compare" /></Link></p>
+          <HeliosDuo sides={['helios-500', 'helios-680', 'helios-700'].map((id) => duo(getProduct(id)!))} />
+          <p style={{ marginTop: 20 }}><Link className="btn btn-ghost" href="/comparar?ids=helios-500,helios-680,helios-700">Abrir en el comparador <Icon name="compare" /></Link></p>
         </div>
       </section>
 

@@ -1,55 +1,810 @@
 [
-{"id":"helios-500","name":"Helios 500","category":"impresiones-digitales","subcategory":"Escáneres intraorales","kind":"equipo","tagline":"Escáner intraoral","pdf":[41,42,43],"folios":"83–88","featured":true,
- "summary":"Escáner intraoral de 185 g, libre de calibración, con precisión de arco completo de 20.0 µm y escaneo de arco completo en menos de 30 segundos.",
- "highlights":["20.0 µm en arco completo","185 g","Libre de calibración"],
- "features":[{"t":"Calibración automática y adaptativa","d":"Sin calibración manual."},{"t":"Precisión","d":"Arco completo 20 µm; un solo diente ≤10 µm (resultados de una agencia de pruebas profesional externa)."},{"t":"Velocidad","d":"Escaneo de un arco completo en menos de 30 segundos."},{"t":"Peso","d":"185 g, bien equilibrado, ergonómico y fácil de transportar."},{"t":"Tecnología de IA","d":"Filtra los tejidos blandos y en movimiento para un escaneo fluido."},{"t":"Hardware","d":"Antiempañamiento, libre de polvo, fuente de luz LED; punta extraíble y reversible de 180°; sensor de movimiento; botón para cambiar entre maxilar superior, inferior y mordida; un solo cable sin caja de alimentación; cable desmontable."},{"t":"Software","d":"Mordida automática/manual, flujo de implantes, modo de metal, análisis de oclusión, detección de socavación, mapeo de texturas, medición de dientes, línea de margen, cámara intraoral, IA automática, intercambio de mandíbula, detección de collar, visor 3D, vista previa del refinamiento de la mordida."},{"t":"Servicios","d":"Reporte IA, simulación de ortodoncia (solo con tarjetas gráficas NVIDIA), constructor de modelos, 100 GB de almacenamiento en la nube gratuito y control remoto."}],
- "specGroups":[
-  {"title":"Escáner","rows":[["Exactitud · arco completo","20.0 µm"],["Exactitud · un solo diente","<10 µm"],["Área de escaneo","16 × 14 mm (L) · 12 × 12 mm (S)"],["Pieza de mano · dimensión","217 × 54 × 24 mm"],["Pieza de mano · peso","185 g"],["Tamaño de puntas (parte frontal)","22 × 18 mm (L) · 18.6 × 16.7 mm (S)"],["Conectividad · longitud","1.8 m / pieza de mano desmontable"],["Conectividad · tipo","USB 3.0"],["Calibración precisa","Libre de calibración"],["Calibración de color","Libre de calibración"],["Modo avanzado","Control remoto"],["Formato de salida","STL / PLY / OBJ"]]},
-  {"title":"Requisitos recomendados de la computadora","rows":[["Procesador","Intel® Core™ 13ª generación i7-13700 (o equivalente)"],["Memoria","32 GB (o más) DDR4, 2666 MHz (o mejor)"],["Disco duro","1 TB (o más) SSD"],["Tarjeta gráfica","NVIDIA® GeForce® RTX 3060 (6 GB VRAM)"],["Pantalla","15.6\" FHD (1920 × 1080) (o más)"],["Otros","USB 3.0 o mejor, voltaje 4.9–5.1 V, corriente >1 A"],["Sistema operativo","Windows 10/11"]]}],
- "variantsLabel":"Punta","variants":[{"id":"l","name":"Punta L · 16 mm × 14 mm"},{"id":"s","name":"Punta S · 12 mm × 12 mm"}],
- "notes":["Los resultados de precisión provienen de una agencia de pruebas profesional externa, según el catálogo."],
- "related":["helios-680"]},
-
-{"id":"helios-680","name":"Helios 680","category":"impresiones-digitales","subcategory":"Escáneres intraorales","kind":"equipo","tagline":"Escáner intraoral · Más que un escáner","pdf":[44,45],"folios":"89–92","featured":true,
- "summary":"Escáner intraoral insignia de 161.5 g con precisión de arco completo de 16 µm, 30 fps, profundidad de campo de 18 mm y color digital de 24 bits.",
- "highlights":["16.0 µm en arco completo","30 fps","161.5 g"],
- "features":[{"t":"Rendimiento","d":"Precisión de arco completo de 16 µm, de un solo diente de 8 µm y velocidad de escaneo de 30 fps."},{"t":"Renovado","d":"Borde ligeramente curvado con acabado mate."},{"t":"Más ligero","d":"161.5 g de peso total."},{"t":"Mejora en la nube","d":"Plataforma en la nube AWS."},{"t":"Real","d":"Color digital de 24 bits para facilitar la comunicación y la toma de color con el laboratorio."},{"t":"Manos libres","d":"Calibración de precisión y color automática y adaptable; no requiere calibración manual."},{"t":"Conveniente y duradero","d":"Punta extraíble y reversible de 180°, soporta 100 ciclos de esterilización, punta redondeada para uso oral."},{"t":"Fácil de usar","d":"Sin polvo, no requiere calefacción; imagen por proyección de luz estructurada LED; antiempañamiento mejorado por conductos de aire."},{"t":"Conectar y escanear","d":"Un solo cable de alimentación."},{"t":"Software y servicios","d":"Reporte IA, simulación de ortodoncia (solo con tarjetas gráficas NVIDIA), constructor de modelos, 100 GB de almacenamiento en la nube gratuito y control remoto, además de las funciones de escaneo de Helios."}],
- "specGroups":[
-  {"title":"Escáner","rows":[["Exactitud · arco completo","16.0 µm"],["Exactitud · DOF","18 mm"],["Área de escaneo","16 × 14 mm (L) ×3 · 12 × 12 mm (S) ×1"],["Velocidad","30 fps"],["Peso","161.5 g"],["Longitud del cable","1.8 m"],["Tipo de puerto","USB 3.0"],["Calibración de precisión","Libre de calibración"],["Calibración del color","Libre de calibración"],["Modo avanzado","Control remoto"],["Formato de salida","STL / PLY / OBJ"],["Esterilización de la punta","Soporta 100 ciclos"]]},
-  {"title":"Requisitos recomendados de la computadora","rows":[["Procesador","Intel® Core™ 13ª generación i7-13700 (o equivalente)"],["Memoria RAM","32 GB (o más) DDR4, 2666 MHz (o superior)"],["Disco duro","1 TB (o mejor) SSD"],["Tarjeta gráfica","Solo NVIDIA® GeForce® RTX 3060 (6 GB VRAM)"],["Pantalla","15.6\" FHD (1920 × 1080) (o más)"],["Puertos","USB 3.0 o mejor, voltaje 4.9–5.1 V, corriente >1 A"],["Sistema operativo","Windows 10/11"]]}],
- "included":["Puntas: 3 × L (16 × 14 mm) y 1 × S (12 × 12 mm), según la tabla de área de escaneo"],
- "notes":["La precisión de un solo diente (8 µm) aparece en el texto descriptivo; la tabla de especificaciones no la repite."],
- "related":["helios-500"]},
-
-{"id":"acuvision-x","name":"Acuvision X","category":"optica","subcategory":"Microscopios","kind":"equipo","tagline":"Microscopio dental quirúrgico","pdf":[46,47,48,49,50],"folios":"97–106","featured":true,
- "summary":"Microscopio dental con óptica apocromática APO, base estéreo de 24 mm, cambiador de aumento de 6 pasos, iluminación LED de más de 100 000 lux y video Full HD integrado.",
- "highlights":["Óptica apocromática APO","2.6× a 23.5×","Video Full HD 1080P integrado"],
- "features":[
-  {"t":"Diseño óptico apocromático APO","d":"Corrección de la refracción de la luz roja, amarilla y azul; lentes de vidrio óptico de alta transparencia con revestimiento multicapa."},
-  {"t":"Base estéreo de 24 mm","d":"Se adapta a la observación de los ojos humanos."},
-  {"t":"Distancia focal variable","d":"Distancia de trabajo de 190 a 460 mm; campo de visión de 9.6 a 166.6 mm; oculares de 12.5×; objetivo de enfoque variado (VaroF™)."},
-  {"t":"Cambiador de aumento de 6 pasos, relación 1:9","d":"2.6×, 3.9×, 6.3×, 9.8×, 15.7×, 23.5× (ocular 12.5×, WD = 190 mm); 1.3×–23.5× con objetivo VaroF™ (WD = 190–460 mm)."},
-  {"t":"Iluminación LED","d":">100 000 lux, temperatura de color >5500 K, CRI >90, vida útil aproximada de 60 000 h."},
-  {"t":"Punto de iluminación ajustable","d":"Ajuste manual y continuo del diámetro; borde transparente que ilumina todo el campo en todos los aumentos."},
-  {"t":"Cinco modos de luz","d":"Luz real (retarda el curado de resina), filtro verde (nervios y vasos), filtro blanco (alto CRI), filtro naranja (evita el curado prematuro) y modo antirreflejos (luz polarizada)."},
-  {"t":"Interruptor LED con activación por movimiento","d":"Apagado automático al subir y luz instantánea al descender."},
-  {"t":"Brazo de equilibrio Float-Free™","d":"Operación con una mano; inclinación izquierda y derecha ±60°, inclinación −30°~+60°, rotación vertical 330°."},
-  {"t":"Función de péndulo","d":"Extensor óptico de 30° con divisor de haz y anillo giratorio que mantiene la posición vertical dentro de ±25°."},
-  {"t":"Brazo ultralargo","d":"Ampliación total del brazo ≥1600 mm."},
-  {"t":"Tubo binocular inclinable de 0 a 210°","d":"Mejora la ergonomía y reduce la tensión en espalda, hombros y cuello."},
-  {"t":"Pantalla LCD central","d":"Muestra la posición del filtro, el brillo y el voltaje de salida de la cámara."},
-  {"t":"Sistema de imágenes integral","d":"Módulo de cámara Full HD 1080P con salida HDMI y almacenamiento; manija con botón para foto y video."}],
- "hotspots":[["Perilla de ajuste de amortiguación del brazo en C","Inclinación izquierda y derecha"],["Perilla de equilibrio de inclinación","Izquierda y derecha"],["Perilla de distancia interpupilar","Ajuste PD"],["Tubo binocular de 0–210°","Ergonomía"],["Ocular de campo amplio","Punto de mira alto"],["Perilla de amortiguación frontal y posterior","Inclinación"],["Perilla de equilibrio frontal y posterior","Balance"],["Perilla de cambio de aumento de 6 niveles","Magnificación"],["Botón de foto/video","Captura"],["Botón multifunción","Modos de iluminación, brillo y voltaje de la cámara"],["Perilla de enfoque","Enfoque"]],
- "specGroups":[
-  {"title":"Sistema de microscopio","rows":[["Cambiador de aumento","Manual apocromático de 6 pasos, relación 1:9; base estereoscópica de 24 mm · Estándar"],["Ocular","Campo amplio 12.5×/18, ajuste de dioptrías ±7D, copa ocular con rosca · Estándar"],["Tubo binocular","0–210°, f = 182 mm, perilla de ajuste PD; rango PD 51–76 mm · Estándar"],["Objetivo","Apocromático manual, enfoque de 190 a 460 mm, ajuste lateral con un dedo, cubierta protectora incluida · Estándar"]]},
-  {"title":"Sistema de iluminación","rows":[["Fuente de luz","LED incorporada, brillo ajustable; al menos 100 000 lux @ WD = 190 mm; vida útil del LED >60 000 h; CRI >90; 5700 K @ plano objetivo · Estándar"],["Ajuste del punto de iluminación","Continuo y manual de 9.7 mm a 100 mm @ WD = 190 mm · Estándar"],["Ajuste de filtros","Naranja / verde / blanco / luz verdadera / sin reflejos (luz polarizada); conmutación eléctrica; información en la LCD central · Estándar"]]},
-  {"title":"Sistema de soporte","rows":[["Base","Móvil en forma de estrella de 640 × 640 mm, contrapesos desmontables, cuatro ruedas giratorias bloqueables de 360° · Estándar"],["Brazo giratorio y de suspensión","Giratorio de 360° y suspensión de 350°, ajuste de altura de ±400 mm; alcance total del brazo ≥1600 mm · Estándar"],["Brazo equilibrado","Rotación vertical de 340°, amortiguación con tornillo sin fin, inclinación ±60°, paso de −30° a +60° · Estándar"],["Columna","Cuadrada de aleación de aluminio con manijas dobles · Estándar"],["Métodos de instalación","Montaje desplazable, en pared, en techo o fijación al suelo · Opcional"]]},
-  {"title":"Sistema de video","rows":[["Sistema de video integrado","Cámara Full HD 1080P con HDMI, giro de imagen y almacenamiento USB 2.0 de 64 GB · Estándar"],["Divisor de haz monolateral","Extensor óptico de 30° con divisor 80/20 · Estándar"],["Anillo giratorio","Sin obstrucciones al girar dentro de ±25° · Estándar"],["Adaptador DSLR","Canon DSLR APS-C · Opcional"],["Adaptador para cámara sin espejo","Sony serie α5000/α6000 · Opcional"],["Adaptador para teléfono","Ajustable 360°, compatible con los principales teléfonos · Opcional"],["Kit de control remoto (pedal inalámbrico)","Control inalámbrico de foto y video · Opcional"]]},
-  {"title":"Sistema de control","rows":[["Perilla de control","Ajuste continuo del brillo y cambio entre 5 filtros; LCD con filtro, brillo y voltaje · Estándar"],["Manijas","Curvadas, giratorias 360°, con botón de foto y video · Estándar"],["Fuente de alimentación externa","Salida CC ajustable por USB tipo C para cámaras o teléfonos; dos configuraciones de voltaje · Estándar"]]},
-  {"title":"Accesorios de exhibición","rows":[["Sistema de montaje de pantallas","Brazo de visualización giratorio y elevable de 360° · Opcional"],["Conector de columna y soporte de pantalla","Brazo de pantalla giratorio de 360° en la columna · Opcional"]]}],
- "variantsLabel":"Instalación",
- "variants":[{"id":"desplazable","name":"Montaje desplazable (base móvil)"},{"id":"pared","name":"Montaje en pared"},{"id":"techo","name":"Montaje en techo"},{"id":"suelo","name":"Fijación al suelo"}],
- "optional":["Adaptador Canon DSLR APS-C","Adaptador Sony α5000/α6000","Adaptador para teléfono inteligente","Pedal inalámbrico de control de foto y video","Sistema de montaje de pantallas","Conector de columna y soporte de pantalla"],
- "notes":["El texto de la página 48 indica un diámetro de punto de 9.7 a 230 mm y la tabla de la página 50 indica 9.7 a 100 mm @ WD = 190 mm; se conservan ambas fuentes.","La temperatura de color figura como >5500 K (páginas 46 y 48) y como 5700 K @ plano objetivo (página 50).","Montaje en techo: tamaños estándar de 0.6 a 1.6 m; montaje en pared: 0.2 a 0.8 m; fijación al suelo: altura 1.67 m (planos de la página 49)."],
- "pending":["Confirmar el rango exacto del punto de iluminación (100 mm o 230 mm)"]}
+ {
+  "id": "helios-500",
+  "name": "Helios 500",
+  "category": "impresiones-digitales",
+  "subcategory": "Escáneres intraorales",
+  "kind": "equipo",
+  "tagline": "Escáner intraoral",
+  "pdf": [
+   41,
+   42,
+   43
+  ],
+  "folios": "83–88",
+  "featured": true,
+  "summary": "Escáner intraoral de 185 g, libre de calibración, con precisión de arco completo de 20.0 µm y escaneo de arco completo en menos de 30 segundos.",
+  "highlights": [
+   "20.0 µm en arco completo",
+   "185 g",
+   "Libre de calibración"
+  ],
+  "features": [
+   {
+    "t": "Calibración automática y adaptativa",
+    "d": "Sin calibración manual."
+   },
+   {
+    "t": "Precisión",
+    "d": "Arco completo 20 µm; un solo diente ≤10 µm (resultados de una agencia de pruebas profesional externa)."
+   },
+   {
+    "t": "Velocidad",
+    "d": "Escaneo de un arco completo en menos de 30 segundos."
+   },
+   {
+    "t": "Peso",
+    "d": "185 g, bien equilibrado, ergonómico y fácil de transportar."
+   },
+   {
+    "t": "Tecnología de IA",
+    "d": "Filtra los tejidos blandos y en movimiento para un escaneo fluido."
+   },
+   {
+    "t": "Hardware",
+    "d": "Antiempañamiento, libre de polvo, fuente de luz LED; punta extraíble y reversible de 180°; sensor de movimiento; botón para cambiar entre maxilar superior, inferior y mordida; un solo cable sin caja de alimentación; cable desmontable."
+   },
+   {
+    "t": "Software",
+    "d": "Mordida automática/manual, flujo de implantes, modo de metal, análisis de oclusión, detección de socavación, mapeo de texturas, medición de dientes, línea de margen, cámara intraoral, IA automática, intercambio de mandíbula, detección de collar, visor 3D, vista previa del refinamiento de la mordida."
+   },
+   {
+    "t": "Servicios",
+    "d": "Reporte IA, simulación de ortodoncia (solo con tarjetas gráficas NVIDIA), constructor de modelos, 100 GB de almacenamiento en la nube gratuito y control remoto."
+   }
+  ],
+  "specGroups": [
+   {
+    "title": "Escáner",
+    "rows": [
+     [
+      "Exactitud · arco completo",
+      "20.0 µm"
+     ],
+     [
+      "Exactitud · un solo diente",
+      "<10 µm"
+     ],
+     [
+      "Área de escaneo",
+      "16 × 14 mm (L) · 12 × 12 mm (S)"
+     ],
+     [
+      "Pieza de mano · dimensión",
+      "217 × 54 × 24 mm"
+     ],
+     [
+      "Pieza de mano · peso",
+      "185 g"
+     ],
+     [
+      "Tamaño de puntas (parte frontal)",
+      "22 × 18 mm (L) · 18.6 × 16.7 mm (S)"
+     ],
+     [
+      "Conectividad · longitud",
+      "1.8 m / pieza de mano desmontable"
+     ],
+     [
+      "Conectividad · tipo",
+      "USB 3.0"
+     ],
+     [
+      "Calibración precisa",
+      "Libre de calibración"
+     ],
+     [
+      "Calibración de color",
+      "Libre de calibración"
+     ],
+     [
+      "Modo avanzado",
+      "Control remoto"
+     ],
+     [
+      "Formato de salida",
+      "STL / PLY / OBJ"
+     ]
+    ]
+   },
+   {
+    "title": "Requisitos recomendados de la computadora",
+    "rows": [
+     [
+      "Procesador",
+      "Intel® Core™ 13ª generación i7-13700 (o equivalente)"
+     ],
+     [
+      "Memoria",
+      "32 GB (o más) DDR4, 2666 MHz (o mejor)"
+     ],
+     [
+      "Disco duro",
+      "1 TB (o más) SSD"
+     ],
+     [
+      "Tarjeta gráfica",
+      "NVIDIA® GeForce® RTX 3060 (6 GB VRAM)"
+     ],
+     [
+      "Pantalla",
+      "15.6\" FHD (1920 × 1080) (o más)"
+     ],
+     [
+      "Otros",
+      "USB 3.0 o mejor, voltaje 4.9–5.1 V, corriente >1 A"
+     ],
+     [
+      "Sistema operativo",
+      "Windows 10/11"
+     ]
+    ]
+   }
+  ],
+  "variantsLabel": "Punta",
+  "variants": [
+   {
+    "id": "l",
+    "name": "Punta L · 16 mm × 14 mm"
+   },
+   {
+    "id": "s",
+    "name": "Punta S · 12 mm × 12 mm"
+   }
+  ],
+  "notes": [
+   "Los resultados de precisión provienen de una agencia de pruebas profesional externa, según el catálogo."
+  ],
+  "related": [
+   "helios-700",
+   "helios-680"
+  ]
+ },
+ {
+  "id": "helios-680",
+  "name": "Helios 680",
+  "category": "impresiones-digitales",
+  "subcategory": "Escáneres intraorales",
+  "kind": "equipo",
+  "tagline": "Escáner intraoral · Más que un escáner",
+  "pdf": [
+   44,
+   45
+  ],
+  "folios": "89–92",
+  "featured": true,
+  "summary": "Escáner intraoral insignia de 161.5 g con precisión de arco completo de 16 µm, 30 fps, profundidad de campo de 18 mm y color digital de 24 bits.",
+  "highlights": [
+   "16.0 µm en arco completo",
+   "30 fps",
+   "161.5 g"
+  ],
+  "features": [
+   {
+    "t": "Rendimiento",
+    "d": "Precisión de arco completo de 16 µm, de un solo diente de 8 µm y velocidad de escaneo de 30 fps."
+   },
+   {
+    "t": "Renovado",
+    "d": "Borde ligeramente curvado con acabado mate."
+   },
+   {
+    "t": "Más ligero",
+    "d": "161.5 g de peso total."
+   },
+   {
+    "t": "Mejora en la nube",
+    "d": "Plataforma en la nube AWS."
+   },
+   {
+    "t": "Real",
+    "d": "Color digital de 24 bits para facilitar la comunicación y la toma de color con el laboratorio."
+   },
+   {
+    "t": "Manos libres",
+    "d": "Calibración de precisión y color automática y adaptable; no requiere calibración manual."
+   },
+   {
+    "t": "Conveniente y duradero",
+    "d": "Punta extraíble y reversible de 180°, soporta 100 ciclos de esterilización, punta redondeada para uso oral."
+   },
+   {
+    "t": "Fácil de usar",
+    "d": "Sin polvo, no requiere calefacción; imagen por proyección de luz estructurada LED; antiempañamiento mejorado por conductos de aire."
+   },
+   {
+    "t": "Conectar y escanear",
+    "d": "Un solo cable de alimentación."
+   },
+   {
+    "t": "Software y servicios",
+    "d": "Reporte IA, simulación de ortodoncia (solo con tarjetas gráficas NVIDIA), constructor de modelos, 100 GB de almacenamiento en la nube gratuito y control remoto, además de las funciones de escaneo de Helios."
+   }
+  ],
+  "specGroups": [
+   {
+    "title": "Escáner",
+    "rows": [
+     [
+      "Exactitud · arco completo",
+      "16.0 µm"
+     ],
+     [
+      "Exactitud · DOF",
+      "18 mm"
+     ],
+     [
+      "Área de escaneo",
+      "16 × 14 mm (L) ×3 · 12 × 12 mm (S) ×1"
+     ],
+     [
+      "Velocidad",
+      "30 fps"
+     ],
+     [
+      "Peso",
+      "161.5 g"
+     ],
+     [
+      "Longitud del cable",
+      "1.8 m"
+     ],
+     [
+      "Tipo de puerto",
+      "USB 3.0"
+     ],
+     [
+      "Calibración de precisión",
+      "Libre de calibración"
+     ],
+     [
+      "Calibración del color",
+      "Libre de calibración"
+     ],
+     [
+      "Modo avanzado",
+      "Control remoto"
+     ],
+     [
+      "Formato de salida",
+      "STL / PLY / OBJ"
+     ],
+     [
+      "Esterilización de la punta",
+      "Soporta 100 ciclos"
+     ]
+    ]
+   },
+   {
+    "title": "Requisitos recomendados de la computadora",
+    "rows": [
+     [
+      "Procesador",
+      "Intel® Core™ 13ª generación i7-13700 (o equivalente)"
+     ],
+     [
+      "Memoria RAM",
+      "32 GB (o más) DDR4, 2666 MHz (o superior)"
+     ],
+     [
+      "Disco duro",
+      "1 TB (o mejor) SSD"
+     ],
+     [
+      "Tarjeta gráfica",
+      "Solo NVIDIA® GeForce® RTX 3060 (6 GB VRAM)"
+     ],
+     [
+      "Pantalla",
+      "15.6\" FHD (1920 × 1080) (o más)"
+     ],
+     [
+      "Puertos",
+      "USB 3.0 o mejor, voltaje 4.9–5.1 V, corriente >1 A"
+     ],
+     [
+      "Sistema operativo",
+      "Windows 10/11"
+     ]
+    ]
+   }
+  ],
+  "included": [
+   "Puntas: 3 × L (16 × 14 mm) y 1 × S (12 × 12 mm), según la tabla de área de escaneo"
+  ],
+  "notes": [
+   "La precisión de un solo diente (8 µm) aparece en el texto descriptivo; la tabla de especificaciones no la repite."
+  ],
+  "related": [
+   "helios-700",
+   "helios-500"
+  ]
+ },
+ {
+  "id": "helios-700",
+  "name": "Helios 700",
+  "aliases": [
+   "Helios700",
+   "Helios 700 inalámbrico"
+  ],
+  "category": "impresiones-digitales",
+  "subcategory": "Escáneres intraorales",
+  "kind": "equipo",
+  "tagline": "Escáner intraoral inalámbrico · Libertad inalámbrica, posibilidades infinitas",
+  "pdf": [],
+  "folios": "",
+  "doc": {
+   "id": "helios-700",
+   "title": "Catálogo Helios 700",
+   "href": "/documentos/helios-700-catalogo.pdf",
+   "pages": 6
+  },
+  "featured": true,
+  "summary": "Escáner intraoral inalámbrico con WiFi dedicado, precisión de arco completo de 16 µm y de diente individual de 8 µm, 20 fps y dos baterías de 3100 mAh con 100 minutos de escaneo continuo cada una.",
+  "highlights": [
+   "Inalámbrico · WiFi dedicado",
+   "16 µm arco completo · 8 µm diente",
+   "2 baterías · 100 min c/u"
+  ],
+  "features": [
+   {
+    "t": "Libérese de los cables",
+    "d": "Despídase de las molestas conexiones por cable. Escanee desde cualquier ángulo con total libertad y disfrute de una experiencia de uso más cómoda, ágil y eficiente."
+   },
+   {
+    "t": "Conexión WiFi de alta velocidad",
+    "d": "Tecnología WiFi de nivel insignia, conexión estable sin interrupciones. Transmisión sin pérdida y sin latencia, con reproducción fiel de los datos."
+   },
+   {
+    "t": "Batería de alto rendimiento",
+    "d": "Dos baterías independientes de 3100 mAh. Una sola batería permite escanear de forma continua 100 minutos (aproximadamente más de 60 casos típicos)."
+   },
+   {
+    "t": "Carga y listo para usar",
+    "d": "Gestión energética que pone el dispositivo en suspensión al acoplarlo y lo despierta al instante al levantarlo. Carga inalámbrica del mango."
+   },
+   {
+    "t": "Reproducción de alta precisión",
+    "d": "Sensor de imagen de alto rendimiento combinado con los algoritmos exclusivos de Helios: precisión de arco completo de 16 µm y de diente individual de 8 µm."
+   },
+   {
+    "t": "Escaneo sin interrupciones",
+    "d": "Chip de proyección mejorado con 20 fps para un escaneo fluido, y color digital de 24 bits que reproduce fielmente los colores reales intraorales."
+   },
+   {
+    "t": "Profundidad de campo de 20 mm",
+    "d": "Optimiza la captura de imágenes en áreas clínicas complejas. Calibración automática y adaptativa de color y precisión, sin herramientas ni procesos manuales."
+   },
+   {
+    "t": "Diseño aerodinámico",
+    "d": "Diseño integrado y estilizado que se adapta a la mano. Cuerpo ultraligero de 225 g."
+   },
+   {
+    "t": "Puntas desmontables de doble cara",
+    "d": "Seguras para 100 ciclos de esterilización a alta temperatura. Diseño liso y sin bordes; no requieren polvo ni calentamiento."
+   },
+   {
+    "t": "Ventilador silencioso antiempañamiento",
+    "d": "Escaneo silencioso, optimizando la experiencia del tratamiento."
+   },
+   {
+    "t": "Control por movimiento",
+    "d": "Gire e inspeccione los datos escaneados mediante la pieza de mano para una revisión completa. Botones independientes dobles para operar con un solo clic."
+   },
+   {
+    "t": "Aplicaciones clínicas",
+    "d": "Mordida automática/manual, análisis de oclusión, modo de metal, flujo de implantes mejorado, cámara intraoral, detección de socavación, mapeo de texturas, medición de dientes, línea de margen, IA automática, intercambio de mandíbula superior e inferior, control remoto, modelo con base, imágenes de alta definición y actualización de software."
+   },
+   {
+    "t": "Simulación ortodóntica nube y local",
+    "d": "Genera planes de tratamiento en línea con comparaciones del antes y después. Informes de salud oral personalizados mediante IA para comunicar diagnósticos y planes de tratamiento."
+   }
+  ],
+  "specGroups": [
+   {
+    "title": "Escáner",
+    "rows": [
+     [
+      "Precisión",
+      "Arco completo: 16 µm · Diente individual: 8 µm"
+     ],
+     [
+      "Campo de escaneo",
+      "16 mm × 14 mm (L)"
+     ],
+     [
+      "Velocidad",
+      "20 fps"
+     ],
+     [
+      "Profundidad de campo",
+      "20 mm"
+     ],
+     [
+      "Color",
+      "Digital de 24 bits"
+     ],
+     [
+      "Peso del cuerpo",
+      "225 g"
+     ],
+     [
+      "Método de conexión",
+      "WiFi dedicado"
+     ],
+     [
+      "Rango de conectividad",
+      "6 m"
+     ],
+     [
+      "Capacidad de batería individual",
+      "3100 mAh"
+     ],
+     [
+      "Duración de batería individual",
+      "100 minutos"
+     ],
+     [
+      "Cantidad de baterías",
+      "2 pzas"
+     ],
+     [
+      "Método de desempañado",
+      "Ventilador"
+     ],
+     [
+      "Calibración de precisión",
+      "Libre de calibración"
+     ],
+     [
+      "Calibración de color",
+      "Libre de calibración"
+     ],
+     [
+      "Salida de datos",
+      "STL / PLY / OBJ"
+     ],
+     [
+      "Esterilización de la punta",
+      "100 ciclos a alta temperatura"
+     ]
+    ]
+   },
+   {
+    "title": "Requerimientos del sistema recomendados",
+    "rows": [
+     [
+      "Procesador",
+      "Intel® Core™ i7-13700H, frecuencia base 2.4 GHz (o mejor)"
+     ],
+     [
+      "Memoria",
+      "32 GB DDR4, frecuencia 2666 MHz (o mejor)"
+     ],
+     [
+      "Disco duro",
+      "1 TB (o más) SSD"
+     ],
+     [
+      "Tarjeta gráfica",
+      "Únicamente NVIDIA® GeForce® (RTX 4060 6 GB o mejor)"
+     ],
+     [
+      "Pantalla",
+      "15.6\" FHD (1920 × 1080) (o mayor)"
+     ],
+     [
+      "Puerto",
+      "Puerto de alta velocidad 3.0"
+     ],
+     [
+      "Sistema operativo",
+      "Windows 10/11"
+     ]
+    ]
+   }
+  ],
+  "included": [
+   "2 baterías de 3100 mAh, según la tabla de especificaciones"
+  ],
+  "notes": [
+   "La duración de batería y la cantidad de casos típicos llevan la marca «Según estudio interno» del fabricante.",
+   "El catálogo anuncia el Centro Digital en la Nube de Eighteeth (sincroniza Helios, FinScan y NanoPix) como «muy pronto»; no está incluido hoy.",
+   "Peso y profundidad de campo tomados del texto descriptivo; la tabla de especificaciones no los repite."
+  ],
+  "related": [
+   "helios-680",
+   "helios-500"
+  ]
+ },
+ {
+  "id": "acuvision-x",
+  "name": "Acuvision X",
+  "category": "optica",
+  "subcategory": "Microscopios",
+  "kind": "equipo",
+  "tagline": "Microscopio dental quirúrgico",
+  "pdf": [
+   46,
+   47,
+   48,
+   49,
+   50
+  ],
+  "folios": "97–106",
+  "featured": true,
+  "summary": "Microscopio dental con óptica apocromática APO, base estéreo de 24 mm, cambiador de aumento de 6 pasos, iluminación LED de más de 100 000 lux y video Full HD integrado.",
+  "highlights": [
+   "Óptica apocromática APO",
+   "2.6× a 23.5×",
+   "Video Full HD 1080P integrado"
+  ],
+  "features": [
+   {
+    "t": "Diseño óptico apocromático APO",
+    "d": "Corrección de la refracción de la luz roja, amarilla y azul; lentes de vidrio óptico de alta transparencia con revestimiento multicapa."
+   },
+   {
+    "t": "Base estéreo de 24 mm",
+    "d": "Se adapta a la observación de los ojos humanos."
+   },
+   {
+    "t": "Distancia focal variable",
+    "d": "Distancia de trabajo de 190 a 460 mm; campo de visión de 9.6 a 166.6 mm; oculares de 12.5×; objetivo de enfoque variado (VaroF™)."
+   },
+   {
+    "t": "Cambiador de aumento de 6 pasos, relación 1:9",
+    "d": "2.6×, 3.9×, 6.3×, 9.8×, 15.7×, 23.5× (ocular 12.5×, WD = 190 mm); 1.3×–23.5× con objetivo VaroF™ (WD = 190–460 mm)."
+   },
+   {
+    "t": "Iluminación LED",
+    "d": ">100 000 lux, temperatura de color >5500 K, CRI >90, vida útil aproximada de 60 000 h."
+   },
+   {
+    "t": "Punto de iluminación ajustable",
+    "d": "Ajuste manual y continuo del diámetro; borde transparente que ilumina todo el campo en todos los aumentos."
+   },
+   {
+    "t": "Cinco modos de luz",
+    "d": "Luz real (retarda el curado de resina), filtro verde (nervios y vasos), filtro blanco (alto CRI), filtro naranja (evita el curado prematuro) y modo antirreflejos (luz polarizada)."
+   },
+   {
+    "t": "Interruptor LED con activación por movimiento",
+    "d": "Apagado automático al subir y luz instantánea al descender."
+   },
+   {
+    "t": "Brazo de equilibrio Float-Free™",
+    "d": "Operación con una mano; inclinación izquierda y derecha ±60°, inclinación −30°~+60°, rotación vertical 330°."
+   },
+   {
+    "t": "Función de péndulo",
+    "d": "Extensor óptico de 30° con divisor de haz y anillo giratorio que mantiene la posición vertical dentro de ±25°."
+   },
+   {
+    "t": "Brazo ultralargo",
+    "d": "Ampliación total del brazo ≥1600 mm."
+   },
+   {
+    "t": "Tubo binocular inclinable de 0 a 210°",
+    "d": "Mejora la ergonomía y reduce la tensión en espalda, hombros y cuello."
+   },
+   {
+    "t": "Pantalla LCD central",
+    "d": "Muestra la posición del filtro, el brillo y el voltaje de salida de la cámara."
+   },
+   {
+    "t": "Sistema de imágenes integral",
+    "d": "Módulo de cámara Full HD 1080P con salida HDMI y almacenamiento; manija con botón para foto y video."
+   }
+  ],
+  "hotspots": [
+   [
+    "Perilla de ajuste de amortiguación del brazo en C",
+    "Inclinación izquierda y derecha"
+   ],
+   [
+    "Perilla de equilibrio de inclinación",
+    "Izquierda y derecha"
+   ],
+   [
+    "Perilla de distancia interpupilar",
+    "Ajuste PD"
+   ],
+   [
+    "Tubo binocular de 0–210°",
+    "Ergonomía"
+   ],
+   [
+    "Ocular de campo amplio",
+    "Punto de mira alto"
+   ],
+   [
+    "Perilla de amortiguación frontal y posterior",
+    "Inclinación"
+   ],
+   [
+    "Perilla de equilibrio frontal y posterior",
+    "Balance"
+   ],
+   [
+    "Perilla de cambio de aumento de 6 niveles",
+    "Magnificación"
+   ],
+   [
+    "Botón de foto/video",
+    "Captura"
+   ],
+   [
+    "Botón multifunción",
+    "Modos de iluminación, brillo y voltaje de la cámara"
+   ],
+   [
+    "Perilla de enfoque",
+    "Enfoque"
+   ]
+  ],
+  "specGroups": [
+   {
+    "title": "Sistema de microscopio",
+    "rows": [
+     [
+      "Cambiador de aumento",
+      "Manual apocromático de 6 pasos, relación 1:9; base estereoscópica de 24 mm · Estándar"
+     ],
+     [
+      "Ocular",
+      "Campo amplio 12.5×/18, ajuste de dioptrías ±7D, copa ocular con rosca · Estándar"
+     ],
+     [
+      "Tubo binocular",
+      "0–210°, f = 182 mm, perilla de ajuste PD; rango PD 51–76 mm · Estándar"
+     ],
+     [
+      "Objetivo",
+      "Apocromático manual, enfoque de 190 a 460 mm, ajuste lateral con un dedo, cubierta protectora incluida · Estándar"
+     ]
+    ]
+   },
+   {
+    "title": "Sistema de iluminación",
+    "rows": [
+     [
+      "Fuente de luz",
+      "LED incorporada, brillo ajustable; al menos 100 000 lux @ WD = 190 mm; vida útil del LED >60 000 h; CRI >90; 5700 K @ plano objetivo · Estándar"
+     ],
+     [
+      "Ajuste del punto de iluminación",
+      "Continuo y manual de 9.7 mm a 100 mm @ WD = 190 mm · Estándar"
+     ],
+     [
+      "Ajuste de filtros",
+      "Naranja / verde / blanco / luz verdadera / sin reflejos (luz polarizada); conmutación eléctrica; información en la LCD central · Estándar"
+     ]
+    ]
+   },
+   {
+    "title": "Sistema de soporte",
+    "rows": [
+     [
+      "Base",
+      "Móvil en forma de estrella de 640 × 640 mm, contrapesos desmontables, cuatro ruedas giratorias bloqueables de 360° · Estándar"
+     ],
+     [
+      "Brazo giratorio y de suspensión",
+      "Giratorio de 360° y suspensión de 350°, ajuste de altura de ±400 mm; alcance total del brazo ≥1600 mm · Estándar"
+     ],
+     [
+      "Brazo equilibrado",
+      "Rotación vertical de 340°, amortiguación con tornillo sin fin, inclinación ±60°, paso de −30° a +60° · Estándar"
+     ],
+     [
+      "Columna",
+      "Cuadrada de aleación de aluminio con manijas dobles · Estándar"
+     ],
+     [
+      "Métodos de instalación",
+      "Montaje desplazable, en pared, en techo o fijación al suelo · Opcional"
+     ]
+    ]
+   },
+   {
+    "title": "Sistema de video",
+    "rows": [
+     [
+      "Sistema de video integrado",
+      "Cámara Full HD 1080P con HDMI, giro de imagen y almacenamiento USB 2.0 de 64 GB · Estándar"
+     ],
+     [
+      "Divisor de haz monolateral",
+      "Extensor óptico de 30° con divisor 80/20 · Estándar"
+     ],
+     [
+      "Anillo giratorio",
+      "Sin obstrucciones al girar dentro de ±25° · Estándar"
+     ],
+     [
+      "Adaptador DSLR",
+      "Canon DSLR APS-C · Opcional"
+     ],
+     [
+      "Adaptador para cámara sin espejo",
+      "Sony serie α5000/α6000 · Opcional"
+     ],
+     [
+      "Adaptador para teléfono",
+      "Ajustable 360°, compatible con los principales teléfonos · Opcional"
+     ],
+     [
+      "Kit de control remoto (pedal inalámbrico)",
+      "Control inalámbrico de foto y video · Opcional"
+     ]
+    ]
+   },
+   {
+    "title": "Sistema de control",
+    "rows": [
+     [
+      "Perilla de control",
+      "Ajuste continuo del brillo y cambio entre 5 filtros; LCD con filtro, brillo y voltaje · Estándar"
+     ],
+     [
+      "Manijas",
+      "Curvadas, giratorias 360°, con botón de foto y video · Estándar"
+     ],
+     [
+      "Fuente de alimentación externa",
+      "Salida CC ajustable por USB tipo C para cámaras o teléfonos; dos configuraciones de voltaje · Estándar"
+     ]
+    ]
+   },
+   {
+    "title": "Accesorios de exhibición",
+    "rows": [
+     [
+      "Sistema de montaje de pantallas",
+      "Brazo de visualización giratorio y elevable de 360° · Opcional"
+     ],
+     [
+      "Conector de columna y soporte de pantalla",
+      "Brazo de pantalla giratorio de 360° en la columna · Opcional"
+     ]
+    ]
+   }
+  ],
+  "variantsLabel": "Instalación",
+  "variants": [
+   {
+    "id": "desplazable",
+    "name": "Montaje desplazable (base móvil)"
+   },
+   {
+    "id": "pared",
+    "name": "Montaje en pared"
+   },
+   {
+    "id": "techo",
+    "name": "Montaje en techo"
+   },
+   {
+    "id": "suelo",
+    "name": "Fijación al suelo"
+   }
+  ],
+  "optional": [
+   "Adaptador Canon DSLR APS-C",
+   "Adaptador Sony α5000/α6000",
+   "Adaptador para teléfono inteligente",
+   "Pedal inalámbrico de control de foto y video",
+   "Sistema de montaje de pantallas",
+   "Conector de columna y soporte de pantalla"
+  ],
+  "notes": [
+   "El texto de la página 48 indica un diámetro de punto de 9.7 a 230 mm y la tabla de la página 50 indica 9.7 a 100 mm @ WD = 190 mm; se conservan ambas fuentes.",
+   "La temperatura de color figura como >5500 K (páginas 46 y 48) y como 5700 K @ plano objetivo (página 50).",
+   "Montaje en techo: tamaños estándar de 0.6 a 1.6 m; montaje en pared: 0.2 a 0.8 m; fijación al suelo: altura 1.67 m (planos de la página 49)."
+  ],
+  "pending": [
+   "Confirmar el rango exacto del punto de iluminación (100 mm o 230 mm)"
+  ]
+ }
 ]
