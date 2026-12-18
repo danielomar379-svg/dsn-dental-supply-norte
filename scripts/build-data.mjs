@@ -15,7 +15,7 @@ const categories = [
   { slug: 'rayos-x', n: '02', name: 'Sistemas de Rayos X', short: 'Rayos X', cover: 'hyperlight-g', accent: '#5B7C99',
     blurb: 'Unidades portátiles de rayos X y sensores intraorales NanoPix.' },
   { slug: 'impresiones-digitales', n: '03', name: 'Impresiones Digitales', short: 'Escáneres', cover: 'helios-500', accent: '#B8A48E',
-    blurb: 'Escáneres intraorales Helios, impresora 3D SideLab P1 y cápsulas PPS para flujo digital.' },
+    blurb: 'Escáneres intraorales Helios, kit de cuerpos de escaneo Orion, impresora 3D SideLab P1 y cápsulas PPS para flujo digital.' },
   { slug: 'optica', n: '04', name: 'Óptica', short: 'Óptica', cover: 'brilliance-48-pro', accent: '#C98B5E',
     blurb: 'Microscopio Acuvision X, lupas Brilliance y luces quirúrgicas.' },
   { slug: 'implantes-cirugia', n: '05', name: 'Sistemas de Implantes y Cirugía', short: 'Implantes y cirugía', cover: 'motorsurg', accent: '#4F6B82',
@@ -29,7 +29,7 @@ const categories = [
 const indexEntries = { 'endodoncia-restauracion': 20, 'rayos-x': 6, 'impresiones-digitales': 2, 'optica': 6, 'implantes-cirugia': 3, 'equipos-grandes': 1 };
 
 const products = [
-  ...src('part1.json'), src('tips.json'), ...src('part2.json'), ...src('part3.json'), ...src('part4.json'), ...src('part5.json'),
+  ...src('part1.json'), src('tips.json'), ...src('part2.json'), ...src('part3.json'), ...src('part4.json'), ...src('part5.json'), ...src('part6.json'),
 ];
 const manifest = src('image-manifest.json');
 const fab = src('fabricante.json');

@@ -1222,5 +1222,40 @@
     "w": 1276,
     "h": 490,
     "doc": "finscan-f350"
+  },
+  "kit-orion/main": {
+    "pdfPage": 1,
+    "box": null,
+    "w": 1220,
+    "h": 930,
+    "doc": "kit-orion"
+  },
+  "kit-orion/bandeja": {
+    "pdfPage": 6,
+    "box": null,
+    "w": 1268,
+    "h": 890,
+    "doc": "kit-orion"
+  },
+  "kit-orion/cuerpo": {
+    "pdfPage": 5,
+    "box": null,
+    "w": 1508,
+    "h": 1824,
+    "doc": "kit-orion"
+  },
+  "kit-orion/aplicaciones": {
+    "pdfPage": 2,
+    "box": null,
+    "w": 1800,
+    "h": 1229,
+    "doc": "kit-orion"
+  },
+  "kit-orion/verificacion": {
+    "pdfPage": 4,
+    "box": null,
+    "w": 1800,
+    "h": 1494,
+    "doc": "kit-orion"
   }
 }

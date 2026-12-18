@@ -156,6 +156,7 @@
    "Los resultados de precisión provienen de una agencia de pruebas profesional externa, según el catálogo."
   ],
   "related": [
+   "kit-orion",
    "helios-700",
    "helios-680"
   ]
@@ -316,6 +317,7 @@
    "La precisión de un solo diente (8 µm) aparece en el texto descriptivo; la tabla de especificaciones no la repite."
   ],
   "related": [
+   "kit-orion",
    "helios-700",
    "helios-500"
   ]
@@ -513,6 +515,7 @@
    "Peso y profundidad de campo tomados del texto descriptivo; la tabla de especificaciones no los repite."
   ],
   "related": [
+   "kit-orion",
    "sidelab-p1",
    "helios-680",
    "helios-500"

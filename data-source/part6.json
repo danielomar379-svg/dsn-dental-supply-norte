@@ -1,0 +1,415 @@
+[
+ {
+  "id": "kit-orion",
+  "name": "Kit Orion",
+  "aliases": [
+   "Orion",
+   "KIT ORION",
+   "cuerpos de escaneo",
+   "scan body",
+   "scanbody",
+   "Helios + Orion",
+   "All-on-X",
+   "arcada completa",
+   "implantes"
+  ],
+  "category": "impresiones-digitales",
+  "subcategory": "Cuerpos de escaneo",
+  "kind": "consumible",
+  "tagline": "Helios + Orion · Un solo sistema para impresiones digitales de arcada completa",
+  "pdf": [],
+  "folios": "",
+  "doc": {
+   "id": "kit-orion",
+   "title": "Información Kit Orion",
+   "href": "/documentos/kit-orion.pdf",
+   "pages": 9
+  },
+  "featured": true,
+  "summary": "Kit de cuerpos de escaneo codificados de titanio para impresiones digitales de arcada completa sobre implantes con el escáner Helios. Localiza los implantes en menos de 5 segundos, verifica el registro en ciclo cerrado (≤ 20 µm) y avisa si la desviación supera los 300 µm.",
+  "highlights": [
+   "Posición de implantes en < 5 s",
+   "Precisión ≤ 20 µm",
+   "9 cuerpos en tallas S, M y L"
+  ],
+  "technologies": [],
+  "features": [],
+  "specGroups": [
+   {
+    "title": "Rendimiento",
+    "rows": [
+     [
+      "Posición de los implantes",
+      "< 5 s"
+     ],
+     [
+      "Precisión",
+      "≤ 20 µm (verificación en ciclo cerrado)"
+     ],
+     [
+      "Alerta de desviación",
+      "Más de 300 µm"
+     ],
+     [
+      "Profundidad transmucosa máxima",
+      "5 mm"
+     ]
+    ]
+   },
+   {
+    "title": "Componente",
+    "rows": [
+     [
+      "Material",
+      "Aleación de titanio"
+     ],
+     [
+      "Reconocimiento",
+      "Matriz de puntos codificados"
+     ],
+     [
+      "Geometría",
+      "Horizontal"
+     ],
+     [
+      "Exportación",
+      "Formatos estándar como STL"
+     ]
+    ]
+   },
+   {
+    "title": "Aplicaciones",
+    "rows": [
+     [
+      "Arcadas",
+      "Edéntulas, con varios implantes"
+     ],
+     [
+      "Restauraciones",
+      "Atornilladas con pilares Multi-Unit y puentes tipo Mallon"
+     ],
+     [
+      "Pilares",
+      "Personalizados sobre Ti-base"
+     ]
+    ]
+   }
+  ],
+  "included": [
+   "3 cuerpos codificados talla S",
+   "3 cuerpos codificados talla M",
+   "3 cuerpos codificados talla L",
+   "9 capuchones para registrar la encía",
+   "1 destornillador específico"
+  ],
+  "notes": [
+   "La información de esta ficha proviene de la presentación del Kit Orion de 9 láminas (Información Kit Orion).",
+   "La presentación muestra el kit con el escáner intraoral Helios 700."
+  ],
+  "related": [
+   "helios-700",
+   "helios-680",
+   "helios-500"
+  ],
+  "story": [
+   {
+    "type": "stats",
+    "id": "claves",
+    "nav": "Claves",
+    "items": [
+     {
+      "v": "< 5 s",
+      "l": "Posición de los implantes",
+      "d": "Localiza los implantes en menos de cinco segundos."
+     },
+     {
+      "v": "≤ 20 µm",
+      "l": "Precisión",
+      "d": "El sistema comprueba la precisión del registro en un ciclo cerrado."
+     },
+     {
+      "v": "1 clic",
+      "l": "Control de desviaciones",
+      "d": "Si la desviación supera los 300 µm, el sistema avisa para corregir el registro y mejorar el ajuste."
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "id": "aplicaciones",
+    "nav": "Aplicaciones",
+    "eyebrow": "Aplicaciones clínicas",
+    "title": "Impresiones digitales sobre implantes",
+    "items": [
+     {
+      "t": "Arcadas edéntulas",
+      "d": "Orion registra la posición de varios implantes, incluso en arcadas sin dientes naturales."
+     },
+     {
+      "t": "Restauraciones atornilladas",
+      "d": "Se utiliza con pilares Multi-Unit y estructuras de puente tipo Mallon."
+     },
+     {
+      "t": "Pilares personalizados",
+      "d": "Permite diseñar restauraciones estéticas con pilares a medida sobre bases de titanio (Ti-base)."
+     }
+    ],
+    "img": {
+     "src": "/images/products/kit-orion/aplicaciones.webp",
+     "w": 1800,
+     "h": 1229
+    },
+    "alt": "Modelo de arcada edéntula con cuatro cuerpos de escaneo Orion",
+    "callout": {
+     "v": "5 mm",
+     "d": "de profundidad transmucosa máxima en casos complejos de tejido blando."
+    }
+   },
+   {
+    "type": "steps",
+    "id": "escaneo",
+    "nav": "Escaneo",
+    "eyebrow": "Impresión digital",
+    "title": "Escaneo de arcada completa en dos pasos",
+    "lead": "Así se ve cada paso en el software del escáner Helios.",
+    "steps": [
+     {
+      "t": "Posición de los implantes",
+      "d": "Escanea los cuerpos codificados Orion para registrar la posición de cada implante.",
+      "img": {
+       "src": "/images/products/kit-orion/scan1.webp",
+       "w": 1800,
+       "h": 1084
+      }
+     },
+     {
+      "t": "Contorno de la encía",
+      "d": "Escanea los capuchones junto con el tejido blando gingival para completar la impresión.",
+      "img": {
+       "src": "/images/products/kit-orion/scan2.webp",
+       "w": 1800,
+       "h": 1083
+      }
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "id": "verificacion",
+    "nav": "Verificación",
+    "dark": true,
+    "flip": true,
+    "eyebrow": "Verificación digital",
+    "title": "Un registro fiable en toda la arcada",
+    "items": [
+     {
+      "t": "Referencias para el escaneo",
+      "d": "Los marcadores ayudan a evitar que se acumulen errores en zonas donde el tejido blando ofrece pocas referencias anatómicas."
+     },
+     {
+      "t": "Verificación digital",
+      "d": "El flujo digital sustituye las férulas de verificación convencionales y evita las molestias de ajustarlas en boca."
+     },
+     {
+      "t": "Datos listos para el diseño",
+      "d": "La verificación en ciclo cerrado permite detectar discrepancias antes de diseñar la prótesis y favorece un ajuste más predecible."
+     }
+    ],
+    "img": {
+     "src": "/images/products/kit-orion/verificacion.webp",
+     "w": 1800,
+     "h": 1494
+    },
+    "alt": "Arcada digitalizada con cuerpos de escaneo Orion"
+   },
+   {
+    "type": "split",
+    "id": "diseno",
+    "nav": "Diseño",
+    "eyebrow": "Diseño del componente",
+    "title": "El cuerpo de escaneo Orion",
+    "items": [
+     {
+      "t": "Matriz de puntos codificados",
+      "d": "El patrón de puntos permite al software reconocer los cuerpos de escaneo en 5 segundos."
+     },
+     {
+      "t": "Aleación de titanio",
+      "d": "La rigidez y durabilidad del material favorecen un ajuste preciso en restauraciones All-on-X."
+     },
+     {
+      "t": "Geometría horizontal",
+      "d": "La disposición horizontal acorta el recorrido del escáner y facilita la captura."
+     }
+    ],
+    "img": {
+     "src": "/images/products/kit-orion/cuerpo.webp",
+     "w": 1508,
+     "h": 1824
+    },
+    "alt": "Cuerpo de escaneo Orion de titanio con matriz de puntos codificados"
+   },
+   {
+    "type": "kit",
+    "id": "contenido",
+    "nav": "Contenido",
+    "eyebrow": "Componentes",
+    "title": "Contenido del kit Orion",
+    "lead": "El kit incluye 9 cuerpos codificados en tres tallas, 9 capuchones para registrar la encía y un destornillador específico para manipular los componentes.",
+    "img": {
+     "src": "/images/products/kit-orion/bandeja.webp",
+     "w": 1268,
+     "h": 890
+    },
+    "alt": "Bandeja del kit Orion con cuerpos de escaneo, capuchones y destornillador",
+    "parts": [
+     {
+      "t": "Cuerpo talla S",
+      "n": 3,
+      "img": {
+       "src": "/images/products/kit-orion/talla-s.webp",
+       "w": 400,
+       "h": 660
+      }
+     },
+     {
+      "t": "Cuerpo talla M",
+      "n": 3,
+      "img": {
+       "src": "/images/products/kit-orion/talla-m.webp",
+       "w": 400,
+       "h": 660
+      }
+     },
+     {
+      "t": "Cuerpo talla L",
+      "n": 3,
+      "img": {
+       "src": "/images/products/kit-orion/talla-l.webp",
+       "w": 410,
+       "h": 670
+      }
+     },
+     {
+      "t": "Capuchones",
+      "n": 9,
+      "img": {
+       "src": "/images/products/kit-orion/capuchones.webp",
+       "w": 360,
+       "h": 660
+      }
+     },
+     {
+      "t": "Destornillador",
+      "n": 1,
+      "img": {
+       "src": "/images/products/kit-orion/destornillador.webp",
+       "w": 400,
+       "h": 660
+      }
+     }
+    ]
+   },
+   {
+    "type": "compare",
+    "id": "comparacion",
+    "nav": "Comparación",
+    "eyebrow": "Comparación de procesos",
+    "title": "Orion y la impresión convencional",
+    "a": {
+     "title": "Flujo digital Orion",
+     "steps": [
+      {
+       "d": "Escaneo de los cuerpos Orion para ubicar los implantes.",
+       "img": {
+        "src": "/images/products/kit-orion/digital1.webp",
+        "w": 886,
+        "h": 444
+       }
+      },
+      {
+       "d": "Escaneo de los capuchones y del tejido gingival.",
+       "img": {
+        "src": "/images/products/kit-orion/digital2.webp",
+        "w": 888,
+        "h": 444
+       }
+      }
+     ]
+    },
+    "b": {
+     "title": "Flujo convencional",
+     "steps": [
+      "Toma de la impresión preliminar.",
+      "Fabricación de una cubeta individual.",
+      "Elaboración de la férula de verificación.",
+      "Colocación y conexión de la férula en boca.",
+      "Toma de la impresión definitiva."
+     ]
+    }
+   },
+   {
+    "type": "split",
+    "id": "clinico",
+    "nav": "Para el clínico",
+    "photo": true,
+    "flip": true,
+    "eyebrow": "Para el clínico",
+    "title": "Verificación durante la consulta",
+    "items": [
+     {
+      "t": "Ajuste pasivo de la prótesis",
+      "d": "Una precisión de aproximadamente 20 µm ayuda a reducir los ajustes en consulta y favorece la estabilidad de los implantes a largo plazo."
+     },
+     {
+      "t": "Menos tiempo en el sillón",
+      "d": "El escaneo y el procesamiento simultáneos ahorran tiempo, incluso con márgenes subgingivales profundos (≥ 5 mm) o implantes con una divergencia marcada."
+     },
+     {
+      "t": "Correcciones al momento",
+      "d": "Orion reduce tareas manuales como la segmentación. Las alertas en tiempo real permiten corregir errores y revisar los datos antes de que el paciente se retire."
+     }
+    ],
+    "img": {
+     "src": "/images/products/kit-orion/clinico.webp",
+     "w": 864,
+     "h": 1350
+    },
+    "alt": "Odontóloga con un escáner intraoral Helios"
+   },
+   {
+    "type": "split",
+    "id": "laboratorio",
+    "nav": "Para el laboratorio",
+    "dark": true,
+    "photo": true,
+    "eyebrow": "Para el laboratorio",
+    "title": "De la clínica al diseño CAD/CAM",
+    "items": [
+     {
+      "t": "Datos alineados desde la recepción",
+      "d": "El laboratorio recibe el registro de los cuerpos de escaneo listo para diseñar, con menor dependencia de modelos físicos y alineaciones manuales."
+     },
+     {
+      "t": "Menos repeticiones",
+      "d": "La verificación en consulta reduce los intercambios de correcciones y ayuda a evitar que se repitan trabajos costosos."
+     },
+     {
+      "t": "Plazos más previsibles",
+      "d": "Los datos uniformes facilitan la estandarización del diseño y la fabricación, agilizan cada caso y permiten planificar las entregas."
+     },
+     {
+      "t": "Exportación en formatos abiertos",
+      "d": "Orion exporta archivos en formatos estándar como STL para integrarlos en el software CAD/CAM del laboratorio."
+     }
+    ],
+    "img": {
+     "src": "/images/products/kit-orion/laboratorio.webp",
+     "w": 863,
+     "h": 1350
+    },
+    "alt": "Técnico de laboratorio diseñando una prótesis de arcada completa en CAD/CAM"
+   }
+  ]
+ }
+]

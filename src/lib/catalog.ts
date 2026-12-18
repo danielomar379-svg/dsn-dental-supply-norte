@@ -13,6 +13,13 @@ export type Cbct = {
   positioning: { lead: string; d: string; img: CImg }; quality: CItem[]; pano: CItem; ceph: { t: string; d: string; imgs: CImg[] };
   viz: CItem[]; implant: { tools: CItem[]; steps: CItem[] }; cloud: { items: CItem[]; ai: CItem[]; support: string[] }; plans: CImg;
 };
+type SB = { id: string; nav: string; eyebrow: string; title: string; lead?: string };
+export type StoryBlock =
+  | { type: 'stats'; id: string; nav: string; items: { v: string; l: string; d: string }[] }
+  | (SB & { type: 'split'; items: { t: string; d: string }[]; img: CImg; alt: string; dark?: boolean; flip?: boolean; photo?: boolean; callout?: { v: string; d: string } })
+  | (SB & { type: 'steps'; steps: CItem[] })
+  | (SB & { type: 'kit'; lead: string; img: CImg; alt: string; parts: { t: string; n: number; img: CImg }[] })
+  | (SB & { type: 'compare'; a: { title: string; steps: { d: string; img: CImg }[] }; b: { title: string; steps: string[] } });
 export type Doc = { id: string; title: string; href: string; pages: number };
 export type Variant = { id: string; name: string; note?: string; specs?: Spec[] };
 export type Presentation = { id: string; name: string; numbers: string[]; colors: string[]; box: string; photo?: string };
@@ -32,7 +39,7 @@ export type Product = {
   hotspots?: string[][]; variants: Variant[]; variantsLabel?: string; presentations?: Presentation[];
   options?: Option[]; groups?: TipGroup[]; included: string[]; optional: string[]; shown: string[];
   notes: string[]; pending: string[]; related: string[]; aliases: string[];
-  images: Img[]; gallery: FabImg[]; doc?: Doc; flow?: Flow; cycles?: { rows: string[][]; programs: string[]; tests: string[]; note: string; drain: string }; pps?: Pps; modes?: { t: string; d: string; img: string }[]; cbct?: Cbct; coneDoc?: { title: string; href: string }; limas?: Limas; alt: string; seoTitle: string; seoDescription: string;
+  images: Img[]; gallery: FabImg[]; doc?: Doc; flow?: Flow; cycles?: { rows: string[][]; programs: string[]; tests: string[]; note: string; drain: string }; pps?: Pps; modes?: { t: string; d: string; img: string }[]; cbct?: Cbct; story?: StoryBlock[]; coneDoc?: { title: string; href: string }; limas?: Limas; alt: string; seoTitle: string; seoDescription: string;
 };
 export type Category = {
   slug: string; n: string; name: string; short: string; cover: string; accent: string; blurb: string;

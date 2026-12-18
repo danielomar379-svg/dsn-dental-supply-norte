@@ -9,6 +9,7 @@ import { Showcase } from '@/components/Showcase';
 import { LimasExplorer } from '@/components/Limas';
 import { ConeChart } from '@/components/Cones';
 import { FlowTimeline, PpsPanel } from '@/components/SideLab';
+import { StoryBlockView } from '@/components/Story';
 import { CbctTimes, CbctFov, CbctCapture, CbctQuality, CbctGrid, CbctImplant, CbctCloud, CbctPlans } from '@/components/Cbct';
 import { products, getProduct, getCategory, accentOf, mainImage, productHref, productsIn } from '@/lib/catalog';
 import { toCard } from '@/lib/cards';
@@ -57,6 +58,7 @@ export default async function Ficha({ params }: Params) {
     ...(p.cycles ? [{ id: 'ciclos', label: 'Ciclos y pruebas' }] : []),
     ...(p.modes ? [{ id: 'modos', label: 'Modos de impresión' }] : []),
     ...(p.pps ? [{ id: 'pps', label: 'Cápsulas PPS' }] : []),
+    ...(p.story ? p.story.map((b) => ({ id: b.id, label: b.nav })) : []),
     ...(p.cbct ? [{ id: 'campos', label: 'Tiempos y FOV' }, { id: 'captura', label: 'Captura' }, { id: 'imagen', label: 'Calidad de imagen' }, { id: 'software', label: 'Software' }, { id: 'implantes', label: 'Implantes' }, { id: 'ecloud', label: 'eCloud y soporte' }] : []),
     ...(p.features.length ? [{ id: 'caracteristicas', label: p.cbct ? 'Modalidades' : 'Características' }] : []),
     ...(p.groups ? [{ id: 'puntas', label: 'Cuadro de puntas' }] : []),
@@ -179,6 +181,7 @@ export default async function Ficha({ params }: Params) {
       )}
 
 
+      {p.story?.map((b) => <StoryBlockView key={b.id} b={b} />)}
       {p.cbct && (<>
         <section className="pd-sec" id="campos" aria-labelledby="cbt">
           <div className="wrap">
