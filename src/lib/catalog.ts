@@ -16,7 +16,8 @@ export type Cbct = {
 type SB = { id: string; nav: string; eyebrow: string; title: string; lead?: string };
 export type StoryBlock =
   | { type: 'stats'; id: string; nav: string; items: { v: string; l: string; d: string }[] }
-  | (SB & { type: 'split'; items: { t: string; d: string }[]; img: CImg; alt: string; dark?: boolean; flip?: boolean; photo?: boolean; callout?: { v: string; d: string } })
+  | (SB & { type: 'split'; items: { t: string; d?: string; img?: CImg }[]; img: CImg; alt: string; dark?: boolean; flip?: boolean; photo?: boolean; dense?: boolean; callout?: { v: string; d: string }; facts?: { v: string; l: string }[]; note?: string })
+  | (SB & { type: 'cards'; dark?: boolean; cols?: number; round?: boolean; items: { t: string; d: string; img?: CImg; tag?: string; alt?: string }[] })
   | (SB & { type: 'steps'; steps: CItem[] })
   | (SB & { type: 'kit'; lead: string; img: CImg; alt: string; parts: { t: string; n: number; img: CImg }[] })
   | (SB & { type: 'compare'; a: { title: string; steps: { d: string; img: CImg }[] }; b: { title: string; steps: string[] } });

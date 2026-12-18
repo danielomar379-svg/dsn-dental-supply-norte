@@ -45,12 +45,17 @@ export function StoryBlockView({ b }: { b: StoryBlock }) {
           <div className="st-body">
             <span className="eyebrow">{b.eyebrow}</span>
             <h2 id={`${b.id}-h`}>{b.title}</h2>
+            {b.facts && <dl className="st-facts">{b.facts.map((f) => <div key={f.l}><dt className="num">{f.v}</dt><dd>{f.l}</dd></div>)}</dl>}
             {b.lead && <p className="st-lead">{b.lead}</p>}
-            <ol className="cb-list st-list">
+            <ol className={`cb-list st-list${b.dense ? ' dense' : ''}`}>
               {b.items.map((it, i) => (
-                <li key={it.t}><span className="num">{nn(i)}</span><div><h3>{it.t}</h3><p>{it.d}</p></div></li>
+                <li key={it.t}>
+                  {it.img ? <img className="st-ico" src={it.img.src} alt="" width={it.img.w} height={it.img.h} loading="lazy" /> : <span className="num">{nn(i)}</span>}
+                  <div><h3>{it.t}</h3>{it.d && <p>{it.d}</p>}</div>
+                </li>
               ))}
             </ol>
+            {b.note && <p className="st-note">{b.note}</p>}
             {b.callout && <div className="st-callout"><b className="num">{b.callout.v}</b><p>{b.callout.d}</p></div>}
           </div>
         </div>
@@ -68,6 +73,24 @@ export function StoryBlockView({ b }: { b: StoryBlock }) {
                 <Pic img={s.img!} alt={`Paso ${i + 1}: ${s.t}`} />
                 <figcaption><span className="num">{nn(i)}</span><div><h3>{s.t}</h3><p>{s.d}</p></div></figcaption>
               </figure>
+            ))}
+          </Stagger>
+        </div>
+      </section>
+    );
+  }
+  if (b.type === 'cards') {
+    return (
+      <section className={`pd-sec${b.dark ? ' cb-dark' : ''}`} id={b.id} aria-labelledby={`${b.id}-h`}>
+        <div className="wrap">
+          <Head eyebrow={b.eyebrow} title={b.title} lead={b.lead} id={b.id} />
+          <Stagger className={`st-cards${b.round ? ' round' : ''}`} style={{ ['--cols' as string]: String(b.cols || b.items.length) }}>
+            {b.items.map((c) => (
+              <article key={c.t}>
+                {c.img && <figure><Pic img={c.img} alt={c.alt || c.t} fit="contain" />{c.tag && <figcaption className="num">{c.tag}</figcaption>}</figure>}
+                <h3>{c.t}</h3>
+                <p>{c.d}</p>
+              </article>
             ))}
           </Stagger>
         </div>

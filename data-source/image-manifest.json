@@ -1257,5 +1257,40 @@
     "w": 1800,
     "h": 1494,
     "doc": "kit-orion"
+  },
+  "acuvision-x1/main": {
+    "pdfPage": 1,
+    "box": null,
+    "w": 1215,
+    "h": 1210,
+    "doc": "acuvision-x1"
+  },
+  "acuvision-x1/iluminacion": {
+    "pdfPage": 4,
+    "box": null,
+    "w": 930,
+    "h": 990,
+    "doc": "acuvision-x1"
+  },
+  "acuvision-x1/pora": {
+    "pdfPage": 5,
+    "box": null,
+    "w": 1800,
+    "h": 812,
+    "doc": "acuvision-x1"
+  },
+  "acuvision-x1/consulta": {
+    "pdfPage": 6,
+    "box": null,
+    "w": 1470,
+    "h": 1134,
+    "doc": "acuvision-x1"
+  },
+  "acuvision-x1/controles": {
+    "pdfPage": 7,
+    "box": null,
+    "w": 918,
+    "h": 970,
+    "doc": "acuvision-x1"
   }
 }

@@ -411,5 +411,491 @@
     "alt": "Técnico de laboratorio diseñando una prótesis de arcada completa en CAD/CAM"
    }
   ]
+ },
+ {
+  "id": "acuvision-x1",
+  "name": "Acuvision X1",
+  "aliases": [
+   "Acuvision",
+   "AcuvisionX1",
+   "X1",
+   "microscopio",
+   "microscopio dental",
+   "microscopio quirúrgico",
+   "microscopio endodoncia"
+  ],
+  "category": "optica",
+  "subcategory": "Microscopios",
+  "kind": "equipo",
+  "tagline": "Microscopio dental · Visión de precisión",
+  "pdf": [],
+  "folios": "",
+  "doc": {
+   "id": "acuvision-x1",
+   "title": "Información Acuvision X1",
+   "href": "/documentos/acuvision-x1.pdf",
+   "pages": 9
+  },
+  "featured": true,
+  "summary": "Microscopio dental con óptica apocromática, aumentos de 1.6× a 18.8×, enfoque variable de 190 a 460 mm e iluminación LED de al menos 100 000 lx. Equilibrio PORA, tubo binocular de 0° a 210° y opciones sin cámara, Full HD 1080p o 4K.",
+  "highlights": [
+   "Aumentos de 1.6× a 18.8×",
+   "Enfoque de 190 a 460 mm",
+   "LED ≥ 100 000 lx · CRI ≥ 90"
+  ],
+  "technologies": [],
+  "features": [],
+  "specGroups": [
+   {
+    "title": "Óptica · Estándar",
+    "rows": [
+     [
+      "Aumentos",
+      "Sistema apocromático manual de 3 pasos. Relación 1:6 y base estéreo de 22 mm."
+     ],
+     [
+      "Oculares",
+      "Campo amplio de 12.5×/18B, ajuste de ±7 D y copas de altura regulable."
+     ],
+     [
+      "Tubo binocular",
+      "De 0° a 210°, distancia focal de 182 mm y ajuste interpupilar bilateral de 52 a 76 mm."
+     ],
+     [
+      "Objetivo",
+      "Apocromático de enfoque manual variable de 190 a 460 mm. Perilla lateral de uso con un dedo y una tapa protectora."
+     ]
+    ]
+   },
+   {
+    "title": "Iluminación · Estándar",
+    "rows": [
+     [
+      "LED integrado",
+      "Brillo continuo regulable. Máximo ≥ 100 000 lx a 190 mm. Vida útil ≥ 60 000 h, CRI ≥ 90 y 5700 K en el plano del objeto."
+     ],
+     [
+      "Haz y filtros",
+      "Diámetro de luz fijo. Filtros naranja, verde y blanco."
+     ]
+    ]
+   },
+   {
+    "title": "Controles · Estándar",
+    "rows": [
+     [
+      "Empuñaduras",
+      "Bilaterales con giro de 360° y botones de foto y video en la base."
+     ],
+     [
+      "Alimentación",
+      "Salida USB-C posterior de corriente continua con voltaje regulable para cámaras o teléfonos."
+     ]
+    ]
+   },
+   {
+    "title": "Soporte · Estándar",
+    "rows": [
+     [
+      "Base móvil",
+      "560 × 560 mm, contrapeso dividido y 4 ruedas con giro de 360°, bloqueo y diseño antienredos."
+     ],
+     [
+      "Brazos",
+      "Giro de 360° en el primero y 340° en el segundo. Ajuste vertical de ±400 mm, tope anticaída, bloqueo vertical y alcance ≥ 1400 mm."
+     ],
+     [
+      "Equilibrio",
+      "Sistema PORA para mover el equipo sin reajustar el tubo binocular. Columna metálica de sección cuadrada."
+     ]
+    ]
+   },
+   {
+    "title": "Video · Opcional",
+    "rows": [
+     [
+      "Cámara",
+      "Versiones sin cámara, con Full HD 1080p o con 4K."
+     ],
+     [
+      "Adaptadores",
+      "Réflex APS-C Nikon o Canon, Sony α5000/α6000 sin espejo y soporte universal ajustable para teléfonos inteligentes."
+     ],
+     [
+      "Pedal",
+      "Control inalámbrico de foto y video para la cámara integrada."
+     ]
+    ]
+   },
+   {
+    "title": "Monitor · Opcional",
+    "rows": [
+     [
+      "Montaje",
+      "Con adaptador en el primer brazo o con conector lateral en la columna. Ambos soportes permiten ajustar la altura, inclinar la pantalla y girarla 360°."
+     ]
+    ]
+   }
+  ],
+  "included": [],
+  "notes": [
+   "La información de esta ficha proviene de la presentación del Acuvision X1 de 9 láminas (Información Acuvision X1).",
+   "La cámara Full HD o 4K, el monitor, el pedal inalámbrico y los adaptadores son opcionales: indícalos al cotizar."
+  ],
+  "related": [
+   "acuvision-x",
+   "brilliance-48-pro",
+   "wireless-z-plus"
+  ],
+  "story": [
+   {
+    "type": "stats",
+    "id": "claves",
+    "nav": "Claves",
+    "items": [
+     {
+      "v": "190–460 mm",
+      "l": "Distancia de trabajo",
+      "d": "270 mm de enfoque variable: del campo completo al detalle de un conducto sin cambiar tu postura."
+     },
+     {
+      "v": "1.6× a 18.8×",
+      "l": "Aumentos",
+      "d": "Tres factores ópticos (0.4, 1.0 y 2.4) con oculares de 12.5× y el objetivo VaroF™."
+     },
+     {
+      "v": "≥ 100 000 lx",
+      "l": "Iluminación LED",
+      "d": "Iluminancia máxima a 190 mm, 5700 K y CRI ≥ 90."
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "id": "optica",
+    "nav": "Óptica",
+    "flip": true,
+    "photo": true,
+    "eyebrow": "Sistema óptico",
+    "title": "Color natural y contraste nítido",
+    "items": [
+     {
+      "t": "Óptica apocromática (APO)",
+      "d": "Corrige las diferencias de refracción de la luz roja, amarilla y azul. Al reducir la dispersión del color y el deslumbramiento, ayuda a distinguir los tejidos, los materiales de restauración y los detalles de los conductos radiculares."
+     },
+     {
+      "t": "Vidrio de alta transmisión",
+      "d": "El revestimiento antirreflejante multicapa reduce los reflejos y la pérdida de luz. Así se obtiene una imagen luminosa en zonas posteriores, conductos profundos y campos quirúrgicos con poca iluminación."
+     }
+    ],
+    "img": {
+     "src": "/images/products/acuvision-x1/lentes.webp",
+     "w": 1014,
+     "h": 1350
+    },
+    "alt": "Lentes del sistema óptico apocromático"
+   },
+   {
+    "type": "cards",
+    "id": "aumentos",
+    "nav": "Aumentos",
+    "round": true,
+    "eyebrow": "Visión estereoscópica",
+    "title": "De la vista general al detalle",
+    "lead": "Vista del mismo campo clínico a 3.3×, 7.8× y 18.8×.",
+    "items": [
+     {
+      "t": "Base estéreo de 22 mm",
+      "d": "La visión binocular en 3D ayuda a percibir la profundidad, localizar conductos, identificar límites entre tejidos y guiar el instrumental.",
+      "img": {
+       "src": "/images/products/acuvision-x1/z33.webp",
+       "w": 892,
+       "h": 886
+      },
+      "tag": "3.3×",
+      "alt": "Campo clínico visto a 3.3 aumentos"
+     },
+     {
+      "t": "Enfoque de 190 a 460 mm",
+      "d": "Gira la perilla lateral del objetivo VaroF™ para enfocar cualquier zona de la boca. Sus 270 mm de recorrido se adaptan a tu postura y a la altura del sillón.",
+      "img": {
+       "src": "/images/products/acuvision-x1/z78.webp",
+       "w": 890,
+       "h": 886
+      },
+      "tag": "7.8×",
+      "alt": "Campo clínico visto a 7.8 aumentos"
+     },
+     {
+      "t": "Aumentos de 1.6× a 18.8×",
+      "d": "Con oculares de 12.5× y el objetivo VaroF™, elige entre tres factores ópticos (0.4, 1.0 y 2.4) para pasar de la exploración a la microcirugía.",
+      "img": {
+       "src": "/images/products/acuvision-x1/z188.webp",
+       "w": 890,
+       "h": 886
+      },
+      "tag": "18.8×",
+      "alt": "Campo clínico visto a 18.8 aumentos"
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "id": "iluminacion",
+    "nav": "Iluminación",
+    "dark": true,
+    "eyebrow": "Iluminación",
+    "title": "Iluminación LED de grado médico",
+    "facts": [
+     {
+      "v": "≥ 100 000 lx",
+      "l": "Iluminancia máx. a 190 mm"
+     },
+     {
+      "v": "5700 K",
+      "l": "Temperatura de color"
+     },
+     {
+      "v": "CRI ≥ 90",
+      "l": "Reproducción cromática"
+     }
+    ],
+    "lead": "Al elevar el brazo hasta la posición de reposo, la luz se apaga. Al bajarlo, se enciende. El sensor ahorra energía y ayuda a prolongar la vida del LED, de al menos 60 000 horas.",
+    "items": [
+     {
+      "t": "Filtro verde",
+      "d": "Resalta vasos sanguíneos y tejido nervioso en campos quirúrgicos con abundante sangre.",
+      "img": {
+       "src": "/images/products/acuvision-x1/f-verde.webp",
+       "w": 196,
+       "h": 196
+      }
+     },
+     {
+      "t": "Filtro blanco",
+      "d": "Reproduce los colores naturales para la observación clínica y el diagnóstico de rutina.",
+      "img": {
+       "src": "/images/products/acuvision-x1/f-blanco.webp",
+       "w": 196,
+       "h": 196
+      }
+     },
+     {
+      "t": "Filtro naranja",
+      "d": "Reduce el efecto de la luz azul y retrasa la polimerización de las resinas para dar más tiempo de trabajo.",
+      "img": {
+       "src": "/images/products/acuvision-x1/f-naranja.webp",
+       "w": 196,
+       "h": 196
+      }
+     }
+    ],
+    "img": {
+     "src": "/images/products/acuvision-x1/iluminacion.webp",
+     "w": 930,
+     "h": 990
+    },
+    "alt": "Acuvision X1 con la luz LED encendida"
+   },
+   {
+    "type": "split",
+    "id": "ergonomia",
+    "nav": "Ergonomía",
+    "eyebrow": "Ergonomía",
+    "title": "El microscopio se adapta a tu postura",
+    "lead": "Equilibrio PORA: al inclinar el microscopio a la izquierda o a la derecha, el tubo binocular se mantiene nivelado. Puedes trabajar erguido y mover menos la cabeza y el cuerpo, lo que reduce la tensión en el cuello, los hombros y la zona lumbar durante procedimientos largos.",
+    "items": [
+     {
+      "t": "Tubo binocular de 0° a 210°",
+      "d": "Ajusta el ángulo de visión según tu estatura, la posición del asiento y la zona de tratamiento."
+     },
+     {
+      "t": "Resorte de gas y amortiguación",
+      "d": "Regula la resistencia con la perilla para mover el brazo con suavidad y mantenerlo estable en la posición elegida."
+     },
+     {
+      "t": "Alcance de al menos 1400 mm",
+      "d": "El brazo se adapta a distintos consultorios y permite acceder a más zonas sin mover la base."
+     },
+     {
+      "t": "Tope de seguridad integrado",
+      "d": "Limita el descenso del brazo de suspensión para reducir el riesgo de que el equipo baje accidentalmente."
+     }
+    ],
+    "img": {
+     "src": "/images/products/acuvision-x1/pora.webp",
+     "w": 1800,
+     "h": 812
+    },
+    "alt": "Acuvision X1 inclinado a la izquierda, al centro y a la derecha con el tubo binocular nivelado"
+   },
+   {
+    "type": "cards",
+    "id": "imagen",
+    "nav": "Foto y video",
+    "dark": true,
+    "eyebrow": "Documentación clínica",
+    "title": "Tres opciones de imagen",
+    "items": [
+     {
+      "t": "Sin cámara",
+      "d": "Para quienes solo necesitan observar el campo clínico. Puedes añadir la cámara integrada más adelante."
+     },
+     {
+      "t": "Full HD 1080p",
+      "d": "Imagen estable para documentar casos, explicar tratamientos, enseñar y realizar consultas a distancia."
+     },
+     {
+      "t": "Ultra HD 4K",
+      "d": "Permite ver texturas y estructuras finas en microcirugía, investigación y documentación detallada."
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "id": "camara",
+    "nav": "Cámara",
+    "flip": true,
+    "photo": true,
+    "eyebrow": "Documentación clínica",
+    "title": "Cámara, captura y accesorios",
+    "items": [
+     {
+      "t": "Cámara integrada",
+      "d": "Transmite en vivo por HDMI, guarda fotos y videos en una memoria USB, edita imágenes y ajusta los parámetros desde el equipo."
+     },
+     {
+      "t": "Captura desde ambos lados",
+      "d": "Una pulsación breve en la empuñadura toma una foto. Mantén el botón presionado para grabar. También hay un pedal inalámbrico opcional."
+     },
+     {
+      "t": "Monitor opcional",
+      "d": "Se monta en el brazo o en la columna, según la distribución del consultorio."
+     },
+     {
+      "t": "Adaptadores opcionales",
+      "d": "Compatibles con cámaras Sony α5000/α6000 sin espejo, réflex APS-C Nikon o Canon y teléfonos inteligentes."
+     }
+    ],
+    "note": "Las marcas se mencionan solo para indicar compatibilidad. No implican afiliación ni respaldo de sus fabricantes.",
+    "img": {
+     "src": "/images/products/acuvision-x1/consulta.webp",
+     "w": 1470,
+     "h": 1134
+    },
+    "alt": "Odontólogo observando a través del Acuvision X1 en el consultorio"
+   },
+   {
+    "type": "split",
+    "id": "controles",
+    "nav": "Controles",
+    "dense": true,
+    "eyebrow": "Guía del equipo",
+    "title": "Ubicación de los 15 controles",
+    "items": [
+     {
+      "t": "Tope inferior del brazo de suspensión"
+     },
+     {
+      "t": "Amortiguación del giro del brazo de suspensión"
+     },
+     {
+      "t": "Amortiguación del giro del brazo articulado"
+     },
+     {
+      "t": "Bloqueo del equilibrio lateral del microscopio"
+     },
+     {
+      "t": "Tubo binocular ajustable de 0° a 210°"
+     },
+     {
+      "t": "Selector de filtro"
+     },
+     {
+      "t": "Perilla de zoom"
+     },
+     {
+      "t": "Amortiguación vertical del brazo de suspensión"
+     },
+     {
+      "t": "Amortiguación del giro del brazo de equilibrio"
+     },
+     {
+      "t": "Ajuste del equilibrio hacia delante y atrás"
+     },
+     {
+      "t": "Bloqueo del equilibrio hacia delante y atrás"
+     },
+     {
+      "t": "Ajuste de la distancia interpupilar"
+     },
+     {
+      "t": "Selector de aumentos"
+     },
+     {
+      "t": "Regulador de brillo"
+     },
+     {
+      "t": "Botón de foto y video"
+     }
+    ],
+    "img": {
+     "src": "/images/products/acuvision-x1/controles.webp",
+     "w": 918,
+     "h": 970
+    },
+    "alt": "Acuvision X1 con los 15 controles numerados"
+   },
+   {
+    "type": "cards",
+    "id": "dimensiones",
+    "nav": "Dimensiones",
+    "cols": 4,
+    "eyebrow": "Instalación",
+    "title": "Dimensiones y recorrido",
+    "items": [
+     {
+      "t": "Brazo extendido",
+      "d": "Tramos de 500 y 900 mm. Cabezal de 610 a 1410 mm de altura, con giro de −30° a +90°.",
+      "img": {
+       "src": "/images/products/acuvision-x1/d-extendido.webp",
+       "w": 1384,
+       "h": 1370
+      },
+      "alt": "Plano del brazo extendido"
+     },
+     {
+      "t": "Vista frontal",
+      "d": "Ancho de 737 mm e inclinación lateral de ±25°.",
+      "img": {
+       "src": "/images/products/acuvision-x1/d-frontal.webp",
+       "w": 660,
+       "h": 1130
+      },
+      "alt": "Plano de la vista frontal"
+     },
+     {
+      "t": "Brazo plegado",
+      "d": "977 mm de longitud y 1672 mm de altura.",
+      "img": {
+       "src": "/images/products/acuvision-x1/d-plegado.webp",
+       "w": 900,
+       "h": 1230
+      },
+      "alt": "Plano del brazo plegado"
+     },
+     {
+      "t": "Vista superior",
+      "d": "Base de 560 × 560 mm y giro de ±180°.",
+      "img": {
+       "src": "/images/products/acuvision-x1/d-superior.webp",
+       "w": 740,
+       "h": 1370
+      },
+      "alt": "Plano de la vista superior"
+     }
+    ]
+   }
+  ]
  }
 ]

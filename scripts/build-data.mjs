@@ -17,7 +17,7 @@ const categories = [
   { slug: 'impresiones-digitales', n: '03', name: 'Impresiones Digitales', short: 'Escáneres', cover: 'helios-500', accent: '#B8A48E',
     blurb: 'Escáneres intraorales Helios, kit de cuerpos de escaneo Orion, impresora 3D SideLab P1 y cápsulas PPS para flujo digital.' },
   { slug: 'optica', n: '04', name: 'Óptica', short: 'Óptica', cover: 'brilliance-48-pro', accent: '#C98B5E',
-    blurb: 'Microscopio Acuvision X, lupas Brilliance y luces quirúrgicas.' },
+    blurb: 'Microscopios Acuvision X y Acuvision X1, lupas Brilliance y luces quirúrgicas.' },
   { slug: 'implantes-cirugia', n: '05', name: 'Sistemas de Implantes y Cirugía', short: 'Implantes y cirugía', cover: 'motorsurg', accent: '#4F6B82',
     blurb: 'Motor de implantes, anestesia computarizada y micromotor eléctrico.' },
   { slug: 'equipos-grandes', n: '06', name: 'Equipos Grandes', short: 'Esterilización', cover: 'e-sanit', accent: '#8FA595',
