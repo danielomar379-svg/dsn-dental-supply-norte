@@ -84,12 +84,12 @@ export function StoryBlockView({ b }: { b: StoryBlock }) {
       <section className={`pd-sec${b.dark ? ' cb-dark' : ''}`} id={b.id} aria-labelledby={`${b.id}-h`}>
         <div className="wrap">
           <Head eyebrow={b.eyebrow} title={b.title} lead={b.lead} id={b.id} />
-          <Stagger className={`st-cards${b.round ? ' round' : ''}`} style={{ ['--cols' as string]: String(b.cols || b.items.length) }}>
+          <Stagger className={`st-cards${b.round ? ' round' : ''}`} style={{ ['--cols' as string]: String(b.cols || b.items.length), ...(b.ratio ? { ['--ratio' as string]: b.ratio } : {}) }}>
             {b.items.map((c) => (
               <article key={c.t}>
                 {c.img && <figure><Pic img={c.img} alt={c.alt || c.t} fit="contain" />{c.tag && <figcaption className="num">{c.tag}</figcaption>}</figure>}
                 <h3>{c.t}</h3>
-                <p>{c.d}</p>
+                {c.d && <p>{c.d}</p>}
               </article>
             ))}
           </Stagger>

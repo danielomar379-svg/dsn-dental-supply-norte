@@ -1292,5 +1292,33 @@
     "w": 918,
     "h": 970,
     "doc": "acuvision-x1"
+  },
+  "e-pex/pantalla": {
+    "pdfPage": null,
+    "box": null,
+    "w": 840,
+    "h": 1120,
+    "doc": "propia"
+  },
+  "e-pex/conexion": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1050,
+    "h": 1350,
+    "doc": "propia"
+  },
+  "findpex/pantalla-asw": {
+    "pdfPage": null,
+    "box": null,
+    "w": 980,
+    "h": 815,
+    "doc": "propia"
+  },
+  "findpex/interfaz": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1020,
+    "h": 1050,
+    "doc": "propia"
   }
 }

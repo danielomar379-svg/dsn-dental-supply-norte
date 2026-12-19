@@ -10,7 +10,7 @@
    4
   ],
   "folios": "01–02",
-  "summary": "Localizador de ápice con tecnología de Onda Senoidal Adaptativa (ASW), pantalla TFT a color de 3.5 pulgadas y tres niveles de sensibilidad ajustables.",
+  "summary": "Localizador de ápice que combina la onda senoidal adaptativa (ASW), exclusiva de Eighteeth, con multifrecuencia de última generación y un chip de IA de alta velocidad. Pantalla TFT IPS a color de 3.5\" y tres niveles de sensibilidad.",
   "highlights": [
    "Tecnología ASW + multifrecuencia",
    "Pantalla TFT IPS de 3.5\"",
@@ -57,8 +57,8 @@
   ],
   "specs": [
    [
-    "Dimensiones",
-    "156 mm × 106 mm × 114 mm (empaquetado)"
+    "Dimensiones del empaque",
+    "156 × 106 × 114 mm"
    ],
    [
     "Peso",
@@ -66,30 +66,34 @@
    ],
    [
     "Pantalla",
-    "Pantalla de 3.5\" color TFT"
+    "TFT a color de 3.5\" · IPS"
    ],
    [
     "Batería",
-    "Batería de litio de 800 mAh (3.7 V)"
+    "Iones de litio · 3.7 V / 800 mAh"
    ],
    [
-    "Adaptador",
-    "Entrada: CA 100-240 V, 50 Hz/60 Hz, 0.2 A · Salida: DC 5 V/1 A"
+    "Entrada del adaptador",
+    "100–240 V CA · 50/60 Hz · 0.2 A"
+   ],
+   [
+    "Salida del adaptador",
+    "5 V CC / 1 A"
    ],
    [
     "Frecuencia",
-    "50 Hz/60 Hz, ±10%"
+    "50/60 Hz ±10 %"
    ],
    [
-    "Clasificación de potencia",
-    "0.2 A máx."
+    "Corriente máxima",
+    "0.2 A"
    ],
    [
-    "Protección contra líquido",
+    "Grado de protección",
     "IPX0"
    ],
    [
-    "Clase de seguridad eléctrica",
+    "Seguridad eléctrica",
     "Clase II"
    ]
   ],
@@ -102,6 +106,179 @@
   ],
   "notes": [
    "Las dimensiones corresponden al producto empaquetado."
+  ],
+  "story": [
+   {
+    "type": "split",
+    "id": "precision",
+    "nav": "Precisión",
+    "dark": true,
+    "eyebrow": "Localizador de ápice",
+    "title": "Más precisión, menos interferencias",
+    "lead": "FindPex combina la tecnología de onda senoidal adaptativa (ASW), exclusiva de Eighteeth, con un sistema multifrecuencia de última generación.",
+    "items": [
+     {
+      "t": "Chip de inteligencia artificial",
+      "d": "Su chip de alta velocidad responde en tiempo real y se adapta a las condiciones de cada conducto radicular."
+     },
+     {
+      "t": "Onda senoidal adaptativa (ASW)",
+      "d": "Frente a la onda cuadrada tradicional, la tecnología ASW estabiliza la medición y ayuda a evitar saltos en las lecturas, incluso en conductos complejos."
+     },
+     {
+      "t": "Tres niveles de sensibilidad",
+      "d": "Ajusta la sensibilidad de la medición según tus preferencias: baja, media o alta."
+     }
+    ],
+    "img": {
+     "src": "/images/products/findpex/pantalla-asw.webp",
+     "w": 980,
+     "h": 815
+    },
+    "alt": "Localizador de ápice FindPex con la pantalla encendida"
+   },
+   {
+    "type": "cards",
+    "id": "onda",
+    "nav": "Tecnología ASW",
+    "cols": 2,
+    "ratio": "auto",
+    "eyebrow": "Tecnología ASW",
+    "title": "Onda cuadrada tradicional y onda senoidal adaptativa",
+    "items": [
+     {
+      "t": "Onda senoidal adaptativa",
+      "d": "La tecnología ASW estabiliza la medición y ayuda a evitar saltos en las lecturas, incluso en conductos complejos.",
+      "img": {
+       "src": "/images/products/findpex/ondas.webp",
+       "w": 1800,
+       "h": 354
+      },
+      "alt": "Comparación entre la onda cuadrada tradicional y la onda senoidal adaptativa"
+     },
+     {
+      "t": "Tres niveles de sensibilidad",
+      "d": "Ajusta la sensibilidad de la medición según tus preferencias.",
+      "img": {
+       "src": "/images/products/findpex/sensibilidad.webp",
+       "w": 1340,
+       "h": 130
+      },
+      "alt": "Niveles de sensibilidad baja, media y alta"
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "id": "interfaz",
+    "nav": "Interfaz",
+    "flip": true,
+    "photo": true,
+    "eyebrow": "Interfaz",
+    "title": "Una pantalla a tu medida",
+    "items": [
+     {
+      "t": "Imagen y sonido",
+      "d": "Elige el fondo claro u oscuro, personaliza las señales sonoras y ajusta el volumen y el idioma."
+     },
+     {
+      "t": "Brillo regulable",
+      "d": "Adapta la pantalla a la luz del consultorio y reduce el consumo de energía."
+     },
+     {
+      "t": "Temporizadores",
+      "d": "Define cuándo se apaga el equipo y cuándo vuelve automáticamente a la pantalla de inicio."
+     }
+    ],
+    "img": {
+     "src": "/images/products/findpex/interfaz.webp",
+     "w": 1020,
+     "h": 1050
+    },
+    "alt": "FindPex separado de su base, con la pantalla a color"
+   },
+   {
+    "type": "cards",
+    "id": "temas",
+    "nav": "Temas",
+    "cols": 4,
+    "ratio": "auto",
+    "eyebrow": "Interfaz",
+    "title": "Tema claro y tema oscuro",
+    "items": [
+     {
+      "t": "Tema claro",
+      "img": {
+       "src": "/images/products/findpex/tema-claro.webp",
+       "w": 648,
+       "h": 448
+      },
+      "alt": "Pantalla del FindPex con tema claro"
+     },
+     {
+      "t": "Tema oscuro",
+      "img": {
+       "src": "/images/products/findpex/tema-oscuro.webp",
+       "w": 648,
+       "h": 448
+      },
+      "alt": "Pantalla del FindPex con tema oscuro"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "id": "lima",
+    "nav": "Lima en tiempo real",
+    "cols": 1,
+    "ratio": "auto",
+    "dark": true,
+    "eyebrow": "Interfaz",
+    "title": "Posición de la lima en tiempo real",
+    "lead": "Fuera de la boca, el equipo indica «Conectado». Dentro de la boca, muestra una lectura numérica y el avance de la lima en el conducto.",
+    "items": [
+     {
+      "t": "Avance de la lima en el conducto",
+      "img": {
+       "src": "/images/products/findpex/lima.webp",
+       "w": 1800,
+       "h": 249
+      },
+      "alt": "Secuencia de pantallas con el avance de la lima hacia el ápice"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "id": "pantalla-ips",
+    "nav": "Pantalla y accesorios",
+    "cols": 2,
+    "ratio": "auto",
+    "eyebrow": "Pantalla y accesorios",
+    "title": "Pantalla IPS y accesorios duraderos",
+    "items": [
+     {
+      "t": "Pantalla TFT a color de 3.5\"",
+      "d": "La tecnología IPS ofrece una visión clara desde distintos ángulos. Incluye botones táctiles mejorados. Comparación a 60° desde arriba, abajo y ambos lados.",
+      "img": {
+       "src": "/images/products/findpex/ips.webp",
+       "w": 1674,
+       "h": 528
+      },
+      "alt": "Comparación de la pantalla IPS con una convencional vista a 60 grados"
+     },
+     {
+      "t": "Accesorios duraderos",
+      "d": "Gancho labial de acero inoxidable 316L y pinza para lima con recubrimiento de sílice biomimética.",
+      "img": {
+       "src": "/images/products/findpex/accesorios.webp",
+       "w": 1674,
+       "h": 456
+      },
+      "alt": "Cables de medición, gancho labial, pinza para lima y adaptador de corriente"
+     }
+    ]
+   }
   ]
  },
  {
@@ -115,7 +292,7 @@
    5
   ],
   "folios": "03–04",
-  "summary": "Localizador de ápice multifrecuencia con pantalla LCD de 3.5\", calibración automática y función de conexión con el motor de endodoncia.",
+  "summary": "Localizador de ápice multifrecuencia con pantalla LCD de 3.5\", batería de litio de 1500 mAh, calibración automática y función de conexión con el motor de endodoncia E-CONNECT.",
   "highlights": [
    "Función de conexión con endomotor",
    "Pantalla LCD de 3.5\"",
@@ -163,16 +340,91 @@
     "LCD de 3.5\""
    ],
    [
+    "Batería",
+    "Litio, 1500 mAh"
+   ],
+   [
     "Calibración",
     "Automática"
    ],
    [
     "Función de conexión",
     "Arranque y parada automáticos · Retroceso apical · Ralentización apical"
+   ],
+   [
+    "Diseño",
+    "Compacto y estable"
    ]
   ],
   "related": [
    "e-connect"
+  ],
+  "story": [
+   {
+    "type": "split",
+    "id": "localizador",
+    "nav": "Localizador",
+    "dark": true,
+    "eyebrow": "Endodoncia",
+    "title": "Localizador de ápice",
+    "facts": [
+     {
+      "v": "3.5\"",
+      "l": "Pantalla LCD"
+     },
+     {
+      "v": "1500 mAh",
+      "l": "Batería de litio"
+     }
+    ],
+    "lead": "La tecnología multifrecuencia avanzada permite medir con alta precisión en conductos radiculares húmedos y secos.",
+    "items": [
+     {
+      "t": "Calibración automática"
+     },
+     {
+      "t": "Diseño compacto y estable"
+     }
+    ],
+    "img": {
+     "src": "/images/products/e-pex/pantalla.webp",
+     "w": 840,
+     "h": 1120
+    },
+    "alt": "Localizador de ápice E-PEX con la pantalla LCD encendida en el ápice",
+    "dense": true
+   },
+   {
+    "type": "split",
+    "id": "conexion",
+    "nav": "Conexión",
+    "flip": true,
+    "photo": true,
+    "eyebrow": "Función de conexión",
+    "title": "E-CONNECT + E-PEX",
+    "lead": "El motor de endodoncia se conecta por cable al localizador de ápice para coordinar la medición y el movimiento de la lima. Cuatro funciones automáticas:",
+    "items": [
+     {
+      "t": "Inicio y parada automáticos"
+     },
+     {
+      "t": "Reducción del torque apical"
+     },
+     {
+      "t": "Inversión del giro apical"
+     },
+     {
+      "t": "Disminución de la velocidad apical"
+     }
+    ],
+    "dense": true,
+    "img": {
+     "src": "/images/products/e-pex/conexion.webp",
+     "w": 1050,
+     "h": 1350
+    },
+    "alt": "Motor E-CONNECT conectado por cable al localizador E-PEX"
+   }
   ]
  },
  {
