@@ -1242,3 +1242,50 @@ html { scroll-padding-top: calc(var(--header-h) + 64px); scroll-behavior: smooth
 
 .st-cards[style*='--ratio'] figure .cb-pic img { padding: 0; object-fit: cover; }
 .st-media .cb-pic.st-wave { background: #fff; border: 1px solid var(--line); }
+/* story table */
+.st-tbl-wrap.with-side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.st-tbl-side h3 { font-size: clamp(1.3rem, 2.2vw, 1.7rem); margin-bottom: 8px; }
+.st-tbl-side .st-tbl-img { margin: 18px 0; background: #dbe7f3; border-radius: 14px; }
+.st-steps-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.st-steps-list li { display: grid; grid-template-columns: 32px 1fr; gap: 12px; align-items: start; color: var(--ink); }
+.st-steps-list .num { width: 28px; height: 28px; border-radius: 50%; background: #0b7d6d; color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 0.85rem; }
+.st-tbl { border-radius: var(--r-lg); padding: clamp(20px, 3vw, 34px); color: #fff; background: linear-gradient(160deg, #0a2a40, #061a30); box-shadow: var(--shadow-lift); }
+.st-tbl h3 { font-size: clamp(1.3rem, 2.2vw, 1.8rem); color: #fff; }
+.st-tbl > p { color: rgba(255,255,255,0.8); margin: 8px 0 14px; }
+.st-tbl-scroll { overflow-x: auto; }
+.st-tbl table { width: 100%; border-collapse: collapse; min-width: 420px; }
+.st-tbl th, .st-tbl td { text-align: left; padding: 14px 12px 14px 0; border-bottom: 1px solid rgba(255,255,255,0.14); vertical-align: top; font-variant-numeric: tabular-nums; white-space: pre-line; }
+.st-tbl thead th { font-family: var(--f-display); font-size: 0.95rem; color: #bfe9f0; white-space: pre-line; }
+.st-tbl tbody th { font-weight: 700; }
+.st-tbl tr.low td, .st-tbl tr.low th { color: #6ff0a0; }
+.st-tbl tr.high td, .st-tbl tr.high th { color: #ff8a8a; }
+.st-tbl-note { font-size: 0.85rem; color: rgba(255,255,255,0.7); margin-top: 12px; }
+.st-tbl-foot { margin-top: 14px; color: #0b7d6d; font-weight: 600; }
+@media (max-width: 1080px) { .st-tbl-wrap.with-side { grid-template-columns: 1fr; } }
+
+/* story: table */
+.st-tbl-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.st-tbl-side h3 { font-size: clamp(1.3rem, 2.2vw, 1.7rem); margin-bottom: 8px; }
+.st-tbl-side .cb-pic { margin: 18px 0; background: #dbe8f3; }
+.st-steps-ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.st-steps-ol li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; color: var(--ink); }
+.st-steps-ol .num { width: 30px; height: 30px; border-radius: 50%; background: #0b6e66; color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 0.9rem; }
+.st-tbl { border-radius: var(--r-lg); padding: clamp(22px, 3vw, 34px); color: #fff; background: linear-gradient(160deg, #0b2a40, #061a30); box-shadow: var(--shadow-lift); }
+.st-tbl h3 { color: #fff; font-size: clamp(1.3rem, 2.2vw, 1.7rem); margin-bottom: 8px; }
+.st-tbl > p { color: rgba(255,255,255,0.8); }
+.st-tbl-scroll { overflow-x: auto; margin-top: 16px; }
+.st-tbl table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.st-tbl th, .st-tbl td { text-align: left; padding: 14px 10px; border-bottom: 1px solid rgba(255,255,255,0.14); vertical-align: top; white-space: pre-line; }
+.st-tbl thead th { font-family: var(--f-display); color: #cfe9ff; font-weight: 700; white-space: pre-line; }
+.st-tbl tbody th { font-weight: 700; color: #fff; }
+.st-tbl tr.lo th, .st-tbl tr.lo td { color: #5ee6a8; }
+.st-tbl tr.hi th, .st-tbl tr.hi td { color: #ff8c84; }
+.st-tbl-note { margin-top: 12px; font-size: 0.85rem; color: rgba(255,255,255,0.7); }
+.st-tbl-foot { margin-top: 16px; color: #0b7d6d; font-weight: 600; }
+@media (max-width: 1080px) { .st-tbl-wrap { grid-template-columns: 1fr; } }
+.cbh-flip { background: radial-gradient(900px 600px at 22% 40%, #0d4655 0, transparent 62%), #041222; border-top: 1px solid rgba(255,255,255,0.06); }
+.cbh-flip .cbh-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); }
+.cbh-flip .cbh-pic { aspect-ratio: 1100 / 1160; }
+.cbh .cb-times dd i { font-size: 0.5em; margin-left: 4px; }
+@media (max-width: 1080px) { .cbh-flip .cbh-pic { order: 2; } }
+.stage-tabs, .stage-tabs[role] { grid-template-columns: repeat(7, minmax(0, 1fr)); }

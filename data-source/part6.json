@@ -897,5 +897,257 @@
     ]
    }
   ]
+ },
+ {
+  "id": "nanomotor",
+  "name": "NanoMotor",
+  "aliases": [
+   "Nano Motor",
+   "motor de endodoncia",
+   "endomotor",
+   "motor inalámbrico",
+   "sin escobillas",
+   "E-SAM",
+   "E-CAS",
+   "E-CAP"
+  ],
+  "category": "endodoncia-restauracion",
+  "subcategory": "Motores de endodoncia",
+  "kind": "equipo",
+  "tagline": "Motor de endodoncia sin escobillas",
+  "pdf": [],
+  "folios": "",
+  "doc": {
+   "id": "nanomotor",
+   "title": "Información NanoMotor",
+   "href": "/documentos/nanomotor.pdf",
+   "pages": 4
+  },
+  "featured": true,
+  "summary": "Motor de endodoncia sin escobillas: una pieza de mano ligera y ergonómica que combina velocidad y torque con menos vibración en el movimiento reciprocante. 95 g con contraángulo, hasta 3000 rpm y 5.0 N·cm, modos TCA y ARC, y conexión con los localizadores FindPex o E-PEX.",
+  "highlights": [
+   "95 g con contraángulo",
+   "Hasta 3000 rpm · 5.0 N·cm",
+   "Modos TCA y ARC"
+  ],
+  "technologies": [],
+  "features": [],
+  "specGroups": [
+   {
+    "title": "Parámetros del motor",
+    "rows": [
+     [
+      "Dimensiones",
+      "193 × 20 mm"
+     ],
+     [
+      "Velocidad general",
+      "10–3000 rpm"
+     ],
+     [
+      "Torque",
+      "0.5–5.0 N·cm"
+     ],
+     [
+      "Memorias",
+      "9 programas (M1–M9)"
+     ],
+     [
+      "Velocidad M1–M9",
+      "50–3000 rpm"
+     ],
+     [
+      "Velocidad TCA",
+      "10, 20 o 40 rpm"
+     ],
+     [
+      "Velocidad ARC",
+      "100–400 rpm"
+     ],
+     [
+      "ARC · Giro horario",
+      "20°–400°"
+     ],
+     [
+      "ARC · Giro antihorario",
+      "120°–400°"
+     ],
+     [
+      "REC · Ambos sentidos",
+      "20°–400°"
+     ],
+     [
+      "Modos de operación",
+      "TCA, ARC, ATC, REC, FWD y REV"
+     ]
+    ]
+   },
+   {
+    "title": "Contraángulos",
+    "rows": [
+     [
+      "E-SAM 6:1 (incluido)",
+      "Cabezal Ø 8 × 9.9 mm, giro libre de 360°"
+     ],
+     [
+      "E-CAS 1:1 (opcional)",
+      "Irrigación sónica y sellador · 50–300 Hz · 15–90 s · 20 puntas"
+     ],
+     [
+      "E-CAP 1:1 (opcional)",
+      "Pulido · Cabezal Ø 8.5 × 10.2 mm · 300–18 000 rpm · FWD/REV"
+     ]
+    ]
+   }
+  ],
+  "included": [
+   "1 × Pieza de mano del motor",
+   "1 × Base de la pieza de mano",
+   "1 × Boquilla de pulverización",
+   "1 × Contraángulo E-SAM 6:1",
+   "1 × Funda aislante",
+   "1 × Adaptador"
+  ],
+  "notes": [
+   "La información de esta ficha proviene de la presentación del NanoMotor de 4 láminas (Información NanoMotor).",
+   "Los contraángulos E-CAS 1:1 y E-CAP 1:1 se venden por separado.",
+   "Para medir con FindPex o E-PEX se necesita el cable de medición correspondiente a cada modelo."
+  ],
+  "related": [
+   "findpex",
+   "e-pex",
+   "e-connect"
+  ],
+  "story": [
+   {
+    "type": "stats",
+    "id": "claves",
+    "nav": "Claves",
+    "items": [
+     {
+      "v": "95 g",
+      "l": "Con contraángulo"
+     },
+     {
+      "v": "3000 rpm",
+      "l": "Velocidad máxima"
+     },
+     {
+      "v": "5.0 N·cm",
+      "l": "Torque máximo"
+     }
+    ]
+   },
+   {
+    "type": "table",
+    "id": "modos",
+    "nav": "Modos TCA y ARC",
+    "eyebrow": "Modos de trabajo",
+    "title": "Control táctil y movimiento adaptativo",
+    "side": {
+     "title": "Activación por control táctil · TCA",
+     "d": "El modo TCA combina la exploración manual con el avance motorizado de la lima. Facilita la preparación de conductos curvos o complejos y permite sortear escalones.",
+     "img": {
+      "src": "/images/products/nanomotor/tca.webp",
+      "w": 1876,
+      "h": 474
+     },
+     "alt": "Secuencia de 5 pasos del modo TCA",
+     "items": [
+      "Guíate por el tacto e introduce la lima precurvada hasta la máxima profundidad accesible.",
+      "Activa el modo TCA y selecciona 10, 20 o 40 rpm.",
+      "Acopla la lima al motor en reposo o en movimiento para avanzar hacia el ápice. Alinea la marca amarilla con la muesca plana del vástago.",
+      "Si notas resistencia, retira la lima de inmediato y límpiala.",
+      "Repite la inserción y la limpieza hasta que la lima alcance la longitud de trabajo sin girar."
+     ]
+    },
+    "tableTitle": "Reciprocación adaptativa · ARC: indicadores de color",
+    "tableLead": "El torque medido en tiempo real regula el ángulo de giro inverso: a menor resistencia, mayor ángulo de corte y viceversa. La pantalla compara la velocidad, el torque y los ángulos con los ajustes originales de la lima.",
+    "head": [
+     "Ajuste",
+     "E-FLEX GOLD\nRotatoria",
+     "E-FLEX REC\nReciprocante"
+    ],
+    "rows": [
+     {
+      "cells": [
+       "Original",
+       "300 rpm\n3.0 N·cm",
+       "300 rpm · 4.0 N·cm\n30° / 150°"
+      ]
+     },
+     {
+      "tone": "lo",
+      "cells": [
+       "Inferior",
+       "250 rpm\n2.5 N·cm",
+       "250 rpm · 3.5 N·cm\n25° / 145°"
+      ]
+     },
+     {
+      "tone": "hi",
+      "cells": [
+       "Superior",
+       "350 rpm\n3.5 N·cm",
+       "350 rpm · 4.5 N·cm\n35° / 155°"
+      ]
+     }
+    ],
+    "note": "Ejemplos REC en sentido horario / antihorario.",
+    "foot": "Compatible con los principales sistemas de limas rotatorias."
+   },
+   {
+    "type": "split",
+    "id": "contraangulo",
+    "nav": "Contraángulo",
+    "eyebrow": "Ficha técnica",
+    "title": "Contraángulo E-SAM 6:1",
+    "lead": "Cabezal miniatura de Ø 8 × 9.9 mm con giro libre de 360°. La pieza de mano mide 193 × 20 mm.",
+    "items": [
+     {
+      "t": "Medición y preparación simultáneas",
+      "d": "Conecta el NanoMotor a un localizador de ápice FindPex o E-PEX de Eighteeth. Cada modelo requiere su cable de medición correspondiente."
+     }
+    ],
+    "img": {
+     "src": "/images/products/nanomotor/esam.webp",
+     "w": 1876,
+     "h": 496
+    },
+    "alt": "Plano del NanoMotor con contraángulo, 193 mm de largo y 20 mm de diámetro"
+   },
+   {
+    "type": "cards",
+    "id": "opcionales",
+    "nav": "Contraángulos opcionales",
+    "cols": 2,
+    "ratio": "3 / 2",
+    "eyebrow": "Accesorios",
+    "title": "Contraángulos opcionales",
+    "lead": "Los dos contraángulos se venden por separado.",
+    "items": [
+     {
+      "t": "E-CAS 1:1 · Irrigación sónica y sellador",
+      "d": "Incluye 20 puntas esterilizables de grado médico. Irrigación sónica: la vibración renueva el líquido y ayuda a retirar residuos y barrillo dentinario; las puntas flexibles de polímero se adaptan al conducto y ayudan a evitar escalones. Aplicación de sellador: ayuda a eliminar el bloqueo de vapor apical, facilita la entrada del sellador y favorece una obturación más densa y con menos espacios vacíos. Ambos modos: 50–300 Hz, 15–90 s.",
+      "img": {
+       "src": "/images/products/nanomotor/e-cas.webp",
+       "w": 900,
+       "h": 600
+      },
+      "alt": "Contraángulo E-CAS 1:1 con punta de irrigación"
+     },
+     {
+      "t": "E-CAP 1:1 · Pulido dental",
+      "d": "Cabezal de Ø 8.5 × 10.2 mm. El diseño inalámbrico permite un pulido estable y facilita el manejo. Es compatible con las principales copas de pulido con vástago metálico. Selecciona giro hacia adelante (FWD) o en reversa (REV). Velocidad de pulido: 300–18 000 rpm.",
+      "img": {
+       "src": "/images/products/nanomotor/e-cap.webp",
+       "w": 900,
+       "h": 600
+      },
+      "alt": "Contraángulo E-CAP 1:1 para pulido"
+     }
+    ]
+   }
+  ]
  }
 ]

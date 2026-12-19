@@ -30,7 +30,7 @@ export function StoryBlockView({ b }: { b: StoryBlock }) {
         <div className="wrap">
           <Stagger className="st-stats">
             {b.items.map((s) => (
-              <div key={s.l}><b className="num">{s.v}</b><h3>{s.l}</h3><p>{s.d}</p></div>
+              <div key={s.l}><b className="num">{s.v}</b><h3>{s.l}</h3>{s.d && <p>{s.d}</p>}</div>
             ))}
           </Stagger>
         </div>
@@ -93,6 +93,39 @@ export function StoryBlockView({ b }: { b: StoryBlock }) {
               </article>
             ))}
           </Stagger>
+        </div>
+      </section>
+    );
+  }
+  if (b.type === 'table') {
+    return (
+      <section className={`pd-sec${b.dark ? ' cb-dark' : ''}`} id={b.id} aria-labelledby={`${b.id}-h`}>
+        <div className="wrap">
+          <Head eyebrow={b.eyebrow} title={b.title} lead={b.lead} id={b.id} />
+          <div className="st-tbl-wrap">
+            {b.side && (
+              <div className="st-tbl-side">
+                <h3>{b.side.title}</h3>
+                <p className="st-lead">{b.side.d}</p>
+                {b.side.img && <Pic img={b.side.img} alt={b.side.alt || b.side.title} />}
+                <ol className="st-steps-ol">{b.side.items.map((t, i) => <li key={t}><span className="num">{i + 1}</span>{t}</li>)}</ol>
+              </div>
+            )}
+            <div>
+              <div className="st-tbl">
+                <h3>{b.tableTitle}</h3>
+                {b.tableLead && <p>{b.tableLead}</p>}
+                <div className="st-tbl-scroll">
+                  <table>
+                    <thead><tr>{b.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
+                    <tbody>{b.rows.map((r) => <tr key={r.cells[0]} className={r.tone || ''}>{r.cells.map((c, i) => i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i}>{c}</td>)}</tr>)}</tbody>
+                  </table>
+                </div>
+                {b.note && <p className="st-tbl-note">{b.note}</p>}
+              </div>
+              {b.foot && <p className="st-tbl-foot">{b.foot}</p>}
+            </div>
+          </div>
         </div>
       </section>
     );

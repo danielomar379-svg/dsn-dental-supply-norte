@@ -1341,5 +1341,40 @@
     "w": 1251,
     "h": 884,
     "doc": "propia"
+  },
+  "nanomotor/main": {
+    "pdfPage": 1,
+    "box": null,
+    "w": 1100,
+    "h": 1160,
+    "doc": "nanomotor"
+  },
+  "nanomotor/tca": {
+    "pdfPage": 2,
+    "box": null,
+    "w": 1876,
+    "h": 474,
+    "doc": "nanomotor"
+  },
+  "nanomotor/esam": {
+    "pdfPage": 3,
+    "box": null,
+    "w": 1876,
+    "h": 496,
+    "doc": "nanomotor"
+  },
+  "nanomotor/e-cas": {
+    "pdfPage": 4,
+    "box": null,
+    "w": 900,
+    "h": 600,
+    "doc": "nanomotor"
+  },
+  "nanomotor/e-cap": {
+    "pdfPage": 4,
+    "box": null,
+    "w": 900,
+    "h": 600,
+    "doc": "nanomotor"
   }
 }
