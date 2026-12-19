@@ -1376,5 +1376,54 @@
     "w": 900,
     "h": 600,
     "doc": "nanomotor"
+  },
+  "e-value-e/motor": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1080,
+    "h": 1200,
+    "doc": "propia"
+  },
+  "e-value-e/manejo": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1080,
+    "h": 1350,
+    "doc": "propia"
+  },
+  "e-xtreme/motor": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1040,
+    "h": 1280,
+    "doc": "propia"
+  },
+  "e-xtreme/cabezal": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1080,
+    "h": 1350,
+    "doc": "propia"
+  },
+  "e-xtreme/mano": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1080,
+    "h": 1350,
+    "doc": "propia"
+  },
+  "e-xtreme/ruido": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1220,
+    "h": 1350,
+    "doc": "propia"
+  },
+  "e-xtreme/base": {
+    "pdfPage": null,
+    "box": null,
+    "w": 960,
+    "h": 960,
+    "doc": "propia"
   }
 }

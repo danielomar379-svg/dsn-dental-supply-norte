@@ -653,7 +653,7 @@
    8
   ],
   "folios": "09–10",
-  "summary": "Motor de endodoncia inalámbrico de 99 g con contra-ángulo en miniatura y rotación de 360°. Más pequeño, más ligero y más silencioso.",
+  "summary": "Motor de endodoncia de 99 g, más compacto, más ligero y más silencioso. Contraángulo E-CAN Mini con cabezal de 10 × 5.5 mm y giro de 360°, cinco combinaciones de ángulos reciprocantes y biblioteca de limas integrada.",
   "highlights": [
    "99 g",
    "Contra-ángulo en miniatura",
@@ -691,21 +691,195 @@
     "99 g"
    ],
    [
-    "Alcance del torque",
-    "0.5 N.cm – 4.0 N.cm"
+    "Torque",
+    "0.5–4.0 N·cm"
    ],
    [
-    "Fuente de alimentación",
-    "100 V – 240 V"
+    "Alimentación",
+    "100–240 V"
    ],
    [
     "Frecuencia",
-    "50 Hz / 60 Hz"
+    "50 / 60 Hz"
    ],
    [
     "Salida",
-    "DC 5 V / 1 A"
+    "5 V CC / 1 A"
+   ],
+   [
+    "Contraángulo",
+    "E-CAN Mini · cabezal 10 × 5.5 mm · giro de 360°"
+   ],
+   [
+    "Movimiento reciprocante",
+    "30°/150°, 150°/30°, 180°/30°, 210°/30° y 250°/30°"
+   ],
+   [
+    "Biblioteca de limas",
+    "Integrada"
    ]
+  ],
+  "story": [
+   {
+    "type": "split",
+    "id": "motor",
+    "nav": "Motor",
+    "dark": true,
+    "eyebrow": "Endodoncia",
+    "title": "Motor de endodoncia",
+    "facts": [
+     {
+      "v": "99 g",
+      "l": "Peso"
+     },
+     {
+      "v": "360°",
+      "l": "Giro del contraángulo"
+     }
+    ],
+    "lead": "Más compacto, más ligero y más silencioso.",
+    "items": [],
+    "img": {
+     "src": "/images/products/e-xtreme/motor.webp",
+     "w": 1040,
+     "h": 1280
+    },
+    "alt": "Motor de endodoncia E-xtreme de pie junto a su base"
+   },
+   {
+    "type": "split",
+    "id": "contraangulo",
+    "nav": "Contraángulo",
+    "flip": true,
+    "photo": true,
+    "eyebrow": "Contraángulo",
+    "title": "Contraángulo E-CAN Mini",
+    "facts": [
+     {
+      "v": "10 × 5.5 mm",
+      "l": "Medidas del cabezal"
+     }
+    ],
+    "lead": "El cabezal miniatura y el cuello delgado mejoran la visibilidad y facilitan el acceso a los dientes posteriores. El contraángulo gira 360°.",
+    "items": [],
+    "img": {
+     "src": "/images/products/e-xtreme/cabezal.webp",
+     "w": 1080,
+     "h": 1350
+    },
+    "alt": "Cabezal del contraángulo E-CAN Mini"
+   },
+   {
+    "type": "cards",
+    "id": "cabezal",
+    "nav": "Cabezal",
+    "cols": 3,
+    "ratio": "auto",
+    "eyebrow": "Contraángulo",
+    "title": "E-CAN Mini frente a un cabezal convencional",
+    "items": [
+     {
+      "t": "E-CAN Mini",
+      "img": {
+       "src": "/images/products/e-xtreme/ecan.webp",
+       "w": 292,
+       "h": 292
+      },
+      "alt": "Acceso a dientes posteriores con el cabezal E-CAN Mini"
+     },
+     {
+      "t": "Convencional",
+      "img": {
+       "src": "/images/products/e-xtreme/convencional.webp",
+       "w": 292,
+       "h": 292
+      },
+      "alt": "Acceso a dientes posteriores con un cabezal convencional"
+     },
+     {
+      "t": "Medidas del cabezal: 10 × 5.5 mm",
+      "img": {
+       "src": "/images/products/e-xtreme/medidas.webp",
+       "w": 944,
+       "h": 564
+      },
+      "alt": "Cabezal con cotas de 10 mm y 5.5 mm"
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "id": "peso",
+    "nav": "Ergonomía",
+    "photo": true,
+    "eyebrow": "Ergonomía",
+    "title": "Ligero en la mano",
+    "facts": [
+     {
+      "v": "99 g",
+      "l": "Menos de 100 gramos"
+     }
+    ],
+    "lead": "Su bajo peso ayuda a reducir la fatiga de la mano durante el tratamiento. El diseño delgado y compacto facilita el agarre y la libertad de movimiento.",
+    "items": [],
+    "img": {
+     "src": "/images/products/e-xtreme/mano.webp",
+     "w": 1080,
+     "h": 1350
+    },
+    "alt": "E-xtreme sostenido con guante"
+   },
+   {
+    "type": "split",
+    "id": "ruido",
+    "nav": "Motor silencioso",
+    "dark": true,
+    "flip": true,
+    "photo": true,
+    "eyebrow": "Motor",
+    "title": "Menos ruido en la consulta",
+    "lead": "Eighteeth diseñó el motor del E-xtreme para reducir el ruido desde el interior de la pieza de mano y crear un entorno más tranquilo durante el tratamiento.",
+    "items": [],
+    "img": {
+     "src": "/images/products/e-xtreme/ruido.webp",
+     "w": 1220,
+     "h": 1350
+    },
+    "alt": "E-xtreme sobre su base con una onda de sonido"
+   },
+   {
+    "type": "split",
+    "id": "reciprocante",
+    "nav": "Reciprocante",
+    "eyebrow": "Ficha técnica",
+    "title": "Movimiento reciprocante",
+    "lead": "Cinco combinaciones de ángulos:",
+    "dense": true,
+    "items": [
+     {
+      "t": "30° / 150°"
+     },
+     {
+      "t": "150° / 30°"
+     },
+     {
+      "t": "180° / 30°"
+     },
+     {
+      "t": "210° / 30°"
+     },
+     {
+      "t": "250° / 30°"
+     }
+    ],
+    "note": "Biblioteca de limas integrada.",
+    "img": {
+     "src": "/images/products/e-xtreme/base.webp",
+     "w": 960,
+     "h": 960
+    },
+    "alt": "E-xtreme sobre su base de carga"
+   }
   ]
  },
  {
@@ -1031,7 +1205,7 @@
    13
   ],
   "folios": "19–20",
-  "summary": "Endomotor con modos REC y ATC ajustables, 10 memorias, sistema de limas incorporado y botón impermeable.",
+  "summary": "Motor de endodoncia inalámbrico: ajusta por separado los ángulos de giro en modo REC y controla la velocidad, el torque y el ángulo en modo ATC. Calibración de torque, 10 memorias, biblioteca de limas integrada y pantalla OLED reversible para diestros y zurdos.",
   "highlights": [
    "0.5–5.0 N cm",
    "REC ajustable de forma independiente",
@@ -1069,25 +1243,177 @@
   ],
   "specs": [
    [
-    "Rango de velocidad de rotación",
+    "Velocidad de rotación",
     "120–1000 rpm"
    ],
    [
-    "Rango de torque",
-    "0.5–5.0 N cm"
+    "Torque",
+    "0.5–5.0 N·cm"
    ],
    [
-    "Programas de memoria",
-    "10 (M1 a M10)"
+    "Memorias",
+    "10 programas (M1–M10)"
    ],
    [
-    "Capacidad de batería",
-    "1400 mAh"
+    "Capacidad de la batería",
+    "1400 mAh (litio)"
    ],
    [
-    "Ángulo REC",
-    "Fwd 30°–370° · Rev 30°–370°"
+    "Ángulos REC",
+    "FWD 30°–370° · REV 30°–370° (suma mayor de 120°)"
+   ],
+   [
+    "Modos",
+    "FWD, REV, REC y ATC"
+   ],
+   [
+    "Contraángulo",
+    "Una sola pieza, relación 1:1, giro de 360°"
+   ],
+   [
+    "Pantalla",
+    "OLED reversible"
    ]
+  ],
+  "story": [
+   {
+    "type": "split",
+    "id": "motor",
+    "nav": "Motor",
+    "dark": true,
+    "eyebrow": "Endodoncia",
+    "title": "Motor de endodoncia",
+    "lead": "Ajusta por separado los ángulos de giro en modo REC y controla la velocidad, el torque y el ángulo en modo ATC.",
+    "items": [
+     {
+      "t": "Calibración de torque",
+      "d": "Permite aplicar con precisión el torque seleccionado."
+     },
+     {
+      "t": "10 memorias personalizables",
+      "d": "Guarda tus ajustes para cada etapa del tratamiento."
+     },
+     {
+      "t": "Biblioteca de limas integrada",
+      "d": "Cambia entre los sistemas de limas más habituales sin memorizar los valores de velocidad y torque."
+     }
+    ],
+    "img": {
+     "src": "/images/products/e-value-e/motor.webp",
+     "w": 1080,
+     "h": 1200
+    },
+    "alt": "Motor de endodoncia E-value E con lima"
+   },
+   {
+    "type": "split",
+    "id": "manejo",
+    "nav": "Diseño y manejo",
+    "flip": true,
+    "photo": true,
+    "eyebrow": "Diseño y manejo",
+    "title": "Para diestros y zurdos",
+    "items": [
+     {
+      "t": "Contraángulo de una sola pieza",
+      "d": "Relación de transmisión 1:1 y giro de 360° para orientar el cabezal."
+     },
+     {
+      "t": "Botón protegido",
+      "d": "Resistente al agua y a la suciedad."
+     },
+     {
+      "t": "Pantalla OLED reversible",
+      "d": "Cambia la orientación de la pantalla para trabajar con la mano derecha o la izquierda."
+     },
+     {
+      "t": "Volumen ajustable",
+      "d": "Regula el volumen de los avisos sonoros."
+     },
+     {
+      "t": "Batería de litio",
+      "d": "Capacidad de 1400 mAh."
+     }
+    ],
+    "img": {
+     "src": "/images/products/e-value-e/manejo.webp",
+     "w": 1080,
+     "h": 1350
+    },
+    "alt": "E-value E sostenido con guante"
+   },
+   {
+    "type": "table",
+    "id": "rec",
+    "nav": "Modo REC",
+    "eyebrow": "Modos de trabajo",
+    "title": "Modos de trabajo y especificaciones",
+    "side": {
+     "title": "REC · Movimiento reciprocante",
+     "d": "Ajusta por separado los ángulos de giro hacia adelante y en reversa, de 30° a 370° en cada sentido. La suma de ambos debe ser mayor de 120°.",
+     "items": [
+      "FWD · Giro hacia adelante.",
+      "REV · Giro inverso."
+     ]
+    },
+    "tableTitle": "Ejemplo de configuración",
+    "head": [
+     "Ángulos",
+     "Torque",
+     "Velocidad"
+    ],
+    "rows": [
+     {
+      "cells": [
+       "30° / 150°",
+       "1.0 N·cm",
+       "120 rpm"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "id": "atc",
+    "nav": "Modo ATC",
+    "cols": 3,
+    "ratio": "7 / 4",
+    "eyebrow": "Modos de trabajo",
+    "title": "ATC · Control adaptativo de torque",
+    "lead": "Permite ajustar la velocidad, el torque y el ángulo. Cuando el torque alcanza el límite establecido, el motor alterna el sentido de giro según el ángulo programado para facilitar el ensanchamiento del conducto.",
+    "items": [
+     {
+      "t": "Por debajo del límite",
+      "d": "La lima gira hacia adelante.",
+      "img": {
+       "src": "/images/products/e-value-e/atc1.webp",
+       "w": 448,
+       "h": 256
+      },
+      "alt": "Contraángulo con la lima girando hacia adelante"
+     },
+     {
+      "t": "Al alcanzar el límite",
+      "d": "Se activa el movimiento reciprocante.",
+      "img": {
+       "src": "/images/products/e-value-e/atc2.webp",
+       "w": 448,
+       "h": 256
+      },
+      "alt": "Contraángulo con la lima en movimiento reciprocante"
+     },
+     {
+      "t": "Al bajar de nuevo el torque",
+      "d": "La lima retoma el giro hacia adelante.",
+      "img": {
+       "src": "/images/products/e-value-e/atc3.webp",
+       "w": 448,
+       "h": 256
+      },
+      "alt": "Contraángulo con la lima retomando el giro hacia adelante"
+     }
+    ]
+   }
   ]
  },
  {
