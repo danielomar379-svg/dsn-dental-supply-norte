@@ -1320,5 +1320,26 @@
     "w": 1020,
     "h": 1050,
     "doc": "propia"
+  },
+  "airpex/carga": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1200,
+    "h": 1050,
+    "doc": "propia"
+  },
+  "airpex/medicion": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1080,
+    "h": 1350,
+    "doc": "propia"
+  },
+  "airpex/accesorios": {
+    "pdfPage": null,
+    "box": null,
+    "w": 1251,
+    "h": 884,
+    "doc": "propia"
   }
 }

@@ -438,7 +438,7 @@
    6
   ],
   "folios": "05–06",
-  "summary": "Localizador de ápice verdaderamente inalámbrico con base de carga. Patente internacional No. PCT/CN2019/110429.",
+  "summary": "Localizador de ápice inalámbrico con base de carga: localiza el ápice sin cable de alimentación ni cable magnético. Patente internacional No. PCT/CN2019/110429.",
   "highlights": [
    "Carga inalámbrica en base",
    "Sin cable de corriente",
@@ -466,14 +466,103 @@
   ],
   "shown": [
    "Base de carga",
-   "Lip hooks",
-   "Clip para limas",
-   "Sonda",
-   "Cables de medición",
-   "Soporte"
+   "Gancho labial",
+   "Pinza para lima",
+   "Sonda de contacto",
+   "Cable de extensión",
+   "Probador",
+   "Clip de sujeción"
   ],
   "notes": [
    "El catálogo no publica tabla de especificaciones eléctricas para AirPex."
+  ],
+  "story": [
+   {
+    "type": "split",
+    "id": "carga",
+    "nav": "Carga inalámbrica",
+    "dark": true,
+    "eyebrow": "Endodoncia",
+    "title": "Carga inalámbrica",
+    "lead": "Solo coloca el AirPex sobre su base para iniciar la carga. El cable de alimentación se conecta a la base.",
+    "items": [],
+    "dense": true,
+    "img": {
+     "src": "/images/products/airpex/carga.webp",
+     "w": 1200,
+     "h": 1050
+    },
+    "alt": "AirPex sobre su base de carga inalámbrica"
+   },
+   {
+    "type": "split",
+    "id": "medicion",
+    "nav": "Medición",
+    "flip": true,
+    "photo": true,
+    "eyebrow": "Medición",
+    "title": "Precisión inalámbrica",
+    "lead": "El AirPex permite localizar el ápice sin cable de alimentación ni cable magnético. Conexión de los accesorios:",
+    "items": [
+     {
+      "t": "Pinza para lima"
+     },
+     {
+      "t": "Gancho labial"
+     },
+     {
+      "t": "Localizador AirPex"
+     }
+    ],
+    "dense": true,
+    "note": "El cable que se ve en la imagen conecta la pinza para lima al localizador.",
+    "img": {
+     "src": "/images/products/airpex/medicion.webp",
+     "w": 1080,
+     "h": 1350
+    },
+    "alt": "AirPex conectado a la pinza para lima y al gancho labial, con los accesorios numerados"
+   },
+   {
+    "type": "split",
+    "id": "accesorios",
+    "nav": "Accesorios",
+    "dense": true,
+    "eyebrow": "Guía visual",
+    "title": "AirPex y sus accesorios",
+    "items": [
+     {
+      "t": "Localizador de ápice"
+     },
+     {
+      "t": "Base de carga"
+     },
+     {
+      "t": "Gancho labial"
+     },
+     {
+      "t": "Pinza para lima"
+     },
+     {
+      "t": "Sonda de contacto"
+     },
+     {
+      "t": "Cable de extensión"
+     },
+     {
+      "t": "Probador"
+     },
+     {
+      "t": "Clip de sujeción"
+     }
+    ],
+    "img": {
+     "src": "/images/products/airpex/accesorios.webp",
+     "w": 1251,
+     "h": 884
+    },
+    "alt": "Localizador AirPex y sus 8 accesorios numerados"
+   }
   ]
  },
  {
